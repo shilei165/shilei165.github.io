@@ -61,6 +61,7 @@
   // TODO: Replace with your exact Amazon ASIN link once live, e.g. https://www.amazon.com/dp/B0XXXXXXXX
   var DDJ_AMAZON_URL = 'https://www.amazon.com/s?k=Quiet+Reflections+on+the+Dao+De+Jing+Leilei+Shi';
   var DDJ_BOOK_PAGE = '/books/daodejing/';
+  var DDJ_SUBTITLES = {"1": "The Nameless Source", "2": "The Harmony of Opposites", "3": "Keeping Hearts at Peace", "4": "Fathomless and Inexhaustible", "5": "The Bellows of Heaven and Earth", "6": "The Valley Spirit", "7": "Selflessness Endures", "8": "The Highest Good Is Like Water", "9": "Knowing When to Stop", "10": "Embracing the One", "11": "The Usefulness of Emptiness", "12": "Guarding Against Excess", "13": "Favor, Disgrace, and the Self", "14": "The Formless Thread", "15": "Subtle Mastery", "16": "Returning to Stillness", "17": "The Quiet Leader", "18": "When the Great Dao Fades", "19": "Embracing Simplicity", "20": "Nourished by the Mother", "21": "The Essence of the Dao", "22": "Yielding to Remain Whole", "23": "Few Words, Natural Rhythm", "24": "Standing on Tiptoe", "25": "The Four Greatnesses", "26": "Heaviness as the Root of Lightness", "27": "Leaving No Trace", "28": "Returning to the Uncarved Block", "29": "The Sacred Vessel", "30": "Restraint in Conflict", "31": "Weapons as Instruments of Sorrow", "32": "Rivers Flowing to the Sea", "33": "Knowing Oneself", "34": "Greatness Through Humility", "35": "Holding Fast to the Great Image", "36": "Subtle Clarity", "37": "Effortless Transformation", "38": "Highest Virtue", "39": "Attaining Oneness", "40": "Reversal and Yielding", "41": "The Hidden Path", "42": "Harmony of Yin and Yang", "43": "The Softest Overcomes the Hardest", "44": "Fame, Wealth, and Contentment", "45": "Great Perfection Seems Flawed", "46": "Knowing Enough", "47": "Seeing Without Stepping Outside", "48": "Learning vs. Cultivating the Dao", "49": "Taking the People's Heart as One's Own", "50": "Walking Safely Through Life", "51": "Profound Virtue", "52": "Returning to the Mother", "53": "The Broad Level Path", "54": "Well Planted, Never Uprooted", "55": "The Suppleness of an Infant", "56": "Softening the Sharpness", "57": "Governing with Ease", "58": "Quiet, Unhurried Order", "59": "Restraint and Deep Roots", "60": "Cooking a Small Fish", "61": "The Lowland of the World", "62": "The Sanctuary of All Things", "63": "Acting Before Trouble Arises", "64": "A Journey of a Thousand Miles", "65": "Simplicity Over Cunning", "66": "King of the Hundred Valleys", "67": "The Three Treasures", "68": "The Virtue of Non-Contention", "69": "Retreating a Foot", "70": "Coarse Clothes, Hidden Jade", "71": "Knowing What You Do Not Know", "72": "Reverence and Self-Respect", "73": "The Net of Heaven", "74": "The Master Carpenter's Axe", "75": "Lightening the Burden", "76": "Companions of Life", "77": "Drawing a Bow", "78": "Nothing Softer Than Water", "79": "Holding the Left Tally", "80": "A Small State with Few People", "81": "True Words and Non-Contention"};
   var DDJ_SAMPLE_PATHS = {
     '/2020/05/29/《道德经》-1/': true,
     '/2020/06/09/《道德经》-8/': true,
@@ -247,9 +248,25 @@
   function stripHtmlToExcerpt(html, maxLen) {
     var tmp = document.createElement('div');
     tmp.innerHTML = String(html || '').replace(/<img[^>]*>/gi, '');
-    tmp.querySelectorAll('pre, code, script, style').forEach(function (el) { el.remove(); });
-    var text = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+    tmp.querySelectorAll('pre, code, script, style, figure, figcaption').forEach(function (el) { el.remove(); });
+    var bq = tmp.querySelector('blockquote');
+    var text = '';
+    if (bq) {
+      text = (bq.textContent || '').replace(/\s+/g, ' ').trim();
+    } else {
+      text = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+    }
     return text.length > maxLen ? text.slice(0, maxLen) + '...' : text;
+  }
+
+  function formatDdjCardTitle(pathname) {
+    var p = decodePathname(pathname);
+    var m = p.match(/道德经[》\s-]*(\d+)(?:-(\d+))?/);
+    if (!m) return null;
+    var ch = m[1];
+    var sub = DDJ_SUBTITLES[ch] ? (': ' + DDJ_SUBTITLES[ch]) : '';
+    var part = m[2] ? (' (Part ' + m[2] + ')') : '';
+    return 'Dao De Jing Ch. ' + ch + part + sub;
   }
 
   function typesetMath(el, retries) {
@@ -303,6 +320,16 @@
           excerptEl.textContent = stripHtmlToExcerpt(ai.html, 150);
           excerptEl.classList.add('ignore', 'notranslate');
         }
+      } else if (lang === 'en' && isDdjPostPath(href)) {
+        var ddjTitle = formatDdjCardTitle(href);
+        if (ddjTitle) {
+          titleLink.textContent = ddjTitle;
+          titleLink.classList.add('ignore', 'notranslate');
+        }
+        if (excerptEl) {
+          excerptEl.textContent = 'Kindle Edition: Revised English translation and everyday commentary for this chapter are available in Quiet Reflections on the Dao De Jing on Amazon Kindle.';
+          excerptEl.classList.add('ignore', 'notranslate');
+        }
       } else {
         titleLink.textContent = titleLink.getAttribute('data-orig-title');
         titleLink.classList.remove('ignore', 'notranslate');
@@ -346,6 +373,17 @@
           previewEl.classList.add('ignore', 'notranslate');
         }
         card.setAttribute('data-search', ((ai.title || '') + ' ' + (previewEl ? previewEl.textContent : '') + ' ' + card.getAttribute('data-orig-search')).toLowerCase());
+      } else if (lang === 'en' && isDdjPostPath(href)) {
+        var ddjChapTitle = formatDdjCardTitle(href);
+        if (titleEl && ddjChapTitle) {
+          titleEl.textContent = ddjChapTitle;
+          titleEl.classList.add('ignore', 'notranslate');
+        }
+        if (previewEl) {
+          previewEl.textContent = 'Kindle Edition · Classical Chinese & commentary';
+          previewEl.classList.add('ignore', 'notranslate');
+        }
+        card.setAttribute('data-search', ((ddjChapTitle || '') + ' ' + card.getAttribute('data-orig-search')).toLowerCase());
       } else {
         if (titleEl && titleEl.getAttribute('data-orig-title') !== null) {
           var origTitle = titleEl.getAttribute('data-orig-title');
@@ -425,6 +463,12 @@
         if (ai && ai.title) {
           target.textContent = ai.title;
           target.classList.add('ignore', 'notranslate');
+        } else if (lang === 'en' && isDdjPostPath(href)) {
+          var ddjLinkTitle = formatDdjCardTitle(href);
+          if (ddjLinkTitle) {
+            target.textContent = ddjLinkTitle;
+            target.classList.add('ignore', 'notranslate');
+          }
         } else {
           target.textContent = target.getAttribute('data-orig-title');
           target.classList.remove('ignore', 'notranslate');
