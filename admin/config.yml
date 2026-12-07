@@ -1,0 +1,66 @@
+backend:
+  name: github
+  # 如果将来把 Hexo 源码托管到 GitHub（配合 GitHub Actions 自动部署），
+  # 请将下面的 repo 改成你的源码仓库名（例如 shilei165/MyHexoBlog）
+  repo: shilei165/MyHexoBlog
+  branch: main
+
+locale: zh-cn
+
+media_folder: "source/images"
+public_folder: "/images"
+
+collections:
+  - name: "posts"
+    label: "文章管理"
+    label_singular: "文章"
+    folder: "source/_posts"
+    create: true
+    slug: "{{title}}"
+    summary: "{{title}} ({{date | date('YYYY-MM-DD')}})"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: "标题", name: "title", widget: "string" }
+      - { label: "发布时间", name: "date", widget: "datetime", format: "YYYY-MM-DD HH:mm:ss", date_format: "YYYY-MM-DD", time_format: "HH:mm:ss" }
+      - { label: "分类", name: "categories", widget: "list", required: false, hint: "例如：哲学思考, 道德经 或 技术杂谈, Deep Learning" }
+      - { label: "标签", name: "tags", widget: "list", required: false }
+      - { label: "阅读密码（留空则公开）", name: "password", widget: "string", required: false, hint: "填写密码后，文章将加密发布（适合会员或私密阅读）" }
+      - { label: "加密提示语", name: "abstract", widget: "string", required: false, hint: "未解锁时显示的提示语（可选）" }
+      - { label: "文章正文", name: "body", widget: "markdown" }
+
+  - name: "drafts"
+    label: "私密草稿箱（仅自己可见）"
+    label_singular: "草稿"
+    folder: "source/_drafts"
+    create: true
+    slug: "{{title}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "标题", name: "title", widget: "string" }
+      - { label: "分类", name: "categories", widget: "list", required: false }
+      - { label: "标签", name: "tags", widget: "list", required: false }
+      - { label: "文章正文", name: "body", widget: "markdown" }
+
+  - name: "pages"
+    label: "独立页面"
+    files:
+      - label: "关于页面"
+        name: "about"
+        file: "source/about/index.md"
+        fields:
+          - { label: "标题", name: "title", widget: "string" }
+          - { label: "布局", name: "layout", widget: "hidden", default: "about" }
+          - { label: "内容", name: "body", widget: "markdown" }
+
+  - name: "settings"
+    label: "站点配置"
+    files:
+      - label: "Hexo 主配置 (_config.yml)"
+        name: "hexo_config"
+        file: "_config.yml"
+        fields:
+          - { label: "站点标题", name: "title", widget: "string" }
+          - { label: "副标题", name: "subtitle", widget: "string", required: false }
+          - { label: "站点描述", name: "description", widget: "text", required: false }
+          - { label: "作者", name: "author", widget: "string" }
+          - { label: "站点 URL", name: "url", widget: "string" }

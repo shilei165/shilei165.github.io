@@ -1,0 +1,731 @@
+(function () {
+  var STORAGE_KEY = 'shishuo_lang';
+  var TRANSLATE_CDN = 'https://res.zvo.cn/translate/translate.js';
+  var SITE_ZH = '石说新语';
+  var SITE_EN = "Shi\u2019s Musings";
+  var originalCache = null;
+
+  var UI_ZH = {
+    'Machine Learning for Trading': '机器学习与量化交易',
+    'Machine Learning': '机器学习',
+    'Information Systems': '信息系统',
+    'Deep Learning': '深度学习',
+    'Cloud & Web': '云计算与网页开发',
+    'Raspberry Pi & Arduino': '树莓派与 Arduino',
+    'Database': '数据库',
+    'Machine Learning-Linear Regression with Multiple Variables': '机器学习学习笔记：04-多变量线性回归',
+    'Machine Learning for Trading--1-1 Reading and Plotting Data': '机器学习交易——1-1 数据读取与绘图',
+    'Machine Learning for Trading--1-2 Working with Multiple Stocks': '机器学习交易——1-2 处理多只股票数据',
+    'Machine Learning for Trading--1-3 The Power of Numpy': '机器学习交易——1-3 NumPy 的强大之处',
+    'Machine Learning for Trading--1-4 Statistical Analysis and Stock Basics': '机器学习交易——1-4 时间序列统计分析与股票基础',
+    'Machine Learning for Trading--1-5 Incomplete Data': '机器学习交易——1-5 缺失数据的处理',
+    'Machine Learning for Trading--1-6 Histograms and Scatter Plots': '机器学习交易——1-6 直方图与散点图',
+    'Machine Learning for Trading--1-7 Sharpe Ratio and Other Portfolio Statistics': '机器学习交易——1-7 夏普比率与投资组合统计'
+  };
+
+  var UI_EN = {
+    '石说新语': SITE_EN,
+    '首页': 'Home',
+    '章节索引': 'Chapters',
+    '归档': 'Archives',
+    '分类': 'Categories',
+    '标签': 'Tags',
+    '关于': 'About',
+    '新书': 'Book',
+    '目录': 'Contents',
+    '哲学思考': 'Philosophy',
+    '技术杂谈': 'Tech Notes',
+    '随笔感想': 'Essays',
+    '道德经': 'Dao De Jing',
+    '金刚经': 'Diamond Sutra',
+    '荀子·修身': 'Xunzi · Self-Cultivation',
+    '经典章节索引': 'Chapter Index',
+    '全站专栏与章节索引': 'All Columns & Chapters',
+    'Electrical · AI · 慢思考': 'Electrical · AI · Slow Thinking',
+    '石说新语 · Electrical · AI · 慢思考': SITE_EN + ' · Electrical · AI · Slow Thinking',
+    '上一篇': 'Prev',
+    '下一篇': 'Next',
+    '搜索': 'Search'
+  };
+
+  var ABOUT_EN_HTML = [
+    '<p>Welcome to <strong>Shi’s Musings</strong>.</p>',
+    '<p>This space brings together my reflections on <strong>Chinese classics</strong> (such as the <em>Dao De Jing</em>, the <em>Diamond Sutra</em>, and <em>Xunzi</em>) alongside study notes on <strong>deep learning, machine learning, and engineering practice</strong>.</p>',
+    '<ul>',
+    '<li><strong>Columns &amp; Chapter Index</strong>: Both the <strong>Chinese Classics</strong> and <strong>Tech Columns</strong> can be browsed in chapter order and filtered by keyword via <a href="/chapters/">Chapters</a> in the top navigation bar.</li>',
+    '<li><strong>Bilingual Ebook</strong>: My revised 81-chapter bilingual edition, <a href="/books/daodejing/"><em>Quiet Reflections on the Dao De Jing</em></a>, is now published on Amazon Kindle.</li>',
+    '<li><strong>Categories &amp; Search</strong>: You can also explore topics through <a href="/categories/">Categories</a> or use the search icon in the top-right corner to search across the entire site.</li>',
+    '</ul>'
+  ].join('');
+
+  // TODO: Replace with your exact Amazon ASIN link once live, e.g. https://www.amazon.com/dp/B0XXXXXXXX
+  var DDJ_AMAZON_URL = 'https://www.amazon.com/s?k=Quiet+Reflections+on+the+Dao+De+Jing+Leilei+Shi';
+  var DDJ_BOOK_PAGE = '/books/daodejing/';
+  var DDJ_SAMPLE_PATHS = {
+    '/2020/05/29/《道德经》-1-1/': true,
+    '/2020/05/30/《道德经》-1-2/': true,
+    '/2020/06/09/《道德经》-8-1/': true,
+    '/2020/06/10/《道德经》-8-2/': true,
+    '/2020/06/16/《道德经》-11/': true,
+    '/2020/07/08/《道德经》-25-1/': true,
+    '/2020/07/09/《道德经》-25-2/': true,
+    '/2020/08/17/《道德经》-42/': true,
+    '/2026/12/06/《道德经》-67/': true,
+    '/2026/12/06/《道德经》-80/': true,
+    '/2026/12/06/《道德经》-81/': true
+  };
+
+  var BOOK_EN_HTML = [
+    '<div class="ddj-book-hero">',
+    '  <div class="ddj-book-cover-wrap"><img src="/images/ddj-ebook-cover.jpg" alt="Quiet Reflections on the Dao De Jing Cover" /></div>',
+    '  <div class="ddj-book-meta">',
+    '    <h2 style="margin-top:0;">Quiet Reflections on the Dao De Jing</h2>',
+    '    <p class="ddj-book-sub"><em>Everyday Wisdom from Laozi’s Classic (Bilingual Chinese–English Edition)</em></p>',
+    '    <p>Substantially revised, re-translated, and expanded from years of essays on <em>Shi’s Musings</em>, this 81-chapter bilingual edition by <strong>Leilei Shi</strong> is published on Amazon Kindle.</p>',
+    '    <ul>',
+    '      <li><strong>Classical Chinese Text:</strong> Received Wang Bi textual tradition with key punctuation notes.</li>',
+    '      <li><strong>Clear Modern English:</strong> Consistent terminology (<em>Dao</em>, <em>De</em>, <em>wuwei</em>) crafted for unhurried reading.</li>',
+    '      <li><strong>81 Everyday Reflections:</strong> Grounded insights on family life, human nature, calm leadership, and inner peace.</li>',
+    '      <li><strong>8 Minimalist Ink-Wash Illustrations:</strong> Custom artwork echoing key chapters.</li>',
+    '    </ul>',
+    '    <div class="ddj-btn-row">',
+    '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Read on Amazon Kindle / KU</a>',
+    '      <a class="ddj-btn-secondary" href="/chapters/">Browse Chapter Index</a>',
+    '    </div>',
+    '  </div>',
+    '</div>',
+    '<hr>',
+    '<h3>Free Bilingual Sample Chapters (8 Selected Chapters · ~10% Preview)</h3>',
+    '<p>In accordance with Amazon KDP Select exclusivity, eight representative chapters remain open in full bilingual format here. The complete 81-chapter revised edition is available on Amazon Kindle.</p>',
+    '<div class="ddj-sample-pills">',
+    '  <a href="/2020/05/29/《道德经》-1-1/">Ch. 1 (Part I)</a>',
+    '  <a href="/2020/05/30/《道德经》-1-2/">Ch. 1 (Part II)</a>',
+    '  <a href="/2020/06/09/《道德经》-8-1/">Ch. 8 (Part I) · Water</a>',
+    '  <a href="/2020/06/10/《道德经》-8-2/">Ch. 8 (Part II) · Non-Contention</a>',
+    '  <a href="/2020/06/16/《道德经》-11/">Ch. 11 · Emptiness</a>',
+    '  <a href="/2020/07/08/《道德经》-25-1/">Ch. 25 (Part I) · Cosmos</a>',
+    '  <a href="/2020/07/09/《道德经》-25-2/">Ch. 25 (Part II)</a>',
+    '  <a href="/2020/08/17/《道德经》-42/">Ch. 42 · Harmony</a>',
+    '  <a href="/2026/12/06/《道德经》-67/">Ch. 67 · Three Treasures</a>',
+    '  <a href="/2026/12/06/《道德经》-80/">Ch. 80 · Small Village</a>',
+    '  <a href="/2026/12/06/《道德经》-81/">Ch. 81 · True Words</a>',
+    '</div>'
+  ].join('');
+
+  function getTargetLang() {
+    return localStorage.getItem(STORAGE_KEY) || 'zh';
+  }
+
+  function decodePathname(pathname) {
+    try {
+      var p = decodeURIComponent(pathname || window.location.pathname);
+      if (!p.endsWith('/')) p += '/';
+      return p;
+    } catch (e) {
+      return pathname || window.location.pathname;
+    }
+  }
+
+  function isDdjPostPath(pathname) {
+    var p = decodePathname(pathname);
+    return p.indexOf('《道德经》') !== -1 || p.indexOf('道德经-') !== -1;
+  }
+
+  function isDdjSamplePath(pathname) {
+    return !!DDJ_SAMPLE_PATHS[decodePathname(pathname)];
+  }
+
+  function getDdjChapterLabel(pathname) {
+    var p = decodePathname(pathname);
+    var m = p.match(/道德经[》\s-]*(\d+)(?:-(\d+))?/);
+    if (!m) return 'Dao De Jing';
+    return 'Dao De Jing · Chapter ' + m[1] + (m[2] ? ' (Part ' + m[2] + ')' : '');
+  }
+
+  function extractClassicalChinese(origHtml) {
+    if (!origHtml) return '';
+    var tmp = document.createElement('div');
+    tmp.innerHTML = origHtml;
+    var strongs = tmp.querySelectorAll('strong');
+    for (var i = 0; i < strongs.length; i++) {
+      var txt = (strongs[i].textContent || '').replace(/\s+/g, ' ').trim();
+      if (txt && txt.indexOf('原文') === -1 && txt.length >= 6) {
+        return txt;
+      }
+    }
+    return '';
+  }
+
+  function buildDdjGateHtml(origHtml) {
+    var classical = extractClassicalChinese(origHtml);
+    var classicalBlock = classical
+      ? '<div class="ddj-kdp-classical"><p style="margin:0 0 0.35rem;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8b3328;font-weight:700;">Classical Chinese Text</p><p style="margin:0;font-size:1.05rem;"><strong>' + classical + '</strong></p></div>'
+      : '';
+    return [
+      classicalBlock,
+      '<div class="ddj-kdp-gate">',
+      '  <h3 style="margin-top:0;">Full English Translation &amp; Commentary Available in the Kindle Edition</h3>',
+      '  <p>This chapter’s revised English translation and commentary are published exclusively in <strong><em>Quiet Reflections on the Dao De Jing: Everyday Wisdom from Laozi’s Classic</em></strong> (Bilingual Chinese–English Edition by Leilei Shi) in accordance with Amazon KDP Select.</p>',
+      '  <div class="ddj-btn-row">',
+      '    <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Read on Amazon Kindle / KU</a>',
+      '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">About the Book &amp; Free Samples</a>',
+      '  </div>',
+      '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">Or read one of our 8 free full-text bilingual sample chapters:</p>',
+      '  <div class="ddj-sample-pills" style="margin-bottom:0;">',
+      '    <a href="/2020/05/29/《道德经》-1-1/">Ch. 1</a>',
+      '    <a href="/2020/06/09/《道德经》-8-1/">Ch. 8 · Water</a>',
+      '    <a href="/2020/06/16/《道德经》-11/">Ch. 11 · Vessel</a>',
+      '    <a href="/2020/07/08/《道德经》-25-1/">Ch. 25 · Cosmos</a>',
+      '    <a href="/2020/08/17/《道德经》-42/">Ch. 42 · Harmony</a>',
+      '    <a href="/2026/12/06/《道德经》-67/">Ch. 67 · Treasures</a>',
+      '    <a href="/2026/12/06/《道德经》-80/">Ch. 80 · Village</a>',
+      '    <a href="/2026/12/06/《道德经》-81/">Ch. 81 · Closing</a>',
+      '  </div>',
+      '</div>'
+    ].join('');
+  }
+
+  function buildDdjBannerHtml(lang) {
+    if (lang === 'en') {
+      return [
+        '<div class="ddj-kdp-banner ignore notranslate">',
+        '  <img src="/images/ddj-ebook-cover.jpg" alt="Quiet Reflections on the Dao De Jing Cover" />',
+        '  <div class="ddj-kdp-banner-body">',
+        '    <p><strong>Quiet Reflections on the Dao De Jing (Bilingual Edition)</strong></p>',
+        '    <p>Enjoying this chapter? Read all 81 revised chapters with Classical Chinese, modern English, and 8 ink-wash illustrations on Amazon Kindle.</p>',
+        '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
+        '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Get on Amazon Kindle</a>',
+        '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">Book Details</a>',
+        '    </div>',
+        '  </div>',
+        '</div>'
+      ].join('');
+    }
+    return [
+      '<div class="ddj-kdp-banner">',
+      '  <img src="/images/ddj-ebook-cover.jpg" alt="《道德经·慢思考》封面" />',
+      '  <div class="ddj-kdp-banner-body">',
+      '    <p><strong>中英双语电子书《Quiet Reflections on the Dao De Jing》已上架 Amazon</strong></p>',
+      '    <p>收录王弼本系统古文、统一润色现代英译、全 81 章修订随笔与 8 幅水墨插画，支持 Kindle 与 Kindle Unlimited。</p>',
+      '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
+      '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">前往 Amazon 查看</a>',
+      '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">新书介绍与试读</a>',
+      '    </div>',
+      '  </div>',
+      '</div>'
+    ].join('');
+  }
+
+  function updateDdjLicenseNotice(lang) {
+    if (!isDdjPostPath()) return;
+    var licenseBox = document.querySelector('.license-box');
+    if (!licenseBox) return;
+    var existing = licenseBox.querySelector('.ddj-book-copyright-note');
+    if (!existing) {
+      existing = document.createElement('div');
+      existing.className = 'ddj-book-copyright-note ignore notranslate';
+      existing.style.cssText = 'margin-top:0.6rem;padding-top:0.55rem;border-top:1px dashed rgba(139,51,40,0.35);font-size:0.84rem;line-height:1.5;';
+      licenseBox.appendChild(existing);
+    }
+    existing.innerHTML = lang === 'en'
+      ? '<strong>Book Edition Notice:</strong> The revised &amp; expanded bilingual English–Chinese book edition (<em>Quiet Reflections on the Dao De Jing</em>) is © Leilei Shi, All Rights Reserved, published exclusively on Amazon Kindle.'
+      : '<strong>双语电子书版权说明：</strong>本博文为早年中文随笔笔记；经大幅合并修订、重译与增补后的中英双语正式版《Quiet Reflections on the Dao De Jing》版权归 Leilei Shi 所有（All Rights Reserved），现已独家上架 Amazon Kindle。';
+  }
+
+  function getAiEntry(lang, pathname) {
+    var p = decodePathname(pathname);
+    if (p === '/about/' && lang === 'en') {
+      return { title: 'About', html: ABOUT_EN_HTML };
+    }
+    if (p === DDJ_BOOK_PAGE && lang === 'en') {
+      return { title: 'Quiet Reflections on the Dao De Jing', html: BOOK_EN_HTML };
+    }
+    var decMap = window.__DECRYPTED_TRANSLATIONS__;
+    if (decMap && decMap[p] && decMap[p][lang]) {
+      return decMap[p][lang];
+    }
+    var map = window.__AI_TRANSLATIONS__;
+    if (!map) return null;
+    var entry = map[p];
+    return entry && entry[lang] ? entry[lang] : null;
+  }
+
+  function stripHtmlToExcerpt(html, maxLen) {
+    var tmp = document.createElement('div');
+    tmp.innerHTML = String(html || '').replace(/<img[^>]*>/gi, '');
+    tmp.querySelectorAll('pre, code, script, style').forEach(function (el) { el.remove(); });
+    var text = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+    return text.length > maxLen ? text.slice(0, maxLen) + '...' : text;
+  }
+
+  function typesetMath(el, retries) {
+    if (!el) return;
+    if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+      if (typeof window.MathJax.typesetClear === 'function') {
+        window.MathJax.typesetClear([el]);
+      }
+      window.MathJax.typesetPromise([el]).catch(function () {});
+    } else if ((retries || 0) < 12) {
+      setTimeout(function () { typesetMath(el, (retries || 0) + 1); }, 350);
+    }
+  }
+
+  function captureOriginals(forceBody) {
+    if (originalCache && !forceBody) return;
+    var body = document.querySelector('.markdown-body') || document.querySelector('.about-content');
+    var subtitle = document.getElementById('subtitle');
+    if (!originalCache) {
+      originalCache = {
+        docTitle: document.title,
+        bodyHtml: body ? body.innerHTML : null,
+        subtitleText: subtitle ? (subtitle.getAttribute('data-typed-text') || subtitle.textContent) : null
+      };
+    } else if (forceBody && body) {
+      originalCache.bodyHtml = body.innerHTML;
+    }
+  }
+
+  function applyIndexCards(lang) {
+    document.querySelectorAll('.index-card').forEach(function (card) {
+      var titleLink = card.querySelector('.index-header a');
+      var excerptEl = card.querySelector('.index-excerpt > div') || card.querySelector('.index-excerpt');
+      if (!titleLink) return;
+
+      if (!titleLink.getAttribute('data-orig-title')) {
+        titleLink.setAttribute('data-orig-title', titleLink.textContent.trim());
+      }
+      if (excerptEl && !excerptEl.getAttribute('data-orig-excerpt')) {
+        excerptEl.setAttribute('data-orig-excerpt', excerptEl.textContent.trim());
+      }
+
+      var href = titleLink.getAttribute('href') || '';
+      var ai = getAiEntry(lang, href);
+      if (ai) {
+        if (ai.title) {
+          titleLink.textContent = ai.title;
+          titleLink.classList.add('ignore', 'notranslate');
+        }
+        if (excerptEl && ai.html) {
+          excerptEl.textContent = stripHtmlToExcerpt(ai.html, 150);
+          excerptEl.classList.add('ignore', 'notranslate');
+        }
+      } else {
+        titleLink.textContent = titleLink.getAttribute('data-orig-title');
+        titleLink.classList.remove('ignore', 'notranslate');
+        if (excerptEl && excerptEl.getAttribute('data-orig-excerpt') !== null) {
+          excerptEl.textContent = excerptEl.getAttribute('data-orig-excerpt');
+          excerptEl.classList.remove('ignore', 'notranslate');
+        }
+      }
+    });
+  }
+
+  function applyChapterCards(lang) {
+    document.querySelectorAll('.chapter-card').forEach(function (card) {
+      var href = card.tagName === 'A' ? card.getAttribute('href') : null;
+      if (!href) {
+        var firstChip = card.querySelector('.chapter-chips a[href]');
+        href = firstChip ? firstChip.getAttribute('href') : null;
+      }
+      if (!href) return;
+
+      var titleEl = card.querySelector('.chapter-title');
+      var previewEl = card.querySelector('.chapter-preview');
+      if (titleEl && !titleEl.getAttribute('data-orig-title')) {
+        titleEl.setAttribute('data-orig-title', titleEl.textContent.trim());
+      }
+      if (previewEl && !previewEl.getAttribute('data-orig-preview')) {
+        previewEl.setAttribute('data-orig-preview', previewEl.textContent.trim());
+      }
+      if (!card.getAttribute('data-orig-search')) {
+        card.setAttribute('data-orig-search', card.getAttribute('data-search') || '');
+      }
+
+      var ai = getAiEntry(lang, href);
+      if (ai) {
+        if (titleEl && card.tagName === 'A' && ai.title) {
+          titleEl.textContent = ai.title;
+          titleEl.classList.add('ignore', 'notranslate');
+        }
+        if (previewEl && ai.html) {
+          previewEl.textContent = stripHtmlToExcerpt(ai.html, 46);
+          previewEl.classList.add('ignore', 'notranslate');
+        }
+        card.setAttribute('data-search', ((ai.title || '') + ' ' + (previewEl ? previewEl.textContent : '') + ' ' + card.getAttribute('data-orig-search')).toLowerCase());
+      } else {
+        if (titleEl && titleEl.getAttribute('data-orig-title') !== null) {
+          var origTitle = titleEl.getAttribute('data-orig-title');
+          titleEl.textContent = (lang === 'zh' && UI_ZH[origTitle]) ? UI_ZH[origTitle] : origTitle;
+          titleEl.classList.remove('ignore', 'notranslate');
+        }
+        if (previewEl && previewEl.getAttribute('data-orig-preview') !== null) {
+          previewEl.textContent = previewEl.getAttribute('data-orig-preview');
+          previewEl.classList.remove('ignore', 'notranslate');
+        }
+        card.setAttribute('data-search', card.getAttribute('data-orig-search'));
+      }
+    });
+  }
+
+  function chineseNumToInt(str) {
+    var map = { '零': 0, '一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9 };
+    if (!str) return 9999;
+    if (str === '十') return 10;
+    if (str.charAt(0) === '十') return 10 + (map[str.slice(1)] || 0);
+    var idx = str.indexOf('十');
+    if (idx !== -1) {
+      return (map[str.slice(0, idx)] || 0) * 10 + (map[str.slice(idx + 1)] || 0);
+    }
+    return map[str] || 9999;
+  }
+
+  function getPostSortKey(title) {
+    var t = (title || '').trim();
+    if (t.indexOf('道德经') !== -1) {
+      var m = t.match(/道德经[》\s-]*(\d+)(?:-(\d+))?/);
+      return m ? [1, parseInt(m[1], 10), m[2] ? parseInt(m[2], 10) : 0, t] : [1, 9999, 0, t];
+    }
+    if (t.indexOf('金刚经') !== -1) {
+      var mj = t.match(/第([一二三四五六七八九十]+)品/);
+      var sub = (t.indexOf('（下）') !== -1 || t.indexOf('(下)') !== -1) ? 2 : 1;
+      return [2, mj ? chineseNumToInt(mj[1]) : 9999, sub, t];
+    }
+    var mn = t.match(/(\d+)(?:[-_](\d+))?/);
+    if (mn) {
+      return [3, parseInt(mn[1], 10), mn[2] ? parseInt(mn[2], 10) : 0, t];
+    }
+    return [9, 9999, 0, t];
+  }
+
+  function sortCategorySidebar() {
+    document.querySelectorAll('.category-post-list').forEach(function (list) {
+      var links = Array.prototype.slice.call(list.children);
+      if (links.length < 2) return;
+      links.sort(function (a, b) {
+        var ka = getPostSortKey(a.getAttribute('data-orig-title') || a.textContent);
+        var kb = getPostSortKey(b.getAttribute('data-orig-title') || b.textContent);
+        for (var i = 0; i < 3; i++) {
+          if (ka[i] !== kb[i]) return ka[i] - kb[i];
+        }
+        return String(ka[3]).localeCompare(String(kb[3]), 'zh-CN', { numeric: true });
+      });
+      links.forEach(function (el) { list.appendChild(el); });
+    });
+  }
+
+  function applyPostLinks(lang) {
+    var selectors = [
+      '.list-group-item[href]',
+      '.category-post-list a[href]',
+      '.post-prevnext a[href]'
+    ];
+    selectors.forEach(function (sel) {
+      document.querySelectorAll(sel).forEach(function (link) {
+        var href = link.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+        var target = link.querySelector('.list-group-item-title') || link.querySelector('.hidden-mobile') || link;
+        if (!target.getAttribute('data-orig-title')) {
+          target.setAttribute('data-orig-title', target.textContent.trim());
+        }
+        var ai = getAiEntry(lang, href);
+        if (ai && ai.title) {
+          target.textContent = ai.title;
+          target.classList.add('ignore', 'notranslate');
+        } else {
+          target.textContent = target.getAttribute('data-orig-title');
+          target.classList.remove('ignore', 'notranslate');
+        }
+      });
+    });
+  }
+
+  function applyUiChrome(lang) {
+    var map = lang === 'en' ? UI_EN : UI_ZH;
+
+    var brand = document.querySelector('.navbar-brand strong') || document.querySelector('.navbar-brand');
+    if (brand) {
+      if (!brand.getAttribute('data-orig-text')) {
+        brand.setAttribute('data-orig-text', brand.textContent.trim());
+      }
+      brand.textContent = lang === 'en' ? SITE_EN : brand.getAttribute('data-orig-text');
+      brand.classList.add('ignore', 'notranslate');
+    }
+
+    var selectors = [
+      '#navbarSupportedContent .nav-link span',
+      '#mobile-grid-menu .mobile-grid-item span',
+      '.toc-header span',
+      '.category-list a',
+      '.category-row a',
+      '.post-meta .category-chains a',
+      '.page-header .page-title',
+      '.about-intro'
+    ];
+    selectors.forEach(function (sel) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        if (el.id === 'lang-toggle-btn') return;
+        if (!el.getAttribute('data-orig-text')) {
+          el.setAttribute('data-orig-text', el.textContent.trim());
+        }
+        var orig = el.getAttribute('data-orig-text');
+        if (map[orig]) {
+          el.textContent = map[orig];
+          el.classList.add('ignore', 'notranslate');
+        } else {
+          el.textContent = orig;
+          el.classList.remove('ignore', 'notranslate');
+        }
+      });
+    });
+
+    var subtitle = document.getElementById('subtitle');
+    if (subtitle) {
+      var origSub = originalCache && originalCache.subtitleText ? originalCache.subtitleText : (subtitle.getAttribute('data-typed-text') || subtitle.textContent).trim();
+      if (lang === 'en') {
+        var aiEn = getAiEntry('en');
+        var nextSub = aiEn && aiEn.title ? aiEn.title : (UI_EN[origSub] || origSub.replace('慢思考', 'Slow Thinking'));
+        subtitle.textContent = nextSub;
+        subtitle.setAttribute('data-typed-text', nextSub);
+        subtitle.classList.add('ignore', 'notranslate');
+      } else if (originalCache && originalCache.subtitleText !== null) {
+        var aiZh = getAiEntry('zh');
+        var zhSub = aiZh && aiZh.title ? aiZh.title : originalCache.subtitleText;
+        subtitle.textContent = zhSub;
+        subtitle.setAttribute('data-typed-text', zhSub);
+        subtitle.classList.remove('ignore', 'notranslate');
+      }
+    }
+
+    if (originalCache) {
+      if (lang === 'en') {
+        var aiTitle = getAiEntry('en');
+        if (aiTitle && aiTitle.title) {
+          document.title = aiTitle.title + ' - ' + SITE_EN;
+        } else if (isDdjPostPath() && !isDdjSamplePath()) {
+          document.title = getDdjChapterLabel() + ' - ' + SITE_EN;
+        } else {
+          var t = originalCache.docTitle.replace(SITE_ZH, SITE_EN);
+          Object.keys(UI_EN).forEach(function (k) {
+            if (t.indexOf(k) === 0) {
+              t = UI_EN[k] + t.slice(k.length);
+            }
+          });
+          document.title = t;
+        }
+      } else {
+        var aiZhTitle = getAiEntry('zh');
+        document.title = (aiZhTitle && aiZhTitle.title) ? (aiZhTitle.title + ' - ' + SITE_ZH) : originalCache.docTitle;
+      }
+    }
+  }
+
+  function applyAiTranslation(lang) {
+    captureOriginals(false);
+    var isLocked = !!document.querySelector('.hexo-encrypt-box');
+    var isGatedDdj = !isLocked && isDdjPostPath() && !isDdjSamplePath() && lang === 'en';
+    var ai = (isLocked || isGatedDdj) ? null : getAiEntry(lang);
+    var body = document.querySelector('.markdown-body') || document.querySelector('.about-content');
+
+    if (isLocked && body) {
+      body.classList.add('ignore', 'notranslate');
+    } else if (isGatedDdj && body) {
+      body.innerHTML = buildDdjGateHtml(originalCache ? originalCache.bodyHtml : body.innerHTML);
+      body.classList.add('ignore', 'notranslate');
+      if (window.tocbot && typeof window.tocbot.refresh === 'function') {
+        window.tocbot.refresh();
+      }
+    } else if (ai && body) {
+      body.innerHTML = ai.html;
+      body.querySelectorAll('img').forEach(function (img) {
+        var src = img.getAttribute('src') || '';
+        if (/^(?:\.\.\/)*images\//.test(src)) {
+          img.setAttribute('src', '/' + src.replace(/^(?:\.\.\/)+/, ''));
+        }
+      });
+      body.classList.add('ignore', 'notranslate');
+      typesetMath(body, 0);
+      if (window.tocbot && typeof window.tocbot.refresh === 'function') {
+        window.tocbot.refresh();
+      }
+    } else if (lang === 'zh' && originalCache && body && originalCache.bodyHtml !== null) {
+      body.innerHTML = originalCache.bodyHtml;
+      body.classList.remove('ignore', 'notranslate');
+      typesetMath(body, 0);
+      if (window.tocbot && typeof window.tocbot.refresh === 'function') {
+        window.tocbot.refresh();
+      }
+    } else if (lang === 'en' && body && detectContentIsEnglish()) {
+      body.classList.add('ignore', 'notranslate');
+    }
+
+    if (!isLocked && !isGatedDdj && isDdjPostPath() && body) {
+      body.querySelectorAll('.ddj-kdp-banner').forEach(function (el) { el.remove(); });
+      body.insertAdjacentHTML('beforeend', buildDdjBannerHtml(lang));
+    }
+    updateDdjLicenseNotice(lang);
+
+    applyIndexCards(lang);
+    applyChapterCards(lang);
+    applyPostLinks(lang);
+    applyUiChrome(lang);
+    return !!(ai && body);
+  }
+
+  function detectContentIsEnglish() {
+    var container = document.querySelector('.markdown-body') || document.querySelector('#board');
+    if (!container) return false;
+    var clone = container.cloneNode(true);
+    var ignores = clone.querySelectorAll('pre, code, script, style, .highlight');
+    ignores.forEach(function (el) { el.remove(); });
+    var text = (clone.textContent || '').trim();
+    if (!text) return false;
+    var cjkMatches = text.match(/[\u4e00-\u9fff]/g) || [];
+    var latinMatches = text.match(/[a-zA-Z]/g) || [];
+    return latinMatches.length > cjkMatches.length * 3 && cjkMatches.length < 40;
+  }
+
+  function updateButtonLabel(btn, lang) {
+    if (!btn) return;
+    btn.textContent = lang === 'en' ? '中' : 'EN';
+    btn.title = lang === 'en' ? '切换为简体中文' : 'Switch to English';
+  }
+
+  function syncAllToggleButtons(lang) {
+    updateButtonLabel(document.getElementById('lang-toggle-btn'), lang);
+    updateButtonLabel(document.getElementById('mobile-top-lang-btn'), lang);
+    var mobileLabel = document.getElementById('mobile-lang-toggle-label');
+    if (mobileLabel) {
+      mobileLabel.textContent = lang === 'en' ? '简体中文' : 'English';
+    }
+  }
+
+  function applyTranslate(lang) {
+    applyAiTranslation(lang);
+
+    if (!window.translate) return;
+    var t = window.translate;
+    t.selectLanguageTag.show = false;
+    t.service.use('client.edge');
+    if (t.ignore && Array.isArray(t.ignore.tag)) {
+      ['pre', 'code', 'script', 'style', 'kbd', 'samp'].forEach(function (tag) {
+        if (t.ignore.tag.indexOf(tag) === -1) t.ignore.tag.push(tag);
+      });
+    }
+    if (t.ignore && Array.isArray(t.ignore.class)) {
+      ['highlight', 'code-widget', 'MathJax', 'mjx-container', 'notranslate', 'ignore'].forEach(function (cls) {
+        if (t.ignore.class.indexOf(cls) === -1) t.ignore.class.push(cls);
+      });
+    }
+
+    if (lang === 'en') {
+      t.language.setLocal('chinese_simplified');
+      t.changeLanguage('english');
+    } else {
+      t.language.setLocal('english');
+      t.changeLanguage('chinese_simplified');
+    }
+  }
+
+  function loadTranslateScript(callback) {
+    if (window.translate) {
+      callback();
+      return;
+    }
+    var script = document.createElement('script');
+    script.src = TRANSLATE_CDN;
+    script.async = true;
+    script.onload = function () {
+      if (window.translate) {
+        callback();
+      }
+    };
+    document.head.appendChild(script);
+  }
+
+  function handleLangToggle() {
+    var nextLang = getTargetLang() === 'en' ? 'zh' : 'en';
+    localStorage.setItem(STORAGE_KEY, nextLang);
+    syncAllToggleButtons(nextLang);
+    applyAiTranslation(nextLang);
+    loadTranslateScript(function () {
+      applyTranslate(nextLang);
+    });
+  }
+
+  function initLangSwitcher() {
+    sortCategorySidebar();
+    var navList = document.querySelector('#navbarSupportedContent .navbar-nav');
+    if (navList && !document.getElementById('lang-toggle-btn')) {
+      var li = document.createElement('li');
+      li.className = 'nav-item';
+
+      var a = document.createElement('a');
+      a.className = 'nav-link ignore notranslate';
+      a.id = 'lang-toggle-btn';
+      a.href = 'javascript:;';
+      a.setAttribute('aria-label', '切换中英文');
+      a.style.fontWeight = '600';
+      a.addEventListener('click', handleLangToggle);
+
+      li.appendChild(a);
+      navList.appendChild(li);
+    }
+
+    // Mobile top bar quick button (visible on < lg screens)
+    var navContainer = document.querySelector('#navbar .container');
+    var togglerBtn = document.getElementById('navbar-toggler-btn');
+    if (navContainer && togglerBtn && !document.getElementById('mobile-top-lang-btn')) {
+      var mBtn = document.createElement('a');
+      mBtn.id = 'mobile-top-lang-btn';
+      mBtn.className = 'nav-link d-lg-none ignore notranslate';
+      mBtn.href = 'javascript:;';
+      mBtn.setAttribute('aria-label', '切换中英文');
+      mBtn.style.cssText = 'margin-left:auto;margin-right:0.5rem;font-weight:600;color:inherit;padding:0.25rem 0.5rem;';
+      mBtn.addEventListener('click', handleLangToggle);
+      navContainer.insertBefore(mBtn, togglerBtn);
+    }
+
+    // Mobile grid menu cell
+    var mobileRow = document.querySelector('#mobile-grid-menu .row');
+    if (mobileRow && !document.getElementById('mobile-lang-toggle-btn')) {
+      var cell = document.createElement('div');
+      cell.className = 'col-4 mobile-grid-cell ignore notranslate';
+      cell.id = 'mobile-lang-toggle-btn';
+      cell.innerHTML = '<a href="javascript:;" aria-label="切换中英文"><div class="mobile-grid-item"><span style="font-weight:700;font-size:1.1rem;line-height:1.4;">EN / 中</span><span id="mobile-lang-toggle-label">English</span></div></a>';
+      cell.querySelector('a').addEventListener('click', function () {
+        handleLangToggle();
+        if (togglerBtn && document.getElementById('mobile-grid-menu').classList.contains('show')) {
+          togglerBtn.click();
+        }
+      });
+      mobileRow.appendChild(cell);
+    }
+
+    var currentLang = getTargetLang();
+    syncAllToggleButtons(currentLang);
+
+    var hasIndexCards = document.querySelectorAll('.index-card, .chapter-card, .list-group-item[href], .category-post-list a[href], .category-list a').length > 0;
+    if (currentLang === 'en' || isDdjPostPath() || (currentLang === 'zh' && (detectContentIsEnglish() || hasIndexCards))) {
+      applyAiTranslation(currentLang);
+      setTimeout(function () { applyUiChrome(currentLang); }, 600);
+      setTimeout(function () { applyUiChrome(currentLang); }, 1800);
+      setTimeout(function () { applyUiChrome(currentLang); }, 3200);
+      if (currentLang === 'en') {
+        loadTranslateScript(function () {
+          applyTranslate(currentLang);
+        });
+      }
+    }
+  }
+
+  window.__applyLangAfterUnlock = function () {
+    captureOriginals(true);
+    applyAiTranslation(getTargetLang());
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLangSwitcher);
+  } else {
+    initLangSwitcher();
+  }
+})();

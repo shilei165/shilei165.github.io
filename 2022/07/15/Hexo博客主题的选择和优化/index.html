@@ -1,30 +1,29 @@
+
+
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 7.0.0">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-Shi.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-Shi.png">
-  <link rel="mask-icon" href="/images/logo-Shi.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css">
+  <link rel="apple-touch-icon" sizes="76x76" href="/images/favicon-32x32-Shi.png">
+  <link rel="icon" href="/images/favicon-32x32-Shi.png">
+  
 
-
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-
-<script id="hexo-configurations">
-    var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"example.com","root":"/","scheme":"Gemini","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":true,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
-  </script>
-
-  <meta name="description" content="在搭建完网站的主体框架之后，我们就要对我们的网站进行“内部装修”工作了，也就是主题的选择和优化。这样我们就能拥有我们喜欢的博客样式了。在这篇文章中，我将分享我是怎么安装主题，以及怎么对主题进行优化的。">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Dr. Shi">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="在搭建完网站的主体框架之后，我们就要对我们的网站进行“内部装修”工作了，也就是主题的选择和优化。这样我们就能拥有我们喜欢的博客样式了。在这篇文章中，我将分享我是怎么安装主题，以及怎么对主题进行优化的。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Hexo博客主题的选择和优化">
-<meta property="og:url" content="http://example.com/2022/07/15/Hexo%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9%E5%92%8C%E4%BC%98%E5%8C%96/index.html">
-<meta property="og:site_name" content="修心问道">
+<meta property="og:url" content="https://shilei165.github.io/2022/07/15/Hexo%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9%E5%92%8C%E4%BC%98%E5%8C%96/index.html">
+<meta property="og:site_name" content="石说新语">
 <meta property="og:description" content="在搭建完网站的主体框架之后，我们就要对我们的网站进行“内部装修”工作了，也就是主题的选择和优化。这样我们就能拥有我们喜欢的博客样式了。在这篇文章中，我将分享我是怎么安装主题，以及怎么对主题进行优化的。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2022-07-15T19:22:13.000Z">
@@ -34,543 +33,2349 @@
 <meta property="article:tag" content="博客">
 <meta property="article:tag" content="网页">
 <meta property="article:tag" content="Next theme">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>Hexo博客主题的选择和优化 - 石说新语</title>
 
-<link rel="canonical" href="http://example.com/2022/07/15/Hexo%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9%E5%92%8C%E4%BC%98%E5%8C%96/">
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
 
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome : false,
-    isPost : true,
-    lang   : 'zh-CN'
-  };
-</script>
 
-  <title>Hexo博客主题的选择和优化 | 修心问道</title>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
   
 
 
 
+  
+<link rel="stylesheet" href="/css/custom.css">
 
 
 
-  <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"shilei165.github.io","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
 
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
 
-</head>
+  
+<meta name="generator" content="Hexo 7.0.0"></head>
 
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
 
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
-  </div>
+<body>
+  
 
-  <div class="site-meta">
+  <header>
+    
 
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">修心问道</h1>
-      <span class="logo-line-after"><i></i></span>
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>石说新语</strong>
     </a>
-  </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/chapters/" target="_self">
+                <i class="iconfont icon-books"></i>
+                <span>章节索引</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/books/daodejing/" target="_self">
+                <i class="iconfont icon-book"></i>
+                <span>新书</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
     </div>
   </div>
-</div>
-
-
-
-
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a>
-
-  </li>
-        <li class="menu-item menu-item-tags">
-
-    <a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a>
-
-  </li>
-        <li class="menu-item menu-item-categories">
-
-    <a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a>
-
-  </li>
-  </ul>
 </nav>
 
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/chapters/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-books"></i>
+                  <span>章节索引</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/books/daodejing/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-book"></i>
+                  <span>新书</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/default.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="Hexo博客主题的选择和优化"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2022-07-15 15:22" pubdate>
+          2022年7月15日
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          6.1k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          26 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
 
 
 
 </div>
-    </header>
 
+  </header>
+
+  <main>
     
-
-
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
-
-          <div class="content post posts-expand">
-            
-
-    
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="zh-CN">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2022/07/15/Hexo%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9%E5%92%8C%E4%BC%98%E5%8C%96/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar-1.gif">
-      <meta itemprop="name" content="Dr. Shi">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="修心问道">
-    </span>
-      <header class="post-header">
-        <h1 class="post-title" itemprop="name headline">
-          Hexo博客主题的选择和优化
-        </h1>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">发表于</span>
-
-              <time title="创建时间：2022-07-15 15:22:13" itemprop="dateCreated datePublished" datetime="2022-07-15T15:22:13-04:00">2022-07-15</time>
-            </span>
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-folder"></i>
-              </span>
-              <span class="post-meta-item-text">分类于</span>
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%9D%82%E8%B0%88/" itemprop="url" rel="index"><span itemprop="name">技术杂谈</span></a>
-                </span>
-                  ，
-                <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-                  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%9D%82%E8%B0%88/Cloud-Web/" itemprop="url" rel="index"><span itemprop="name">Cloud & Web</span></a>
-                </span>
-            </span>
-
-          
-            <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv" style="display: none;">
-              <span class="post-meta-item-icon">
-                <i class="fa fa-eye"></i>
-              </span>
-              <span class="post-meta-item-text">阅读次数：</span>
-              <span id="busuanzi_value_page_pv"></span>
-            </span>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
       
-        <p>在搭建完网站的主体框架之后，我们就要对我们的网站进行“内部装修”工作了，也就是主题的选择和优化。这样我们就能拥有我们喜欢的博客样式了。在这篇文章中，我将分享我是怎么安装主题，以及怎么对主题进行优化的。</p>
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar category-bar" style="margin-right: -1rem">
+    
+
+
+
+
+
+<div class="category-list">
+  
+  
+    
+    
+    
+    <div class="category row nomargin-x">
+      <a class="category-item 
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="技术杂谈"
+        id="heading-328dea36997e1fec47749f6cfb4e12a6" role="tab" data-toggle="collapse" href="#collapse-328dea36997e1fec47749f6cfb4e12a6"
+        aria-expanded="true"
+      >
+        技术杂谈
+        <span class="list-group-count">(112)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse show" id="collapse-328dea36997e1fec47749f6cfb4e12a6"
+           role="tabpanel" aria-labelledby="heading-328dea36997e1fec47749f6cfb4e12a6">
+        
+        
+          
+          
+  <div class="category-post-list">
+    
+    
+  </div>
+
+          
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem 
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Cloud &amp; Web"
+        id="heading-18f6b9bea8b067d24f1210c1d7e7fb1b" role="tab" data-toggle="collapse" href="#collapse-18f6b9bea8b067d24f1210c1d7e7fb1b"
+        aria-expanded="true"
+      >
+        Cloud &amp; Web
+        <span class="list-group-count">(3)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse show" id="collapse-18f6b9bea8b067d24f1210c1d7e7fb1b"
+           role="tabpanel" aria-labelledby="heading-18f6b9bea8b067d24f1210c1d7e7fb1b">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2022/07/15/Hexo%E5%8D%9A%E5%AE%A2%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9%E5%92%8C%E4%BC%98%E5%8C%96/" title="Hexo博客主题的选择和优化"
+           class="list-group-item list-group-item-action
+           active">
+          <span class="category-post">Hexo博客主题的选择和优化</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/13/%E4%BD%BF%E7%94%A8Hexo%E5%85%8D%E8%B4%B9%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/" title="使用Hexo免费搭建个人博客"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">使用Hexo免费搭建个人博客</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/03/%E9%BB%91%E7%BE%A4%E6%99%96nas%E4%BF%9D%E5%A7%86%E7%BA%A7%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B%EF%BC%9A%E6%97%A7%E7%AC%94%E8%AE%B0%E6%9C%AC%E6%94%B9%E9%80%A0%E9%87%8D%E7%94%9F%E6%88%90nas/" title="黑群晖NAS保姆级安装教程：旧笔记本改造重生成NAS"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">黑群晖NAS保姆级安装教程：旧笔记本改造重生成NAS</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Database"
+        id="heading-e307db07b3975fef922a80d07455ee5e" role="tab" data-toggle="collapse" href="#collapse-e307db07b3975fef922a80d07455ee5e"
+        aria-expanded="false"
+      >
+        Database
+        <span class="list-group-count">(1)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-e307db07b3975fef922a80d07455ee5e"
+           role="tabpanel" aria-labelledby="heading-e307db07b3975fef922a80d07455ee5e">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2022/08/02/%E6%95%B0%E6%8D%AE%E5%BA%93--Redis%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E4%BD%BF%E7%94%A8/" title="数据库--Redis的安装和使用"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">数据库--Redis的安装和使用</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Deep Learning"
+        id="heading-6a68b6412b3d8a605c374d3c59e02694" role="tab" data-toggle="collapse" href="#collapse-6a68b6412b3d8a605c374d3c59e02694"
+        aria-expanded="false"
+      >
+        Deep Learning
+        <span class="list-group-count">(12)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-6a68b6412b3d8a605c374d3c59e02694"
+           role="tabpanel" aria-labelledby="heading-6a68b6412b3d8a605c374d3c59e02694">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2023/05/23/DL_01-01_IntroToDeepLearning/" title="Deep Learning-1-1 Linear Classfiers and Gradient Descent"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-1-1 Linear Classfiers and Gradient Descent</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/05/23/DL_01-02_NeuralNetworkBasics/" title="Deep Learning-1-2 Neural Networks"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-1-2 Neural Networks</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/04/DL_01-03_NeuralNetworkOptimization%20-%20Copy/" title="Deep Learning-1-3 Optimization of Deep Neural Networks Overview"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-1-3 Optimization of Deep Neural Networks Overview</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/07/DL_02-01_ConvolutionalNeuralNetworks/" title="Deep Learning-2-1 Convolution and Pooling Layers"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-2-1 Convolution and Pooling Layers</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/08/DL_02-02_ConvolutionalNeuralNetworkArchitectures/" title="Deep Learning-2-2 Convolutional Neural Network Architectures"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-2-2 Convolutional Neural Network Architectures</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/10/DL_02-03_Visualization/" title="Deep Learning-2-3 Visualization"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-2-3 Visualization</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/29/DL_03-01_RecurrentNeuralNetworks/" title="Deep Learning-3-1 Recurrent Neural Networks"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-3-1 Recurrent Neural Networks</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/29/DL_03-02_NLPandWordEmbeddings/" title="Deep Learning-3-2 Natual Language Processing &amp; Word Embeddings"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-3-2 Natual Language Processing &amp; Word Embeddings</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/06/30/DL_03-03_Sequence%20modelsAndAttention%20mechanism%20-%20Copy/" title="Deep Learning-3-3 Sequence models &amp; Attention mechanism"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-3-3 Sequence models &amp; Attention mechanism</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/07/23/DL_04-01_DeepReinforcementLearning/" title="Deep Learning-4-1 Deep Reinforcement Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-4-1 Deep Reinforcement Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/07/23/DL_04-02_%20UnsupervisedandSemi-Supervised/" title="Deep Learning-4-2 Unsupervised and Semi-Supervised Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-4-2 Unsupervised and Semi-Supervised Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/07/23/DL_04-03_%20GenerativeModels/" title="Deep Learning-4-3 Generative Models"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Deep Learning-4-3 Generative Models</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Information Systems"
+        id="heading-4e21bbc21941fef956cf696375a55b3e" role="tab" data-toggle="collapse" href="#collapse-4e21bbc21941fef956cf696375a55b3e"
+        aria-expanded="false"
+      >
+        Information Systems
+        <span class="list-group-count">(14)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-4e21bbc21941fef956cf696375a55b3e"
+           role="tabpanel" aria-labelledby="heading-4e21bbc21941fef956cf696375a55b3e">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2023/01/31/Information_Systems_Chapter_10/" title="Information System 10- Developing Informaiton Systems"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 10- Developing Informaiton Systems</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/05/Information_Systems_Chapter_11/" title="Information System 11- Information-Based Business Processes"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 11- Information-Based Business Processes</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/06/Information_Systems_Chapter_12/" title="Information System 12- Enterprise Information Systems"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 12- Enterprise Information Systems</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/09/Information_Systems_Chapter_13/" title="Information System 13- Information for Electronic Business"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 13- Information for Electronic Business</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/13/Information_Systems_Chapter_14/" title="Information System 14- Information and Knowledge for Business Decision-Making"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 14- Information and Knowledge for Business Decision-Making</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/19/Information_Systems_Chapter_5/" title="Information System 5- Storing and Organizing Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 5- Storing and Organizing Information</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/20/Information_Systems_Chapter_6/" title="Information System 6- Analyzing Information for Business Decision-Making"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 6- Analyzing Information for Business Decision-Making</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/21/Information_Systems_Chapter_7/" title="Information System 7- Transmitting Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 7- Transmitting Information</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/28/Information_Systems_Chapter_8/" title="Information System 8- Securing Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 8- Securing Information</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/29/Information_Systems_Chapter_9/" title="Information System 9- Protecting the Confidentiality and Privacy of Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information System 9- Protecting the Confidentiality and Privacy of Information</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/04/Information_Systems_Chapter_1/" title="Information Systems 1- The Value of Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information Systems 1- The Value of Information</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/05/Information_Systems_Chapter_2/" title="Information Systems 2- Introduction to Information Systems"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information Systems 2- Introduction to Information Systems</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/07/Information_Systems_Chapter_3/" title="Information Systems 3- Evaluating Informaiton"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information Systems 3- Evaluating Informaiton</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/15/Information_Systems_Chapter_4/" title="Information Systems 4- Gaining Strategic Value from Information"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Information Systems 4- Gaining Strategic Value from Information</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Linux"
+        id="heading-edc9f0a5a5d57797bf68e37364743831" role="tab" data-toggle="collapse" href="#collapse-edc9f0a5a5d57797bf68e37364743831"
+        aria-expanded="false"
+      >
+        Linux
+        <span class="list-group-count">(4)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-edc9f0a5a5d57797bf68e37364743831"
+           role="tabpanel" aria-labelledby="heading-edc9f0a5a5d57797bf68e37364743831">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2021/01/01/linux%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-1/" title="Linux学习笔记 - 1"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Linux学习笔记 - 1</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/03/linux%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-2/" title="Linux学习笔记 – 2"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Linux学习笔记 – 2</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/03/linux%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-3/" title="Linux学习笔记-3"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Linux学习笔记-3</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/09/linux%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-4/" title="Linux学习笔记-4"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Linux学习笔记-4</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Machine Learning"
+        id="heading-091fa9121c047db1dd48c3e2ab5f3c91" role="tab" data-toggle="collapse" href="#collapse-091fa9121c047db1dd48c3e2ab5f3c91"
+        aria-expanded="false"
+      >
+        Machine Learning
+        <span class="list-group-count">(23)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-091fa9121c047db1dd48c3e2ab5f3c91"
+           role="tabpanel" aria-labelledby="heading-091fa9121c047db1dd48c3e2ab5f3c91">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2022/08/14/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-4/" title="Machine Learning-Linear Regression with Multiple Variables"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-Linear Regression with Multiple Variables</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/11/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-1/" title="Machine Learning-学习笔记-01-Linear Regression with One Variable"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-01-Linear Regression with One Variable</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/12/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-2/" title="Machine Learning-学习笔记-02-Linear Algebra Review"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-02-Linear Algebra Review</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/13/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-3/" title="Machine Learning-学习笔记-03-MATLAB/Octave toturial"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-03-MATLAB/Octave toturial</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/17/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-6/" title="Machine Learning-学习笔记-06-Logistic Regression"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-06-Logistic Regression</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/18/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-7/" title="Machine Learning-学习笔记-07-Regularization"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-07-Regularization</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/19/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-8/" title="Machine Learning-学习笔记-08-exercise 2 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-08-exercise 2 summary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/20/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-9/" title="Machine Learning-学习笔记-09-Neural Networks:Representation"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-09-Neural Networks:Representation</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/20/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-10/" title="Machine Learning-学习笔记-10-exercise 3 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-10-exercise 3 summary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/25/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-11/" title="Machine Learning-学习笔记-11-Neural Networks:Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-11-Neural Networks:Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/26/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-12/" title="Machine Learning-学习笔记-12-exercise 4 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-12-exercise 4 summary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/29/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-13/" title="Machine Learning-学习笔记-13-Advice for Applying Machine Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-13-Advice for Applying Machine Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/29/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-14/" title="Machine Learning-学习笔记-14-exercise 5 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-14-exercise 5 summary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/31/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-15/" title="Machine Learning-学习笔记-15-Support Vector Machines"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-15-Support Vector Machines</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/02/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-16/" title="Machine Learning-学习笔记-16-exercise 6 summuary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-16-exercise 6 summuary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/05/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-17/" title="Machine Learning-学习笔记-17-Unsupervised Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-17-Unsupervised Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/06/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-18/" title="Machine Learning-学习笔记-18-exercise 7 summuary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-18-exercise 7 summuary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/11/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-19/" title="Machine Learning-学习笔记-19-Anomaly Detection"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-19-Anomaly Detection</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/11/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-20/" title="Machine Learning-学习笔记-20-Recommender Systems"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-20-Recommender Systems</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/12/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-21/" title="Machine Learning-学习笔记-21-execrise 8 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-21-execrise 8 summary</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/13/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-22/" title="Machine Learning-学习笔记-22-Large Scale Machine Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-22-Large Scale Machine Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/09/13/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-23/" title="Machine Learning-学习笔记-23-Application example:Photo OCR"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-23-Application example:Photo OCR</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/16/Machine%20Learning-%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0-5/" title="Machine Learning-学习笔记-5-exercise 1 summary"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning-学习笔记-5-exercise 1 summary</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Machine Learning for Trading"
+        id="heading-a625cf03ae452ce441229409407200bd" role="tab" data-toggle="collapse" href="#collapse-a625cf03ae452ce441229409407200bd"
+        aria-expanded="false"
+      >
+        Machine Learning for Trading
+        <span class="list-group-count">(25)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-a625cf03ae452ce441229409407200bd"
+           role="tabpanel" aria-labelledby="heading-a625cf03ae452ce441229409407200bd">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2023/01/17/ML4T_01-01_ReadingAndPlottingData/" title="Machine Learning for Trading--1-1 Reading and Plotting Data"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-1 Reading and Plotting Data</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/18/ML4T_01-02_WorkingWithMultipleStock/" title="Machine Learning for Trading--1-2 Working with Multiple Stocks"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-2 Working with Multiple Stocks</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/19/ML4T_01-03_ThePowerOfNumpy/" title="Machine Learning for Trading--1-3 The Power of Numpy"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-3 The Power of Numpy</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/20/ML4T_01-04_StatisticalAnalysisOfTimeSeries/" title="Machine Learning for Trading--1-4 Statistical Analysis and Stock Basics"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-4 Statistical Analysis and Stock Basics</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/21/ML4T_01-05_IncompleteData/" title="Machine Learning for Trading--1-5 Incomplete Data"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-5 Incomplete Data</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/22/ML4T_01-06_HistogramsAndScatterPlots/" title="Machine Learning for Trading--1-6 Histograms and Scatter Plots"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-6 Histograms and Scatter Plots</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/23/ML4T_01-07_SharpeRatioAndOtherPortfoiloStatistics/" title="Machine Learning for Trading--1-7 Sharpe Ratio and Other Portfolio Statistics"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-7 Sharpe Ratio and Other Portfolio Statistics</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/01/24/ML4T_01-08_OptimizersBuildingAParameterizedModel/" title="Machine Learning for Trading--1-8 Optimizers Building a Parameterized Model"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--1-8 Optimizers Building a Parameterized Model</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/01/ML4T_02-01_HedgeFundManager/" title="Machine Learning for Trading--2-1 Hedge Fund Manager"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-1 Hedge Fund Manager</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/10/ML4T_02-10_TheEfficient_Frontier/" title="Machine Learning for Trading--2-10 Portfolio Optimization and the Efficient Frontier"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-10 Portfolio Optimization and the Efficient Frontier</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/02/ML4T_02-02_MarketMechanics/" title="Machine Learning for Trading--2-2 Market Mechanics"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-2 Market Mechanics</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/03/ML4T_02-03_WhatIsACompanyWorth/" title="Machine Learning for Trading--2-3 What is a company worth?"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-3 What is a company worth?</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/04/ML4T_02-04_TheCaptical%20AssetsPricingModel/" title="Machine Learning for Trading--2-4 The Capital Assets Pricing Model (CAPM)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-4 The Capital Assets Pricing Model (CAPM)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/05/ML4T_02-05_HowHedgeFundsUseTheCAPM/" title="Machine Learning for Trading--2-5 How Hedge Funds Use the CAPM?"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-5 How Hedge Funds Use the CAPM?</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/06/ML4T_02-06_TechnicalAnalysis/" title="Machine Learning for Trading--2-6 Technical Analysis"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-6 Technical Analysis</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/07/ML4T_02-07_DealingWithData/" title="Machine Learning for Trading--2-7 Dealing With Data"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-7 Dealing With Data</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/08/ML4T_02-08_EfficientMarketHypothesis/" title="Machine Learning for Trading--2-8 Efficient Markets Hypothesis"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-8 Efficient Markets Hypothesis</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/09/ML4T_02-09_TheFundamentalLawOfActivePortfolioManagement/" title="Machine Learning for Trading--2-9 The Fundamental Law Of Active Portfolio Management"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--2-9 The Fundamental Law Of Active Portfolio Management</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/15/ML4T_03-01_HowMachineLearningIsUsedAtAHedgeFund/" title="Machine Learning for Trading--3-1 How Machine Learning is Used at a Hedge Fund?"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-1 How Machine Learning is Used at a Hedge Fund?</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/16/ML4T_03-02_Regression/" title="Machine Learning for Trading--3-2 Regression"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-2 Regression</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/17/ML4T_03-03_AssessingAMachineLearningAlgorithm/" title="Machine Learning for Trading--3-3 Assessing a Machine Learning Algorithm"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-3 Assessing a Machine Learning Algorithm</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/02/18/ML4T_03-04_EnsembleLearners-BaggingAndBoosting/" title="Machine Learning for Trading--3-4 Ensemble Learners- Bagging and Boosting"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-4 Ensemble Learners- Bagging and Boosting</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/03/01/ML4T_03-05_ReinforcementLearning/" title="Machine Learning for Trading--3-5 Reinforcement Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-5 Reinforcement Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/03/02/ML4T_03-06_Q-Learning/" title="Machine Learning for Trading--3-6 Q-Learning"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-6 Q-Learning</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2023/03/03/ML4T_03-07_Dyna/" title="Machine Learning for Trading--3-7 Dyna"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Machine Learning for Trading--3-7 Dyna</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Python"
+        id="heading-a7f5f35426b927411fc9231b56382173" role="tab" data-toggle="collapse" href="#collapse-a7f5f35426b927411fc9231b56382173"
+        aria-expanded="false"
+      >
+        Python
+        <span class="list-group-count">(25)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-a7f5f35426b927411fc9231b56382173"
+           role="tabpanel" aria-labelledby="heading-a7f5f35426b927411fc9231b56382173">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2022/07/20/Python%E5%B8%B8%E7%94%A8%E5%87%BD%E6%95%B0--isinstance()%E5%92%8Ctype()/" title="Python常用函数--isinstance()和type()"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python常用函数--isinstance()和type()</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/06/10/python%E6%95%99%E7%A8%8B--numpy%20as_strided%20function/" title="Python教程--numpy as_strided function"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--numpy as_strided function</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/15/python%E6%95%99%E7%A8%8B-os-%E6%A8%A1%E5%9D%97/" title="Python教程--os 模块"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--os 模块</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/16/python%E6%95%99%E7%A8%8B-%E4%BD%BF%E7%94%A8python%E5%8F%91%E9%80%81%E9%82%AE%E4%BB%B6/" title="Python教程--使用python发送邮件"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--使用python发送邮件</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/17/python%E6%95%99%E7%A8%8B-%E4%BD%BF%E7%94%A8%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F%E6%9D%A5%E9%9A%90%E8%97%8F%E5%AF%86%E7%A0%81/" title="Python教程--使用环境变量来隐藏密码"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--使用环境变量来隐藏密码</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/10/python%E6%95%99%E7%A8%8B-%E5%85%83%E7%BB%84tuple%E5%92%8C%E9%9B%86%E5%90%88set/" title="Python教程--元组(Tuple)和集合(set)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--元组(Tuple)和集合(set)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/12/python%E6%95%99%E7%A8%8B-%E5%87%BD%E6%95%B0function/" title="Python教程--函数(Function)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--函数(Function)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/14/python%E6%95%99%E7%A8%8B-%E5%88%87%E5%89%B2%E5%88%97%E8%A1%A8%E5%92%8C%E5%AD%97%E7%AC%A6%E4%B8%B2/" title="Python教程--切割列表和字符串"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--切割列表和字符串</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/09/python%E6%95%99%E7%A8%8B-%E5%88%97%E8%A1%A8list/" title="Python教程--列表(List）"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--列表(List）</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/13/python%E6%95%99%E7%A8%8B-%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8-pip/" title="Python教程--包管理器-pip"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--包管理器-pip</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/09/python%E6%95%99%E7%A8%8B-%E5%9C%A8windows%E5%92%8Cmac%E4%B8%8A%E5%AE%89%E8%A3%85%E5%92%8C%E8%AE%BE%E7%BD%AEpython/" title="Python教程--在windows和mac上安装和设置python"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--在windows和mac上安装和设置python</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/09/python%E6%95%99%E7%A8%8B-%E5%AD%97%E7%AC%A6%E4%B8%B2string/" title="Python教程--字符串(String)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--字符串(String)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/13/python%E6%95%99%E7%A8%8B-%E5%AF%BC%E5%85%A5%E6%A8%A1%E5%9D%97%E5%92%8C%E6%A0%87%E5%87%86%E5%BA%93import-modules-and-standard-library/" title="Python教程--导入模块和标准库(Import Modules and Standard Library)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--导入模块和标准库(Import Modules and Standard Library)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/11/python%E6%95%99%E7%A8%8B-%E5%BE%AA%E7%8E%AFloops-and-iterations/" title="Python教程--循环(Loops and Iterations)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--循环(Loops and Iterations)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/14/python%E6%95%99%E7%A8%8B-%E6%8E%A8%E5%AF%BC%E5%BC%8Fcomperhension/" title="Python教程--推导式(Comperhension)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--推导式(Comperhension)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/09/python%E6%95%99%E7%A8%8B-%E6%95%B0%E5%AD%97number/" title="Python教程--数字(Number)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--数字(Number)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/31/Python%E6%95%99%E7%A8%8B--%E6%96%87%E4%BB%B6%E7%9A%84%E5%AD%98%E5%82%A8%E4%B8%8E%E8%AF%BB%E5%8F%96/" title="Python教程--文件的存储与读取"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--文件的存储与读取</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/12/python%E6%95%99%E7%A8%8B-%E6%9D%A1%E4%BB%B6%E5%88%A4%E6%96%ADif-elif-else/" title="Python教程--条件判断(if, elif, else)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--条件判断(if, elif, else)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/13/python%E6%95%99%E7%A8%8B-%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83virtual-environment/" title="Python教程--虚拟环境(Virtual Environment)"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程--虚拟环境(Virtual Environment)</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/10/python%E6%95%99%E7%A8%8B-%E5%AD%97%E5%85%B8dictionary%EF%BC%89/" title="Python教程–字典(Dictionary）"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python教程–字典(Dictionary）</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/28/Python%E7%BD%91%E7%BB%9C%E7%88%AC%E8%99%AB--requests%E5%BA%93%E5%9F%BA%E6%9C%AC%E7%94%A8%E6%B3%95/" title="Python网络爬虫--requests库基本用法"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python网络爬虫--requests库基本用法</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/30/Python%E7%BD%91%E7%BB%9C%E7%88%AC%E8%99%AB--requests%E5%BA%93%E8%BF%9B%E9%98%B6/" title="Python网络爬虫--requests库进阶"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python网络爬虫--requests库进阶</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/22/Python%E7%88%AC%E8%99%AB--urllib%E8%AF%B7%E6%B1%82%E5%BA%93%E7%9A%84%E7%94%A8%E6%B3%95/" title="Python网络爬虫--urllib请求库的用法"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python网络爬虫--urllib请求库的用法</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/20/Python%E7%BD%91%E7%BB%9C%E7%88%AC%E8%99%AB--%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93%E6%80%BB%E7%BB%93/" title="Python网络爬虫--第三方库"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">Python网络爬虫--第三方库</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/08/10/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Python%E6%93%8D%E4%BD%9CRedis%E6%95%B0%E6%8D%AE%E5%BA%93/" title="如何使用Python来操作Redis数据库"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">如何使用Python来操作Redis数据库</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Raspberry Pi &amp; Arduino"
+        id="heading-b7c33ccdb646cfa3e4f869129fb88bc9" role="tab" data-toggle="collapse" href="#collapse-b7c33ccdb646cfa3e4f869129fb88bc9"
+        aria-expanded="false"
+      >
+        Raspberry Pi &amp; Arduino
+        <span class="list-group-count">(3)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-b7c33ccdb646cfa3e4f869129fb88bc9"
+           role="tabpanel" aria-labelledby="heading-b7c33ccdb646cfa3e4f869129fb88bc9">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2021/01/06/%E6%80%8E%E4%B9%88%E8%AE%BE%E7%BD%AEmac%E5%92%8C%E6%A0%91%E8%8E%93%E6%B4%BEraspberry-pi%E4%B9%8B%E9%97%B4%E7%9A%84%E6%96%87%E4%BB%B6%E5%85%B1%E4%BA%AB-afp%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B/" title="怎么设置Mac和树莓派(Raspberry Pi)之间的文件共享  AFP设置教程"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">怎么设置Mac和树莓派(Raspberry Pi)之间的文件共享  AFP设置教程</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/01/%E6%A0%91%E8%8E%93%E6%B4%BEraspberry-pi-%E5%9C%A8mac%E4%B8%8A%E5%81%9A%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD/" title="树莓派(Raspberry Pi) 在mac上做系统备份"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">树莓派(Raspberry Pi) 在mac上做系统备份</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2021/01/01/%E9%85%8D%E6%9C%89led%E9%9F%B3%E9%98%B6%E6%98%BE%E7%A4%BA%E7%9A%84%E8%9C%82%E9%B8%A3%E5%A5%8F%E4%B9%90%E5%99%A8/" title="配有LED音阶显示的Arduino蜂鸣奏乐器"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">配有LED音阶显示的Arduino蜂鸣奏乐器</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+    
+    
+    
+    <div class="category-sub row nomargin-x">
+      <a class="category-subitem collapsed
+          list-group-item category-item-action col-10 col-md-11 col-xm-11" title="Windows"
+        id="heading-aea23489ce3aa9b6406ebb28e0cda430" role="tab" data-toggle="collapse" href="#collapse-aea23489ce3aa9b6406ebb28e0cda430"
+        aria-expanded="false"
+      >
+        Windows
+        <span class="list-group-count">(2)</span>
+        <i class="iconfont icon-arrowright"></i>
+      </a>
+      
+      <div class="category-collapse collapse " id="collapse-aea23489ce3aa9b6406ebb28e0cda430"
+           role="tabpanel" aria-labelledby="heading-aea23489ce3aa9b6406ebb28e0cda430">
+        
+        
+          
+  <div class="category-post-list">
+    
+    
+      
+      
+        <a href="/2022/07/10/%E4%BD%BF%E7%94%A8schtasks%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%AE%9A%E6%97%B6windows%E4%BB%BB%E5%8A%A1/" title="使用SCHTASKS命令执行定时Windows任务"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">使用SCHTASKS命令执行定时Windows任务</span>
+        </a>
+      
+    
+      
+      
+        <a href="/2022/07/19/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Taskkill%E5%91%BD%E4%BB%A4%E6%9D%A5%E5%AE%9A%E6%97%B6%E5%85%B3%E9%97%AD%E4%BB%BB%E5%8A%A1%E6%88%96%E7%A8%8B%E5%BA%8F/" title="如何使用Taskkill命令来定时关闭任务或程序"
+           class="list-group-item list-group-item-action
+           ">
+          <span class="category-post">如何使用Taskkill命令来定时关闭任务或程序</span>
+        </a>
+      
+    
+  </div>
+
+        
+      </div>
+    </div>
+  
+        
+      </div>
+    </div>
+  
+</div>
+
+
+  </aside>
+
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">Hexo博客主题的选择和优化</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <p>在搭建完网站的主体框架之后，我们就要对我们的网站进行“内部装修”工作了，也就是主题的选择和优化。这样我们就能拥有我们喜欢的博客样式了。在这篇文章中，我将分享我是怎么安装主题，以及怎么对主题进行优化的。</p>
 <span id="more"></span>
 <hr>
 <h1 id="一、主题的选择"><a href="#一、主题的选择" class="headerlink" title="一、主题的选择"></a><strong>一、主题的选择</strong></h1><p>第一个问题，怎么样选择适合自己的主题呢？Hexo的官方主题页展示了三百多个主题的样式，大家可以逐个浏览，找到自己心仪的主题。官网地址如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://hexo.io/themes/</span><br></pre></td></tr></table></figure>
+<figure class="highlight awk"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs awk">https:<span class="hljs-regexp">//</span>hexo.io<span class="hljs-regexp">/themes/</span><br></code></pre></td></tr></table></figure>
 <p>在选择好主题之后，就可以进行安装了。这里以我选择的Next主题为例进行讲解。在github中搜索hexo next theme，就可以找到与这个主题相关的项目文件。然后在本地计算机Hexo的文件中使用如下git命令，对主题进行下载：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git clone https://github.com/theme-next/hexo-theme-next themes/next</span><br></pre></td></tr></table></figure>
+<figure class="highlight awk"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs awk">git clone https:<span class="hljs-regexp">//gi</span>thub.com<span class="hljs-regexp">/theme-next/</span>hexo-theme-<span class="hljs-keyword">next</span> themes/<span class="hljs-keyword">next</span><br></code></pre></td></tr></table></figure>
 <p>其中，<a target="_blank" rel="noopener" href="https://github.com/theme-next/hexo-theme-next">https://github.com/theme-next/hexo-theme-next</a> 为这个项目所对应的地址，themes&#x2F;next为本地计算机的存储目录。</p>
 <p>一般来说，都有主题说明文件README.md，注意仔细阅读此文档，并且按照文件配置主题信息即可。</p>
 <h1 id="二、主题的启用"><a href="#二、主题的启用" class="headerlink" title="二、主题的启用"></a><strong>二、主题的启用</strong></h1><p>在下载好主题之后，我们要对Hexo根目录下的配置文件_config.yml进行修改，从而启用我们的主题。搜索并找到theme，然后在后面填写主题的名称。比如我选的Next主题配置好之后的相关代码如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"># Extensions</span><br><span class="line">## Plugins: https://hexo.io/plugins/</span><br><span class="line">## Themes: https://hexo.io/themes/</span><br><span class="line">theme: next</span><br></pre></td></tr></table></figure>
+<figure class="highlight clean"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs clean"># Extensions<br>## Plugins: https:<span class="hljs-comment">//hexo.io/plugins/</span><br>## Themes: https:<span class="hljs-comment">//hexo.io/themes/</span><br>theme: next<br></code></pre></td></tr></table></figure>
 <p>保存这个文件，然后同样使用下面的三联git命令来对网站进行更新和部署：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo c</span><br><span class="line">hexo g</span><br><span class="line">hexo d</span><br></pre></td></tr></table></figure>
+<figure class="highlight ebnf"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs ebnf"><span class="hljs-attribute">hexo c</span><br><span class="hljs-attribute">hexo g</span><br><span class="hljs-attribute">hexo d</span><br></code></pre></td></tr></table></figure>
 <p>这时候如果查看我们的网站，就会发现主题已经成功启用。</p>
 <h1 id="三、主题的优化"><a href="#三、主题的优化" class="headerlink" title="三、主题的优化"></a><strong>三、主题的优化</strong></h1><p>虽然主题已经成功启动，但对于追求完美的我们来说，我们还远远不能满足。我们还需要对主体进行进一步的优化，从而满足我们的个性化需求。在这里，我给大家分享一下我都做了哪些修改吧。</p>
 <p>Hexo对主题的优化，完全是以代码形式来呈现的。所以，首先我们要找到这个主题的配置文件。这个文件的路径为Hexo&#x2F;themes&#x2F;next&#x2F;_config.yml。一般来说，里面的注释会非常详细的解释每一部分代码的功能，我们只需要根据提示来做出相应的修改就可以了。这里还以我所使用的next主题为例来进行讲解。</p>
 <h2 id="1-修改网站的logo"><a href="#1-修改网站的logo" class="headerlink" title="1. 修改网站的logo"></a>1. 修改网站的logo</h2><p>网站logo最好使用Adobe Illustrator来制作矢量图，这样文件会比较小，容易加载，清晰度还比较高。在制作完成之后，输出为合适的分辨率和格式即可。我使用Adobe Illustrator制作了logo，并且输出了分率为16×16, 32×32的不同大小的png格式图片，以及SVG格式的矢量图。<br>然后将图片储存在Hexo\themes\next\source\images文件夹中，并且将相应的文件名复制到主题配置文件中相应的地方来对这些图片进行链接。我的配置如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"># ---------------------------------------------------------------</span><br><span class="line"># Site Information Settings</span><br><span class="line"># See: https://theme-next.org/docs/getting-started/</span><br><span class="line"># ---------------------------------------------------------------</span><br><span class="line"></span><br><span class="line">favicon:</span><br><span class="line">  small: /images/favicon-16x16-Shi.png</span><br><span class="line">  medium: /images/favicon-32x32-Shi.png</span><br><span class="line">  apple_touch_icon: /images/apple-touch-icon-next.png</span><br><span class="line">  safari_pinned_tab: /images/logo-Shi.svg</span><br><span class="line">  #android_manifest: /images/manifest.json</span><br><span class="line">  #ms_browserconfig: /images/browserconfig.xml</span><br></pre></td></tr></table></figure>
+<figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs dts"><span class="hljs-meta"># ---------------------------------------------------------------</span><br><span class="hljs-meta"># Site Information Settings</span><br><span class="hljs-meta"># See: https:<span class="hljs-comment">//theme-next.org/docs/getting-started/</span></span><br><span class="hljs-meta"># ---------------------------------------------------------------</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">favicon:</span><br><span class="hljs-symbol">  small:</span> <span class="hljs-keyword">/images/</span>favicon<span class="hljs-number">-16</span>x16-Shi.png<br><span class="hljs-symbol">  medium:</span> <span class="hljs-keyword">/images/</span>favicon<span class="hljs-number">-32</span>x32-Shi.png<br><span class="hljs-symbol">  apple_touch_icon:</span> <span class="hljs-keyword">/images/</span>apple-touch-icon-next.png<br><span class="hljs-symbol">  safari_pinned_tab:</span> <span class="hljs-keyword">/images/</span>logo-Shi.svg<br>  <span class="hljs-meta">#android_manifest: /images/manifest.json</span><br>  <span class="hljs-meta">#ms_browserconfig: /images/browserconfig.xml</span><br></code></pre></td></tr></table></figure>
 <h2 id="2-主题风格设定"><a href="#2-主题风格设定" class="headerlink" title="2. 主题风格设定"></a>2. 主题风格设定</h2><p>一般来说，同一个主题会有不同的风格。比如next主题就包含了Muse，Mist，Pisces，和Gemini四种不同的风格。默认风格为Muse，但并不是我最喜欢的样式，所以我在尝试了所有风格之后，选择了Gemini的格式。我们只需要将所选风格前面的#去掉就可以使用这个风格了。下面是我修改之后的相关代码：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"># ---------------------------------------------------------------</span><br><span class="line"># Scheme Settings</span><br><span class="line"># ---------------------------------------------------------------</span><br><span class="line"></span><br><span class="line"># Schemes</span><br><span class="line"># scheme: Muse</span><br><span class="line"># scheme: Mist</span><br><span class="line"># scheme: Pisces</span><br><span class="line">scheme: Gemini</span><br></pre></td></tr></table></figure>
+<figure class="highlight avrasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs avrasm"><span class="hljs-meta"># ---------------------------------------------------------------</span><br><span class="hljs-meta"># Scheme Settings</span><br><span class="hljs-meta"># ---------------------------------------------------------------</span><br><br><span class="hljs-meta"># Schemes</span><br><span class="hljs-meta"># scheme: Muse</span><br><span class="hljs-meta"># scheme: Mist</span><br><span class="hljs-meta"># scheme: Pisces</span><br><span class="hljs-symbol">scheme:</span> Gemini<br></code></pre></td></tr></table></figure>
 <h2 id="3-侧边栏设置"><a href="#3-侧边栏设置" class="headerlink" title="3. 侧边栏设置"></a>3. 侧边栏设置</h2><p>我们也可以对网站的侧边栏进行设置，比如调整侧边栏位置，展示我们的头像，显示分类和标签，还有显示其他网页以及社交媒体的链接。<br>首先，我将侧边栏替换为了自己的专属头像（图片存储区域为themes&#x2F;next&#x2F;images&#x2F;avatar-1.gif)， 修改区域如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"># Sidebar Avatar</span><br><span class="line">avatar:</span><br><span class="line">  # Replace the default image and set the url here.</span><br><span class="line">  url: /images/avatar-1.gif</span><br><span class="line">  # If true, the avatar will be dispalyed in circle.</span><br><span class="line">  rounded: false</span><br><span class="line">  # If true, the avatar will be rotated with the cursor.</span><br><span class="line">  rotated: false</span><br></pre></td></tr></table></figure>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># Sidebar Avatar</span><br><span class="hljs-attr">avatar:</span><br>  <span class="hljs-comment"># Replace the default image and set the url here.</span><br>  <span class="hljs-attr">url:</span> <span class="hljs-string">/images/avatar-1.gif</span><br>  <span class="hljs-comment"># If true, the avatar will be dispalyed in circle.</span><br>  <span class="hljs-attr">rounded:</span> <span class="hljs-literal">false</span><br>  <span class="hljs-comment"># If true, the avatar will be rotated with the cursor.</span><br>  <span class="hljs-attr">rotated:</span> <span class="hljs-literal">false</span><br></code></pre></td></tr></table></figure>
 <p>其次，我链接上了我一直使用的个人博客网址，修改如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">links_settings:</span><br><span class="line">  icon: fa fa-link</span><br><span class="line">  title: links</span><br><span class="line">  # Available values: block | inline</span><br><span class="line">  layout: block</span><br><span class="line"></span><br><span class="line">links:</span><br><span class="line">  石磊磊的个人站点: https://shileilei.com</span><br></pre></td></tr></table></figure>
+<figure class="highlight nestedtext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs nestedtext"><span class="hljs-attribute">links_settings</span><span class="hljs-punctuation">:</span><br>  <span class="hljs-attribute">icon</span><span class="hljs-punctuation">:</span> <span class="hljs-string">fa fa-link</span><br>  <span class="hljs-attribute">title</span><span class="hljs-punctuation">:</span> <span class="hljs-string">links</span><br>  <span class="hljs-comment"># Available values: block | inline</span><br>  <span class="hljs-attribute">layout</span><span class="hljs-punctuation">:</span> <span class="hljs-string">block</span><br><br><span class="hljs-attribute">links</span><span class="hljs-punctuation">:</span><br>  <span class="hljs-attribute">石磊磊的个人站点</span><span class="hljs-punctuation">:</span> <span class="hljs-string">https://shileilei.com</span><br></code></pre></td></tr></table></figure>
 <h2 id="4-博客文章设置"><a href="#4-博客文章设置" class="headerlink" title="4. 博客文章设置"></a>4. 博客文章设置</h2><p>对博客的格式，我也做了一些相应的改动。由于默认的是显示item text，比如会显示“发布日期”，“分类”等等这几个字符。我将item_text设置为了false从而取消了这些字符的显示，具体参数如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"># Post meta display settings</span><br><span class="line">post_meta:</span><br><span class="line">  item_text: false</span><br><span class="line">  created_at: true</span><br><span class="line">  updated_at:</span><br><span class="line">    enable: false</span><br><span class="line">    another_day: true</span><br><span class="line">  categories: true</span><br></pre></td></tr></table></figure>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># Post meta display settings</span><br><span class="hljs-attr">post_meta:</span><br>  <span class="hljs-attr">item_text:</span> <span class="hljs-literal">false</span><br>  <span class="hljs-attr">created_at:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-attr">updated_at:</span><br>    <span class="hljs-attr">enable:</span> <span class="hljs-literal">false</span><br>    <span class="hljs-attr">another_day:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-attr">categories:</span> <span class="hljs-literal">true</span><br></code></pre></td></tr></table></figure>
 <h2 id="5-打赏设置"><a href="#5-打赏设置" class="headerlink" title="5. 打赏设置"></a>5. 打赏设置</h2><p>我也对文章进行了打赏设置，从而在每篇文章的底部都会显示微信和支付宝的打赏二维码。首先，我们要从微信和支付宝上面获取打赏二维码，然后将图片保持在前面一直反复提到的themes&#x2F;next&#x2F;images&#x2F;文件夹中，并且修改文件名为wechatpay.png和alipay.png。然后相关参数的设置如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"># Reward (Donate)</span><br><span class="line"># Front-matter variable (unsupport animation).</span><br><span class="line">reward_settings:</span><br><span class="line">  # If true, reward will be displayed in every article by default.</span><br><span class="line">  enable: true</span><br><span class="line">  animation: false</span><br><span class="line">  comment: 您的支持将鼓励我继续创作</span><br><span class="line"></span><br><span class="line">reward:</span><br><span class="line">  wechatpay: /images/wechatpay.png</span><br><span class="line">  alipay: /images/alipay.png</span><br><span class="line">  #paypal: /images/paypal.png</span><br><span class="line">  #bitcoin: /images/bitcoin.png</span><br></pre></td></tr></table></figure>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># Reward (Donate)</span><br><span class="hljs-comment"># Front-matter variable (unsupport animation).</span><br><span class="hljs-attr">reward_settings:</span><br>  <span class="hljs-comment"># If true, reward will be displayed in every article by default.</span><br>  <span class="hljs-attr">enable:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-attr">animation:</span> <span class="hljs-literal">false</span><br>  <span class="hljs-attr">comment:</span> <span class="hljs-string">您的支持将鼓励我继续创作</span><br><br><span class="hljs-attr">reward:</span><br>  <span class="hljs-attr">wechatpay:</span> <span class="hljs-string">/images/wechatpay.png</span><br>  <span class="hljs-attr">alipay:</span> <span class="hljs-string">/images/alipay.png</span><br>  <span class="hljs-comment">#paypal: /images/paypal.png</span><br>  <span class="hljs-comment">#bitcoin: /images/bitcoin.png</span><br></code></pre></td></tr></table></figure>
 <h2 id="6-SEO设置"><a href="#6-SEO设置" class="headerlink" title="6. SEO设置"></a>6. SEO设置</h2><p>为了可以让搜索引擎抓取到我们的页面，让更多的人看到我们的文章，我们就需要对SEO进行一些设置。具体可以参照下面几个网站的说明来进行设置，这里就不再赘述：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">https://www.google.com/webmasters</span><br><span class="line">https://www.bing.com/webmaster</span><br><span class="line">https://webmaster.yandex.ru</span><br><span class="line">https://ziyuan.baidu.com/site</span><br></pre></td></tr></table></figure>
+<figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs dts"><span class="hljs-symbol">https:</span><span class="hljs-comment">//www.google.com/webmasters</span><br><span class="hljs-symbol">https:</span><span class="hljs-comment">//www.bing.com/webmaster</span><br><span class="hljs-symbol">https:</span><span class="hljs-comment">//webmaster.yandex.ru</span><br><span class="hljs-symbol">https:</span><span class="hljs-comment">//ziyuan.baidu.com/site</span><br></code></pre></td></tr></table></figure>
 <h2 id="7-评论区设置"><a href="#7-评论区设置" class="headerlink" title="7.评论区设置"></a>7.评论区设置</h2><p>因为Hexo所生成的是纯静态网页，所以我们需要借助第三方的插件才可以实现评论功能。Next主题提供了changyan，disqus，disqusjs，gitalk，livere和valine多种插件的选择。在做了一些research之后，最终选择了disqus这个第三方插件。</p>
 <p>在设置这个插件的时候，我们只需要去Disqus首页注册–&gt;点击”Get Started”–&gt;选择”I want to install Disqus on my site”–&gt;输入WebsitName–&gt;选择网站类别–&gt;Create a new site–&gt;选择“I don’t see my platform listed, install manually with Universal Code”–&gt;点击“Complete Setup”。完成上面这些操作之后，确保找到Disqus分配的shortname。然后我们将这个shortname复制粘贴到next主题的配置文件中，就完成了评论区的配置。具体参数如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"># Multiple Comment System Support</span><br><span class="line">comments:</span><br><span class="line">  # Available values: tabs | buttons</span><br><span class="line">  style: tabs</span><br><span class="line">  # Choose a comment system to be displayed by default.</span><br><span class="line">  # Available values: changyan | disqus | disqusjs | gitalk | livere | valine</span><br><span class="line">  active: disqus</span><br><span class="line">  # Setting `true` means remembering the comment system selected by the visitor.</span><br><span class="line">  storage: true</span><br><span class="line">  # Lazyload all comment systems.</span><br><span class="line">  lazyload: false</span><br><span class="line">  # Modify texts or order for any navs, here are some examples.</span><br><span class="line">  nav:</span><br><span class="line">    #disqus:</span><br><span class="line">    #  text: Load Disqus</span><br><span class="line">    #  order: -1</span><br><span class="line">    #gitalk:</span><br><span class="line">    #  order: -2</span><br><span class="line"></span><br><span class="line"># Disqus</span><br><span class="line">disqus:</span><br><span class="line">  enable: true</span><br><span class="line">  shortname: https-shilei165-github-io</span><br><span class="line">  count: true</span><br><span class="line">  #post_meta_order: 0</span><br></pre></td></tr></table></figure>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># Multiple Comment System Support</span><br><span class="hljs-attr">comments:</span><br>  <span class="hljs-comment"># Available values: tabs | buttons</span><br>  <span class="hljs-attr">style:</span> <span class="hljs-string">tabs</span><br>  <span class="hljs-comment"># Choose a comment system to be displayed by default.</span><br>  <span class="hljs-comment"># Available values: changyan | disqus | disqusjs | gitalk | livere | valine</span><br>  <span class="hljs-attr">active:</span> <span class="hljs-string">disqus</span><br>  <span class="hljs-comment"># Setting `true` means remembering the comment system selected by the visitor.</span><br>  <span class="hljs-attr">storage:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-comment"># Lazyload all comment systems.</span><br>  <span class="hljs-attr">lazyload:</span> <span class="hljs-literal">false</span><br>  <span class="hljs-comment"># Modify texts or order for any navs, here are some examples.</span><br>  <span class="hljs-attr">nav:</span><br>    <span class="hljs-comment">#disqus:</span><br>    <span class="hljs-comment">#  text: Load Disqus</span><br>    <span class="hljs-comment">#  order: -1</span><br>    <span class="hljs-comment">#gitalk:</span><br>    <span class="hljs-comment">#  order: -2</span><br><br><span class="hljs-comment"># Disqus</span><br><span class="hljs-attr">disqus:</span><br>  <span class="hljs-attr">enable:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-attr">shortname:</span> <span class="hljs-string">https-shilei165-github-io</span><br>  <span class="hljs-attr">count:</span> <span class="hljs-literal">true</span><br>  <span class="hljs-comment">#post_meta_order: 0</span><br></code></pre></td></tr></table></figure>
 <p>在首次设置的时候，遇到了很多难题。下面这两篇文章给了我很多启发，大家也可以参考一下。<br><a target="_blank" rel="noopener" href="https://theme-next.js.org/docs/third-party-services/comments">https://theme-next.js.org/docs/third-party-services/comments</a><br><a target="_blank" rel="noopener" href="https://titangene.github.io/article/hexo-disqus.html">https://titangene.github.io/article/hexo-disqus.html</a></p>
 <p>如果重新部署，就会发现所有的博客和页面下面都会出现评论区。如果我们对某个页面不想展示留言，我们还需要做一些调整。比如我们不想在“关于”页面下展示留言板，我们就需要找到这个页面对应的md文件，储存在Hexo\source\文件夹中。打开这个md文件，然后添加一行comments: false，就可以关闭此页面的留言板功能了。具体如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">---</span><br><span class="line">title: 关于博主</span><br><span class="line">date: 2022-07-13 19:57:12</span><br><span class="line">comments: false</span><br><span class="line">---</span><br><span class="line">**&lt;center&gt;石磊磊&lt;/center&gt;**</span><br></pre></td></tr></table></figure>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-meta">---</span><br><span class="hljs-attr">title:</span> <span class="hljs-string">关于博主</span><br><span class="hljs-attr">date:</span> <span class="hljs-number">2022-07-13 19:57:12</span><br><span class="hljs-attr">comments:</span> <span class="hljs-literal">false</span><br><span class="hljs-meta">---</span><br><span class="hljs-string">**&lt;center&gt;石磊磊&lt;/center&gt;**</span><br></code></pre></td></tr></table></figure>
 
 <h2 id="8-修改站点名和作者"><a href="#8-修改站点名和作者" class="headerlink" title="8. 修改站点名和作者"></a>8. 修改站点名和作者</h2><p>然后，我们还需要对网站的Title和Author进行修改。这样我们的网站名和作者才能展示到网站上。打开Hexo主目录下的_config.yml文件，然后定位到# Site对上面的参数进行设置。比我，我想把博客站点名设置为“石磊磊的个人站点”，并且把作者设置为“石磊磊”，参数如下：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"># Site</span><br><span class="line">title: 石磊磊的个人站点</span><br><span class="line">subtitle: &#x27;&#x27;</span><br><span class="line">description: &#x27;&#x27;</span><br><span class="line">keywords:</span><br><span class="line">author: 石磊磊</span><br><span class="line">language: zh-CN</span><br><span class="line">timezone: &#x27;&#x27;</span><br></pre></td></tr></table></figure>
+<figure class="highlight vbnet"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs vbnet"># Site<br><span class="hljs-symbol">title:</span> 石磊磊的个人站点<br><span class="hljs-symbol">subtitle:</span> <span class="hljs-comment">&#x27;&#x27;</span><br><span class="hljs-symbol">description:</span> <span class="hljs-comment">&#x27;&#x27;</span><br><span class="hljs-symbol">keywords:</span><br><span class="hljs-symbol">author:</span> 石磊磊<br><span class="hljs-symbol">language:</span> zh-CN<br><span class="hljs-symbol">timezone:</span> <span class="hljs-comment">&#x27;&#x27;</span><br></code></pre></td></tr></table></figure>
 
 <h2 id="9-设置Hexo-next主题分类多层级描述"><a href="#9-设置Hexo-next主题分类多层级描述" class="headerlink" title="9. 设置Hexo-next主题分类多层级描述"></a>9. 设置Hexo-next主题分类多层级描述</h2><p>在转移文章的时候，我发现了一个文章分类的问题。同一篇文章可能分属不同的类别，但系统会默认所属的所有的类别是同级别的文章，从而在分类(categories)一栏显得十分混乱。比如我写的《Linux学习笔记-1》属于Linux分类，但同时还有一个父类技术杂谈。在直接从wordpress把文章转移过来的时候，系统就会同时显示这两个类别，在分类的页面中就会显得十分没有层次感。这时候我们就需要对文章的类别进行分层。<br>首先，我们需要将文章中的</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">categories:</span><br><span class="line">  - - Linux</span><br><span class="line">  - - 技术杂谈</span><br></pre></td></tr></table></figure>
+<figure class="highlight nestedtext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs nestedtext"><span class="hljs-attribute">categories</span><span class="hljs-punctuation">:</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-string">- Linux</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-string">- 技术杂谈</span><br></code></pre></td></tr></table></figure>
 <p>改为</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">categories:</span><br><span class="line">  - 技术杂谈</span><br><span class="line">  - Linux</span><br></pre></td></tr></table></figure>
+<figure class="highlight nestedtext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs nestedtext"><span class="hljs-attribute">categories</span><span class="hljs-punctuation">:</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-string">技术杂谈</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-string">Linux</span><br></code></pre></td></tr></table></figure>
 <p>这样Linux就会默认为是技术杂谈的子类，而不是并列分类。如果需要将文章同时添加到多个同级别的类，我们可以参考下面这篇文章：</p>
 <p><a target="_blank" rel="noopener" href="https://cs-cshi.github.io/hexo-blog/Hexo-NexT%20%E5%88%86%E7%B1%BB%E5%A4%9A%E5%B1%82%E7%BA%A7%E6%8F%8F%E8%BF%B0/">Hexo-NexT 分类多层级描述</a></p>
 <p>同时为了增加分类的层次感，我们也可以修改&#x2F;themes&#x2F;next&#x2F;source&#x2F;css&#x2F;_common&#x2F;components&#x2F;pages&#x2F;categories.styl代码.category-list-child 的 padding-left 属性改为 60px。</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">.category-list-child &#123;</span><br><span class="line">  padding-left: 60px;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs css"><span class="hljs-selector-class">.category-list-child</span> &#123;<br>  <span class="hljs-attribute">padding-left</span>: <span class="hljs-number">60px</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
 <p>另外如果需要对标签和文档进行进一步的美化，我们可以参考下面这篇文章：</p>
 <p><a target="_blank" rel="noopener" href="https://jrbcode.gitee.io/posts/be9758cd.html">Hexo+NexT博客归档&#x2F;标签&#x2F;分类页美化</a></p>
 <p>到此，我们的“装修”工作就到一个段落了。当然，你也可以继续对其他任何地方进行个性化的修改。在修改完成之后，记得同样使用下面的三联git命令来对网站进行更新和部署：</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">hexo c</span><br><span class="line">hexo g</span><br><span class="line">hexo d</span><br></pre></td></tr></table></figure>
-<p>这时候如果查看我们的网站 <a target="_blank" rel="noopener" href="https://shilei165.github.io/">https://shilei165.github.io/</a> 就会发现所有修改已经成功启用。</p>
+<figure class="highlight ebnf"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs ebnf"><span class="hljs-attribute">hexo c</span><br><span class="hljs-attribute">hexo g</span><br><span class="hljs-attribute">hexo d</span><br></code></pre></td></tr></table></figure>
+<p>这时候如果查看我们的网站 <a href="https://shilei165.github.io/">https://shilei165.github.io/</a> 就会发现所有修改已经成功启用。</p>
 <hr>
 
-    </div>
-
-    
-    
-    
-        <div class="reward-container">
-  <div>您的支持将鼓励我继续创作</div>
-  <button onclick="var qr = document.getElementById('qr'); qr.style.display = (qr.style.display === 'none') ? 'block' : 'none';">
-    打赏
-  </button>
-  <div id="qr" style="display: none;">
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
       
-      <div style="display: inline-block;">
-        <img src="/images/wechatpay.png" alt="Dr. Shi 微信支付">
-        <p>微信支付</p>
-      </div>
-      
-      <div style="display: inline-block;">
-        <img src="/images/alipay.png" alt="Dr. Shi 支付宝">
-        <p>支付宝</p>
-      </div>
 
-  </div>
-</div>
-
-
-      <footer class="post-footer">
-          <div class="post-tags">
-              <a href="/tags/Hexo/" rel="tag"># Hexo</a>
-              <a href="/tags/%E5%8D%9A%E5%AE%A2/" rel="tag"># 博客</a>
-              <a href="/tags/%E7%BD%91%E9%A1%B5/" rel="tag"># 网页</a>
-              <a href="/tags/Next-theme/" rel="tag"># Next theme</a>
-          </div>
-
-        
-
-
-        
-    <div class="post-nav">
-      <div class="post-nav-item">
-    <a href="/2022/07/13/%E4%BD%BF%E7%94%A8Hexo%E5%85%8D%E8%B4%B9%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/" rel="prev" title="使用Hexo免费搭建个人博客">
-      <i class="fa fa-chevron-left"></i> 使用Hexo免费搭建个人博客
-    </a></div>
-      <div class="post-nav-item">
-    <a href="/2022/07/19/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Taskkill%E5%91%BD%E4%BB%A4%E6%9D%A5%E5%AE%9A%E6%97%B6%E5%85%B3%E9%97%AD%E4%BB%BB%E5%8A%A1%E6%88%96%E7%A8%8B%E5%BA%8F/" rel="next" title="如何使用Taskkill命令来定时关闭任务或程序">
-      如何使用Taskkill命令来定时关闭任务或程序 <i class="fa fa-chevron-right"></i>
-    </a></div>
-    </div>
-      </footer>
+<span class="category-chains">
+  
+  
     
-  </article>
-  
-  
-  
-
-
-
-          </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let { activeClass } = CONFIG.comments;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          文章目录
-        </li>
-        <li class="sidebar-nav-overview">
-          站点概览
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
-          <div class="post-toc motion-element"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%80%E3%80%81%E4%B8%BB%E9%A2%98%E7%9A%84%E9%80%89%E6%8B%A9"><span class="nav-number">1.</span> <span class="nav-text">一、主题的选择</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%BA%8C%E3%80%81%E4%B8%BB%E9%A2%98%E7%9A%84%E5%90%AF%E7%94%A8"><span class="nav-number">2.</span> <span class="nav-text">二、主题的启用</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#%E4%B8%89%E3%80%81%E4%B8%BB%E9%A2%98%E7%9A%84%E4%BC%98%E5%8C%96"><span class="nav-number">3.</span> <span class="nav-text">三、主题的优化</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E4%BF%AE%E6%94%B9%E7%BD%91%E7%AB%99%E7%9A%84logo"><span class="nav-number">3.1.</span> <span class="nav-text">1. 修改网站的logo</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-%E4%B8%BB%E9%A2%98%E9%A3%8E%E6%A0%BC%E8%AE%BE%E5%AE%9A"><span class="nav-number">3.2.</span> <span class="nav-text">2. 主题风格设定</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-%E4%BE%A7%E8%BE%B9%E6%A0%8F%E8%AE%BE%E7%BD%AE"><span class="nav-number">3.3.</span> <span class="nav-text">3. 侧边栏设置</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#4-%E5%8D%9A%E5%AE%A2%E6%96%87%E7%AB%A0%E8%AE%BE%E7%BD%AE"><span class="nav-number">3.4.</span> <span class="nav-text">4. 博客文章设置</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#5-%E6%89%93%E8%B5%8F%E8%AE%BE%E7%BD%AE"><span class="nav-number">3.5.</span> <span class="nav-text">5. 打赏设置</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#6-SEO%E8%AE%BE%E7%BD%AE"><span class="nav-number">3.6.</span> <span class="nav-text">6. SEO设置</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#7-%E8%AF%84%E8%AE%BA%E5%8C%BA%E8%AE%BE%E7%BD%AE"><span class="nav-number">3.7.</span> <span class="nav-text">7.评论区设置</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#8-%E4%BF%AE%E6%94%B9%E7%AB%99%E7%82%B9%E5%90%8D%E5%92%8C%E4%BD%9C%E8%80%85"><span class="nav-number">3.8.</span> <span class="nav-text">8. 修改站点名和作者</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#9-%E8%AE%BE%E7%BD%AEHexo-next%E4%B8%BB%E9%A2%98%E5%88%86%E7%B1%BB%E5%A4%9A%E5%B1%82%E7%BA%A7%E6%8F%8F%E8%BF%B0"><span class="nav-number">3.9.</span> <span class="nav-text">9. 设置Hexo-next主题分类多层级描述</span></a></li></ol></li></ol></div>
-      </div>
-      <!--/noindex-->
-
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-    <img class="site-author-image" itemprop="image" alt="Dr. Shi"
-      src="/images/avatar-1.gif">
-  <p class="site-author-name" itemprop="name">Dr. Shi</p>
-  <div class="site-description" itemprop="description"></div>
-</div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
+      <span class="category-chain">
         
-          <span class="site-state-item-count">249</span>
-          <span class="site-state-item-name">日志</span>
-        </a>
-      </div>
-      <div class="site-state-item site-state-categories">
-            <a href="/categories/">
-          
-        <span class="site-state-item-count">16</span>
-        <span class="site-state-item-name">分类</span></a>
-      </div>
-      <div class="site-state-item site-state-tags">
-            <a href="/tags/">
-          
-        <span class="site-state-item-count">111</span>
-        <span class="site-state-item-name">标签</span></a>
-      </div>
-  </nav>
-</div>
+  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%9D%82%E8%B0%88/" class="category-chain-item">技术杂谈</a>
+  
+  
+    <span>></span>
+    
+  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%9D%82%E8%B0%88/Cloud-Web/" class="category-chain-item">Cloud &amp; Web</a>
+  
+  
 
+  
 
-
-      </div>
-        <div class="back-to-top motion-element">
-          <i class="fa fa-arrow-up"></i>
-          <span>0%</span>
-        </div>
+      </span>
+    
+  
+</span>
 
     </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/Hexo/" class="print-no-link">#Hexo</a>
+      
+        <a href="/tags/%E5%8D%9A%E5%AE%A2/" class="print-no-link">#博客</a>
+      
+        <a href="/tags/%E7%BD%91%E9%A1%B5/" class="print-no-link">#网页</a>
+      
+        <a href="/tags/Next-theme/" class="print-no-link">#Next theme</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>Hexo博客主题的选择和优化</div>
+      <div>https://shilei165.github.io/2022/07/15/Hexo博客主题的选择和优化/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>Dr. Shi</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2022年7月15日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="NC - 非商业性使用">
+                    <i class="iconfont icon-cc-nc"></i>
+                  </span>
+                </a>
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-cc-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/2022/07/19/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Taskkill%E5%91%BD%E4%BB%A4%E6%9D%A5%E5%AE%9A%E6%97%B6%E5%85%B3%E9%97%AD%E4%BB%BB%E5%8A%A1%E6%88%96%E7%A8%8B%E5%BA%8F/" title="如何使用Taskkill命令来定时关闭任务或程序">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">如何使用Taskkill命令来定时关闭任务或程序</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/2022/07/13/%E4%BD%BF%E7%94%A8Hexo%E5%85%8D%E8%B4%B9%E6%90%AD%E5%BB%BA%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/" title="使用Hexo免费搭建个人博客">
+                        <span class="hidden-mobile">使用Hexo免费搭建个人博客</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
   </aside>
-  <div id="sidebar-dimmer"></div>
 
 
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-
-        
-
-<div class="copyright">
-  
-  &copy; 
-  <span itemprop="copyrightYear">2025</span>
-  <span class="with-love">
-    <i class="fa fa-heart"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Dr. Shi</span>
-</div>
-  <div class="powered-by">由 <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+    </div>
   </div>
+</div>
 
-        
-<div class="busuanzi-count">
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <span class="post-meta-item" id="busuanzi_container_site_uv" style="display: none;">
-      <span class="post-meta-item-icon">
-        <i class="fa fa-user"></i>
-      </span>
-      <span class="site-uv" title="总访客量">
-        <span id="busuanzi_value_site_uv"></span>
-      </span>
-    </span>
-    <span class="post-meta-divider">|</span>
-    <span class="post-meta-item" id="busuanzi_container_site_pv" style="display: none;">
-      <span class="post-meta-item-icon">
-        <i class="fa fa-eye"></i>
-      </span>
-      <span class="site-pv" title="总访问量">
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
         <span id="busuanzi_value_site_pv"></span>
+         次
       </span>
-    </span>
-</div>
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
-  </div>
-
-  
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/pisces.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-      
-
-<script>
-  if (typeof MathJax === 'undefined') {
-    window.MathJax = {
-      loader: {
-        source: {
-          '[tex]/amsCd': '[tex]/amscd',
-          '[tex]/AMScd': '[tex]/amscd'
-        }
-      },
-      tex: {
-        inlineMath: {'[+]': [['$', '$']]},
-        tags: 'ams'
-      },
-      options: {
-        renderActions: {
-          findScript: [10, doc => {
-            document.querySelectorAll('script[type^="math/tex"]').forEach(node => {
-              const display = !!node.type.match(/; *mode=display/);
-              const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display);
-              const text = document.createTextNode('');
-              node.parentNode.replaceChild(text, node);
-              math.start = {node: text, delim: '', n: 0};
-              math.end = {node: text, delim: '', n: 0};
-              doc.math.push(math);
-            });
-          }, '', false],
-          insertedScript: [200, () => {
-            document.querySelectorAll('mjx-container').forEach(node => {
-              let target = node.parentNode;
-              if (target.nodeName.toLowerCase() === 'li') {
-                target.parentNode.classList.add('has-jax');
-              }
-            });
-          }, '', false]
-        }
-      }
-    };
-    (function () {
-      var script = document.createElement('script');
-      script.src = '//cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
-      script.defer = true;
-      document.head.appendChild(script);
-    })();
-  } else {
-    MathJax.startup.document.state(0);
-    MathJax.texReset();
-    MathJax.typeset();
-  }
-</script>
-
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
     
 
   
 
+</div>
+
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  
+      <script>
+        if (!window.MathJax) {
+          window.MathJax = {
+            tex    : {
+              inlineMath: { '[+]': [['$', '$']] }
+            },
+            loader : {
+              load: ['ui/lazy']
+            },
+            options: {
+              renderActions: {
+                insertedScript: [200, () => {
+                  document.querySelectorAll('mjx-container').forEach(node => {
+                    let target = node.parentNode;
+                    if (target.nodeName.toLowerCase() === 'li') {
+                      target.parentNode.classList.add('has-jax');
+                    }
+                  });
+                }, '', false]
+              }
+            }
+          };
+        } else {
+          MathJax.startup.document.state(0);
+          MathJax.texReset();
+          MathJax.typeset();
+          MathJax.typesetPromise();
+        }
+
+        Fluid.events.registerRefreshCallback(function() {
+          if ('MathJax' in window && MathJax.startup.document && typeof MathJax.startup.document.state === 'function') {
+            MathJax.startup.document.state(0);
+            MathJax.texReset();
+            MathJax.typeset();
+            MathJax.typesetPromise();
+          }
+        });
+      </script>
+    
+
+  <script  src="https://lib.baomitu.com/mathjax/3.2.2/es5/tex-mml-chtml.js" ></script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+  
+<script src="/js/ai-translations.js"></script>
+<script src="/js/lang-switch.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
 </body>
 </html>

@@ -1,0 +1,358 @@
+/* Custom styles for 修心问道 (Fluid Theme) */
+
+.markdown-body p {
+  line-height: 1.85;
+}
+
+.chapter-index-wrap {
+  margin-top: 0.5rem;
+}
+
+.chapter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line-color, #eaecef);
+}
+
+.chapter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chapter-tab {
+  border: 1px solid var(--line-color, #dfe3e8);
+  background: transparent;
+  color: var(--text-color, #3c4858);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.chapter-tab:hover {
+  border-color: #2f4154;
+}
+
+.chapter-tab.active {
+  background: #2f4154;
+  border-color: #2f4154;
+  color: #fff;
+}
+
+.chapter-filter-input {
+  flex: 1 1 260px;
+  max-width: 360px;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line-color, #dfe3e8);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-color, #3c4858);
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.chapter-filter-input:focus {
+  border-color: #30a9de;
+}
+
+.chapter-section {
+  margin-bottom: 2.25rem;
+}
+
+.chapter-section-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--line-color, #eaecef);
+}
+
+.chapter-section-title small {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--sec-text-color, #718096);
+  margin-left: 0.5rem;
+}
+
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+
+.chapter-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--line-color, #eaecef);
+  background: var(--board-color, #fff);
+  color: var(--text-color, #3c4858);
+  text-decoration: none !important;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: #30a9de;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.chapter-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.chapter-badge {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(47, 65, 84, 0.1);
+  color: #2f4154;
+  white-space: nowrap;
+}
+
+.chapter-badge-alt {
+  background: rgba(158, 42, 43, 0.1);
+  color: #9e2a2b;
+}
+
+.chapter-badge-tech {
+  background: rgba(13, 148, 136, 0.12);
+  color: #0f766e;
+}
+
+.chapter-title {
+  font-weight: 600;
+  font-size: 0.96rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chapter-preview {
+  margin: 0.25rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--sec-text-color, #718096);
+}
+
+.chapter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.chapter-chip {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  background: rgba(48, 169, 222, 0.1);
+  color: #0366d6;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+
+.chapter-chip:hover {
+  background: rgba(48, 169, 222, 0.22);
+}
+
+[data-user-color-scheme="dark"] .chapter-tab.active {
+  background: #30a9de;
+  border-color: #30a9de;
+}
+
+[data-user-color-scheme="dark"] .chapter-badge {
+  background: rgba(48, 169, 222, 0.18);
+  color: #7cc6eb;
+}
+
+[data-user-color-scheme="dark"] .chapter-badge-alt {
+  background: rgba(235, 130, 130, 0.18);
+  color: #f3a6a6;
+}
+
+[data-user-color-scheme="dark"] .chapter-badge-tech {
+  background: rgba(45, 212, 191, 0.16);
+  color: #5eead4;
+}
+
+[data-user-color-scheme="dark"] .chapter-chip {
+  background: rgba(21, 137, 233, 0.18);
+  color: #6cb6ff;
+}
+
+/* Dao De Jing KDP Book Landing, Gate & Banner */
+.ddj-book-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-color, #e5dfd3);
+  background: rgba(247, 244, 237, 0.55);
+  margin: 1rem 0 1.75rem;
+}
+
+.ddj-book-cover-wrap {
+  flex: 0 0 210px;
+  max-width: 210px;
+}
+
+.ddj-book-cover-wrap img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  margin: 0 !important;
+}
+
+.ddj-book-meta {
+  flex: 1 1 300px;
+}
+
+.ddj-book-sub {
+  color: var(--sec-text-color, #6b6257);
+  margin-top: -0.35rem;
+}
+
+.ddj-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.ddj-btn-primary,
+.ddj-btn-secondary {
+  display: inline-block;
+  padding: 0.55rem 1.15rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.ddj-btn-primary {
+  background: #8b3328;
+  color: #fff !important;
+}
+
+.ddj-btn-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.ddj-btn-secondary {
+  border: 1px solid #8b3328;
+  color: #8b3328 !important;
+  background: transparent;
+}
+
+.ddj-btn-secondary:hover {
+  background: rgba(139, 51, 40, 0.08);
+}
+
+.ddj-sample-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.ddj-sample-pills a {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid var(--line-color, #d8d0c2);
+  background: var(--board-color, #fff);
+  color: var(--text-color, #3c4858);
+  text-decoration: none !important;
+}
+
+.ddj-sample-pills a:hover {
+  border-color: #8b3328;
+  color: #8b3328;
+}
+
+.ddj-kdp-gate {
+  margin-top: 1.5rem;
+  padding: 1.4rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #d8d0c2;
+  border-left: 4px solid #8b3328;
+  background: rgba(247, 244, 237, 0.65);
+}
+
+.ddj-kdp-classical {
+  padding: 0.9rem 1.1rem;
+  border-left: 3px solid #8b3328;
+  background: rgba(247, 244, 237, 0.8);
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.ddj-kdp-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.1rem;
+  margin-top: 2rem;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  border: 1px solid var(--line-color, #e5dfd3);
+  background: rgba(247, 244, 237, 0.5);
+}
+
+.ddj-kdp-banner img {
+  width: 68px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  margin: 0 !important;
+}
+
+.ddj-kdp-banner-body {
+  flex: 1 1 240px;
+}
+
+.ddj-kdp-banner-body p {
+  margin: 0.2rem 0 !important;
+  font-size: 0.9rem;
+  line-height: 1.55 !important;
+}
+
+[data-user-color-scheme="dark"] .ddj-book-hero,
+[data-user-color-scheme="dark"] .ddj-kdp-gate,
+[data-user-color-scheme="dark"] .ddj-kdp-classical,
+[data-user-color-scheme="dark"] .ddj-kdp-banner {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+[data-user-color-scheme="dark"] .ddj-btn-secondary {
+  border-color: #e07a6e;
+  color: #e07a6e !important;
+}
+
+[data-user-color-scheme="dark"] .ddj-sample-pills a:hover {
+  border-color: #e07a6e;
+  color: #e07a6e;
+}
