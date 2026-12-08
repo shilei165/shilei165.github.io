@@ -196,6 +196,71 @@
   color: #6cb6ff;
 }
 
+.subscribe-card {
+  margin: 2rem 0 1rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-color, #eaecef);
+  background: var(--board-color, #fff);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.subscribe-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 0.35rem;
+  color: var(--text-color, #3c4858);
+}
+
+.subscribe-card-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--sec-text-color, #718096);
+  line-height: 1.6;
+}
+
+.subscribe-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.subscribe-btn-primary {
+  display: inline-block;
+  padding: 0.5rem 1.05rem;
+  border-radius: 8px;
+  background: #ff6719;
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  transition: opacity 0.18s ease;
+}
+
+.subscribe-btn-primary:hover {
+  opacity: 0.9;
+}
+
+.subscribe-btn-secondary {
+  display: inline-block;
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  border: 1px solid var(--line-color, #d0d7de);
+  color: var(--text-color, #3c4858) !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  transition: border-color 0.18s ease;
+}
+
+.subscribe-btn-secondary:hover {
+  border-color: #30a9de;
+}
+
 /* Dao De Jing KDP Book Landing, Gate & Banner */
 .ddj-book-hero {
   display: flex;

@@ -55,6 +55,7 @@
     '<li><strong>Columns &amp; Chapter Index</strong>: Both the <strong>Chinese Classics</strong> and <strong>Tech Columns</strong> can be browsed in chapter order and filtered by keyword via <a href="/chapters/">Chapters</a> in the top navigation bar.</li>',
     '<li><strong>Bilingual Ebook</strong>: My revised 81-chapter bilingual edition, <a href="/books/daodejing/"><em>Quiet Reflections on the Dao De Jing</em></a>, is now published on Amazon Kindle.</li>',
     '<li><strong>Categories &amp; Search</strong>: You can also explore topics through <a href="/categories/">Categories</a> or use the search icon in the top-right corner to search across the entire site.</li>',
+    '<li><strong>Weekly Newsletter &amp; RSS</strong>: Subscribe to my Substack newsletter <a href="https://shismusings.substack.com" target="_blank" rel="noopener">Shi’s Musings</a> or follow updates via <a href="/atom.xml">RSS (/atom.xml)</a>.</li>',
     '</ul>'
   ].join('');
 
@@ -606,7 +607,41 @@
     applyChapterCards(lang);
     applyPostLinks(lang);
     applyUiChrome(lang);
+    renderSubscribeCard(lang);
     return !!(ai && body);
+  }
+
+  function renderSubscribeCard(lang) {
+    var postBody = document.querySelector('.markdown-body');
+    if (!postBody || document.querySelector('.chapter-index-wrap')) return;
+    var existing = document.getElementById('shishuo-subscribe-card');
+    if (!existing) {
+      existing = document.createElement('div');
+      existing.id = 'shishuo-subscribe-card';
+      existing.className = 'subscribe-card ignore notranslate';
+      postBody.parentNode.insertBefore(existing, postBody.nextSibling);
+    }
+    if (lang === 'en') {
+      existing.innerHTML =
+        '<div>' +
+          '<p class="subscribe-card-title">Subscribe to Shi\u2019s Musings Weekly</p>' +
+          '<p class="subscribe-card-desc">A weekly note on Chinese classics, AI &amp; engineering observations, and quiet reflections beyond the classroom.</p>' +
+        '</div>' +
+        '<div class="subscribe-card-actions">' +
+          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">Subscribe on Substack</a>' +
+          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS Feed</a>' +
+        '</div>';
+    } else {
+      existing.innerHTML =
+        '<div>' +
+          '<p class="subscribe-card-title">\u8ba2\u9605\u300a\u77f3\u8bf4\u65b0\u8bed\u300b\u5468\u62a5</p>' +
+          '<p class="subscribe-card-desc">\u6bcf\u5468\u5206\u4eab\u4e00\u53e5\u7ecf\u5178\u611f\u609f\u3001\u4e00\u4e2a AI \u6216\u5de5\u7a0b\u89c2\u5bdf\uff0c\u4ee5\u53ca\u8bb2\u53f0\u4e4b\u5916\u7684\u6162\u601d\u8003\u3002</p>' +
+        '</div>' +
+        '<div class="subscribe-card-actions">' +
+          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
+          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS \u8ba2\u9605</a>' +
+        '</div>';
+    }
   }
 
   function detectContentIsEnglish() {
@@ -741,6 +776,7 @@
 
     var currentLang = getTargetLang();
     syncAllToggleButtons(currentLang);
+    renderSubscribeCard(currentLang);
 
     var hasIndexCards = document.querySelectorAll('.index-card, .chapter-card, .list-group-item[href], .category-post-list a[href], .category-list a').length > 0;
     if (currentLang === 'en' || isDdjPostPath() || (currentLang === 'zh' && (detectContentIsEnglish() || hasIndexCards))) {
