@@ -494,7 +494,6 @@
       '#navbarSupportedContent .nav-link span',
       '#mobile-grid-menu .mobile-grid-item span',
       '.toc-header span',
-      '.category-list a',
       '.category-row a',
       '.post-meta .category-chains a',
       '.page-header .page-title',
@@ -502,7 +501,7 @@
     ];
     selectors.forEach(function (sel) {
       document.querySelectorAll(sel).forEach(function (el) {
-        if (el.id === 'lang-toggle-btn') return;
+        if (el.id === 'lang-toggle-btn' || el.closest('.category-post-list')) return;
         if (!el.getAttribute('data-orig-text')) {
           el.setAttribute('data-orig-text', el.textContent.trim());
         }
@@ -510,8 +509,10 @@
         if (map[orig]) {
           el.textContent = map[orig];
           el.classList.add('ignore', 'notranslate');
-        } else {
+        } else if (lang === 'zh') {
           el.textContent = orig;
+          el.classList.remove('ignore', 'notranslate');
+        } else {
           el.classList.remove('ignore', 'notranslate');
         }
       });
@@ -522,10 +523,18 @@
       var origSub = originalCache && originalCache.subtitleText ? originalCache.subtitleText : (subtitle.getAttribute('data-typed-text') || subtitle.textContent).trim();
       if (lang === 'en') {
         var aiEn = getAiEntry('en');
-        var nextSub = aiEn && aiEn.title ? aiEn.title : (UI_EN[origSub] || origSub.replace('慢思考', 'Slow Thinking'));
-        subtitle.textContent = nextSub;
-        subtitle.setAttribute('data-typed-text', nextSub);
-        subtitle.classList.add('ignore', 'notranslate');
+        if (aiEn && aiEn.title) {
+          subtitle.textContent = aiEn.title;
+          subtitle.setAttribute('data-typed-text', aiEn.title);
+          subtitle.classList.add('ignore', 'notranslate');
+        } else if (UI_EN[origSub] || origSub.indexOf('慢思考') !== -1) {
+          var nextSub = UI_EN[origSub] || origSub.replace('慢思考', 'Slow Thinking');
+          subtitle.textContent = nextSub;
+          subtitle.setAttribute('data-typed-text', nextSub);
+          subtitle.classList.add('ignore', 'notranslate');
+        } else {
+          subtitle.classList.remove('ignore', 'notranslate');
+        }
       } else if (originalCache && originalCache.subtitleText !== null) {
         var aiZh = getAiEntry('zh');
         var zhSub = aiZh && aiZh.title ? aiZh.title : originalCache.subtitleText;
