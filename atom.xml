@@ -14,7 +14,7 @@
     <link href="https://shilei165.github.io/2026/12/08/蹭着黑五白嫖升级-google-ai-pro-后，我顺藤摸瓜挖出了真正的效率大杀器：antigravity/"/>
     <id>https://shilei165.github.io/2026/12/08/蹭着黑五白嫖升级-google-ai-pro-后，我顺藤摸瓜挖出了真正的效率大杀器：antigravity/</id>
     <published>2026-12-08T20:29:00.000Z</published>
-    <updated>2026-12-09T01:50:14.506Z</updated>
+    <updated>2026-12-09T02:03:23.023Z</updated>
     <summary type="text">前阵子赶上 Google 黑五活动，老用户几乎没多花一分钱，直接无缝升级到了 Google AI Pro。本着“既然升了级，不薅满算力就是亏”的朴素原则，我第一时间把主力工作流切到了 Gemini 上深度体验了一番。 刚开始确实顺手：平时生活里遇到冷知识、工作上卡了某个概念，随时打开 Gemini 聊两句，响应快、思路广，像个随叫随到的全能答疑搭子。但用了一周我就发现了一个绕不开的瓶颈—— 对话式 AI 再聪明，本质上依然是个“隔着屏幕动嘴皮子的军师” 。它能把方案拆解得头头是道，可真要落到我电脑里去整理上百份 P</summary>
     <content type="html"><![CDATA[<p>前阵子赶上 Google 黑五活动，老用户几乎没多花一分钱，直接无缝升级到了 Google AI Pro。本着“既然升了级，不薅满算力就是亏”的朴素原则，我第一时间把主力工作流切到了 Gemini 上深度体验了一番。</p>
 <p>刚开始确实顺手：平时生活里遇到冷知识、工作上卡了某个概念，随时打开 Gemini 聊两句，响应快、思路广，像个随叫随到的全能答疑搭子。但用了一周我就发现了一个绕不开的瓶颈——<strong>对话式 AI 再聪明，本质上依然是个“隔着屏幕动嘴皮子的军师”</strong>。它能把方案拆解得头头是道，可真要落到我电脑里去整理上百份 PDF、写脚本批量脱敏、往结构复杂的 Excel 评估表里填数，最后还是得我这个“肉身牛马”自己动手点鼠标、改路径、查报错。</p>
@@ -25,10 +25,10 @@
 <h2 id="一、-明确分工：对话式-AI-vs-本地智能体的能力边界"><a href="#一、-明确分工：对话式-AI-vs-本地智能体的能力边界" class="headerlink" title="一、 明确分工：对话式 AI vs. 本地智能体的能力边界"></a><strong>一、 明确分工：对话式 AI vs. 本地智能体的能力边界</strong></h2><p>很多人用不好 AI，是因为把“聊天工具”当成了“执行工具”。我现在把日常工作自然切成了两层：</p>
 <ol>
 <li><strong>随身顾问（Gemini）：解决“不确定性”与“知识盲区”</strong> 适合发散讨论、概念对齐、快速头脑风暴。特点是<strong>无状态、零本地权限</strong>，聊完即走。</li>
-<li><strong>数字 RA（Antigravity）：解决“强规则、多文件、重交付”的确定性工程</strong> 遇到像 ABET 材料整理、实验波形批处理、交易日志复盘这种<strong>“本地有一堆文件 + 有一套明确业务规则 + 必须输出零差错成品”</strong>的硬骨头，直接打开 Antigravity 工作区，让它走完“<strong>对齐需求 → 制定计划 → 编写并执行脚本 → 自检核对 → 交付成品</strong>”的完整闭环。</li>
+<li><strong>数字 RA（Antigravity）：解决“强规则、多文件、重交付”的确定性工程</strong> 遇到像 ABET 材料整理、实验波形批处理、交易日志复盘这种“<strong>本地有一堆文件 + 有一套明确业务规则 + 必须输出零差错成品</strong>”的硬骨头，直接打开 Antigravity 工作区，让它走完“<strong>对齐需求 → 制定计划 → 编写并执行脚本 → 自检核对 → 交付成品</strong>”的完整闭环。</li>
 </ol>
 <hr>
-<h2 id="二、-硬核实战：如何用-Antigravity-搞定一整套-ABET-材料与复杂评估表？"><a href="#二、-硬核实战：如何用-Antigravity-搞定一整套-ABET-材料与复杂评估表？" class="headerlink" title="二、 硬核实战：如何用 Antigravity 搞定一整套 ABET 材料与复杂评估表？"></a><strong>二、 硬核实战：如何用 Antigravity 搞定一整套 ABET 材料与复杂评估表？</strong></h2><p>但凡做过 ABET 工程教育认证的老师都知道，这活儿难倒不是难在学术深度，而是<strong>极其琐碎、容错率极低、极度费眼睛</strong>： 从教务系统导出的上百份学生作业与实验报告往往混杂着无关附件；需要按专业方向（如 EE、ME）分流；必须对所有样本进行隐私脱敏；要把分散在系统里的评分评语贴回 PDF；最后还要把成绩映射回多张结构复杂的 Assessment 评估表，计算各个 PI（Performance Indicator，绩效指标）的达成度。以前这一套下来，没有两三天根本下不来。</p>
+<h2 id="二、-硬核实战：如何用-Antigravity-搞定一整套-ABET-材料与复杂评估表？"><a href="#二、-硬核实战：如何用-Antigravity-搞定一整套-ABET-材料与复杂评估表？" class="headerlink" title="二、 硬核实战：如何用 Antigravity 搞定一整套 ABET 材料与复杂评估表？"></a><strong>二、 硬核实战：如何用 Antigravity 搞定一整套 ABET 材料与复杂评估表？</strong></h2><p>但凡做过 ABET 工程教育认证的老师都知道，这活儿难倒不是难在学术深度，而是<strong>极其琐碎、容错率极低、极度费眼睛</strong>： 从教务系统导出的上百份学生作业与实验报告往往混杂着无关附件；需要按专业方向（如 EE、SE）分流；必须对所有样本进行隐私脱敏；要把分散在系统里的评分评语贴回 PDF；最后还要把成绩映射回多张结构复杂的 Assessment 评估表，计算各个 PI（Performance Indicator，绩效指标）的达成度。以前这一套下来，没有两三天根本下不来。</p>
 <p>这一次，我把工作目录交给 Antigravity，但<strong>没有一上来就让它“自由发挥”</strong>，而是用工程拆解的方式分三步推进：</p>
 <h3 id="1-批量清洗、专业分流与“真·不可逆脱敏”"><a href="#1-批量清洗、专业分流与“真·不可逆脱敏”" class="headerlink" title="1. 批量清洗、专业分流与“真·不可逆脱敏”"></a><strong>1. 批量清洗、专业分流与“真·不可逆脱敏”</strong></h3><p>我在工作区建好 <code>raw_submissions/</code> 和 <code>ABET_Output/</code> 两个目录，通过 <code>@</code> 精准引用花名册和评分表后，用 <code>/plan</code> 让它先出方案，核心指令聚焦在三个硬指标上：</p>
 <ul>
@@ -40,7 +40,7 @@
 <p>我的做法是让 Antigravity 充当“数据管道工程师”：</p>
 <ol>
 <li>我用 <code>@</code> 把空白模板 <code>@ABET_Assessment_Template.xlsx</code> 和原始成绩单喂给它，并写明 PI 映射规则（例如：某些题目对应 PI 1.2，达标阈值为 70%）。</li>
-<li>让它编写独立的 Python 脚本，使用 <code>openpyxl</code>（以保留公式模式加载工作簿），只向指定的原始数据填报格写入由脚本确定性算出的统计值，<strong>完整保留模板原有的全部计算公式、边框样式和批注</strong>。</li>
+<li>让它编写独立的 Python 脚本，并且<strong>完整保留模板原有的全部计算公式、边框样式和批注</strong>。</li>
 <li><strong>强制输出对账日志（Reconciliation Log）</strong>：要求脚本同时生成一份 Markdown 核对报告，列出“原始名单总数 vs. 各专业分流后总数”、“各 PI 达标人数校验”、“异常&#x2F;缺考学生清单”。最后我只需要花十分钟对照核对日志抽检几个关键单元格，整套表格就直接成型。</li>
 </ol>
 <h3 id="3-顺手接管科研绘图与规则化复盘"><a href="#3-顺手接管科研绘图与规则化复盘" class="headerlink" title="3. 顺手接管科研绘图与规则化复盘"></a><strong>3. 顺手接管科研绘图与规则化复盘</strong></h3><p>把这套模式跑通后，我顺手把平时做实验的批量波形清洗、科研出图脚本，甚至业余做美股交易的规则化复盘流水账也迁移了过来——只要能把规则说清楚，Antigravity 都能直接帮你把“脚本 + 成品 + 校验报告”打包交差。</p>
@@ -54,7 +54,7 @@
 <h3 id="2-长程攻坚与集群并行：-goal、-swarm-与-teamwork"><a href="#2-长程攻坚与集群并行：-goal、-swarm-与-teamwork" class="headerlink" title="2. 长程攻坚与集群并行：/goal、/swarm 与 /teamwork"></a><strong>2. 长程攻坚与集群并行：<code>/goal</code>、<code>/swarm</code> 与 <code>/teamwork</code></strong></h3><p>当任务规模超出单次对话的体量时，Antigravity 的“带队能力”就体现出来了：</p>
 <ul>
 <li><strong><code>/goal</code> —— 挂机跑通长耗时目标（不达目的不罢休）</strong> 如果你要跑一个跨越几百份大型实验数据、或者需要反复调试直到所有单元测试全绿的硬骨头任务（比如丢给它跑一整夜），在指令前加上 <code>/goal</code>。在这个模式下，智能体会开启极度彻底的推进策略——遇到报错自己查日志修、修完重跑、反复验证，直到设定的终极目标完全达成才会停下来向你交差，不会中途敷衍了事。</li>
-<li><strong><code>/swarm</code> —— 召唤“蜂群小分队”并行作战</strong> 当遇到可以拆分成独立切片的庞大工作量时（例如同时处理 EE、ME、CS 三个专业几百份不同格式的报告，或者需要“脚本编写 + 独立验收测试 + 汇总看板开发”同步推进），用 <code>/swarm</code> 就能拉起一个<strong>多智能体协作蜂群</strong>！主协调者（Coordinator）会在共享消息板上派发任务，给不同的 Worker 分配独立的工作区副本（互不踩踏文件），最后由协调者统一验收合流。以前一个人顺序跑半小时的活，蜂群分片并行几分钟就能收工。</li>
+<li><strong><code>/swarm</code> —— 召唤“蜂群小分队”并行作战</strong> 当遇到可以拆分成独立切片的庞大工作量时（例如同时处理 不同专业几百份不同格式的报告，或者需要“脚本编写 + 独立验收测试 + 汇总看板开发”同步推进），用 <code>/swarm</code> 就能拉起一个<strong>多智能体协作蜂群</strong>！主协调者（Coordinator）会在共享消息板上派发任务，给不同的 Worker 分配独立的工作区副本（互不踩踏文件），最后由协调者统一验收合流。以前一个人顺序跑半小时的活，蜂群分片并行几分钟就能收工。</li>
 <li><strong><code>/teamwork</code> —— 大型工程的长期团队托管</strong> 如果是周期更长、模块更多的跨周级开发&#x2F;科研项目，可以用 <code>/teamwork</code> 启用项目哨兵与编排器团队，按里程碑持续推进并定期汇报进度。</li>
 </ul>
 <h3 id="3-自动化验收与定时巡检：-browser-与-schedule"><a href="#3-自动化验收与定时巡检：-browser-与-schedule" class="headerlink" title="3. 自动化验收与定时巡检：/browser 与 /schedule"></a><strong>3. 自动化验收与定时巡检：<code>/browser</code> 与 <code>/schedule</code></strong></h3><ul>
@@ -63,7 +63,7 @@
 </ul>
 <h3 id="4-立好“家规”与“技能包”，配合上下文卫生（Context-Hygiene）"><a href="#4-立好“家规”与“技能包”，配合上下文卫生（Context-Hygiene）" class="headerlink" title="4. 立好“家规”与“技能包”，配合上下文卫生（Context Hygiene）"></a><strong>4. 立好“家规”与“技能包”，配合上下文卫生（Context Hygiene）</strong></h3><ul>
 <li><strong>正确的配置路径（别再写 <code>.antigravity/rules.md</code> 了）</strong>：在 Antigravity 的配置体系里，项目级规矩应该写在工作区根目录的 <code>GEMINI.md</code>、<code>AGENTS.md</code>，或 <code>.agents/rules/*.md</code> 中（全局规则则在 <code>~/.gemini/config/</code>）。我把“严禁修改 <code>raw_submissions/</code> 下的任何原始文件”、“所有成绩统计保留两位小数”、“PDF 脱敏后必须做文本层残留扫描”设为 <strong><code>always_on</code>（常驻生效）</strong> 规则，以后每次打开项目它都会自动默念三遍家规再干活。</li>
-<li><strong>把一次性脚本沉淀为可复用 Skill</strong>：每年都要做的 ABET 流程，可以让它整理成标准技能包保存在 <code>.agents/skills/abet-prep/SKILL.md</code>。Antigravity 采用<strong>渐进式披露（Progressive Disclosure）</strong>机制——平时只加载技能名称和简介，不占上下文；明年再用时它会自动唤醒这套 SOP，直接按去年的成熟标准干活。</li>
+<li><strong>把一次性脚本沉淀为可复用 Skill</strong>：每年都要做的 ABET 流程，可以让它整理成标准技能包保存在 <code>.agents/skills/abet-prep/SKILL.md</code>。Antigravity 采用**渐进式披露（Progressive Disclosure）**机制——平时只加载技能名称和简介，不占上下文；明年再用时它会自动唤醒这套 SOP，直接按去年的成熟标准干活。</li>
 <li><strong>懂得及时开新对话止损</strong>：写复杂脚本如果因为格式怪癖连续报错三四轮，千万别在满屏 Traceback 的污染上下文里硬刚。果断点击左侧边栏的 <strong>New Conversation</strong> 开启一个干净的会话。因为硬盘上的中间产物、根目录的 <code>GEMINI.md</code> 铁律和 <code>.agents/skills/</code> 里的 SOP 都在，新分身不会丢失项目规范，只是清除了“短期混乱记忆”，往往一句话就能顺过去。</li>
 </ul>
 <hr>
@@ -83,7 +83,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-81/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-81/</id>
     <published>2026-12-06T19:36:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 信言不美，美言不信。善者不辩，辩者不善。知者不博，博者不知。圣人不积，既以为人己愈有，既以与人己愈多。天之道，利而不害；圣人之道，为而不争。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>信言不美，美言不信。善者不辩，辩者不善。知者不博，博者不知。圣人不积，既以为人己愈有，既以与人己愈多。天之道，利而不害；圣人之道，为而不争。</strong></p>
@@ -102,7 +102,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-80/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-80/</id>
     <published>2026-12-06T19:35:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 小国寡民。使有什伯之器而不用；使民重死而不远徙。虽有舟舆，无所乘之；虽有甲兵，无所陈之。使民复结绳而用之。甘其食，美其服，安其居，乐其俗。邻国相望，鸡犬之声相闻，民至老死，不相往来。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>小国寡民。使有什伯之器而不用；使民重死而不远徙。虽有舟舆，无所乘之；虽有甲兵，无所陈之。使民复结绳而用之。甘其食，美其服，安其居，乐其俗。邻国相望，鸡犬之声相闻，民至老死，不相往来。</strong></p>
@@ -121,7 +121,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-79/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-79/</id>
     <published>2026-12-06T19:34:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 和大怨，必有余怨，安可以为善？是以圣人执左契，而不责于人。有德司契，无德司彻。天道无亲，常与善人。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>和大怨，必有余怨，安可以为善？是以圣人执左契，而不责于人。有德司契，无德司彻。天道无亲，常与善人。</strong></p>
@@ -142,7 +142,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-78/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-78/</id>
     <published>2026-12-06T19:33:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 天下莫柔弱于水，而攻坚强者莫之能胜，以其无以易之。弱之胜强，柔之胜刚，天下莫不知，莫能行。是以圣人云：“受国之垢，是谓社稷主；受国不祥，是为天下王。”正言若反。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天下莫柔弱于水，而攻坚强者莫之能胜，以其无以易之。弱之胜强，柔之胜刚，天下莫不知，莫能行。是以圣人云：“受国之垢，是谓社稷主；受国不祥，是为天下王。”正言若反。</strong></p>
@@ -163,7 +163,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-77/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-77/</id>
     <published>2026-12-06T19:32:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 天之道，其犹张弓与？高者抑之，下者举之；有余者损之，不足者补之。天之道，损有余而补不足。人之道则不然，损不足以奉有余。孰能有余以奉天下？唯有道者。是以圣人为而不恃，功成而不处，其不欲见贤。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天之道，其犹张弓与？高者抑之，下者举之；有余者损之，不足者补之。天之道，损有余而补不足。人之道则不然，损不足以奉有余。孰能有余以奉天下？唯有道者。是以圣人为而不恃，功成而不处，其不欲见贤。</strong></p>
@@ -184,7 +184,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-76/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-76/</id>
     <published>2026-12-06T19:31:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 人之生也柔弱，其死也坚强。草木之生也柔脆，其死也枯槁。故坚强者死之徒，柔弱者生之徒。是以兵强则灭，木强则折。强大处下，柔弱处上。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>人之生也柔弱，其死也坚强。草木之生也柔脆，其死也枯槁。故坚强者死之徒，柔弱者生之徒。是以兵强则灭，木强则折。强大处下，柔弱处上。</strong></p>
@@ -205,7 +205,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-75/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-75/</id>
     <published>2026-12-06T19:30:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 民之饥，以其上食税之多，是以饥。民之难治，以其上之有为，是以难治。民之轻死，以其上求生之厚，是以轻死。夫唯无以生为者，是贤于贵生。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民之饥，以其上食税之多，是以饥。民之难治，以其上之有为，是以难治。民之轻死，以其上求生之厚，是以轻死。夫唯无以生为者，是贤于贵生。</strong></p>
@@ -226,7 +226,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-74/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-74/</id>
     <published>2026-12-06T19:29:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 民不畏死，奈何以死惧之？若使民常畏死，而为奇者，吾得执而杀之，孰敢？常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手矣。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民不畏死，奈何以死惧之？若使民常畏死，而为奇者，吾得执而杀之，孰敢？常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手矣。</strong></p>
@@ -247,7 +247,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-73/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-73/</id>
     <published>2026-12-06T19:28:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 勇于敢则杀，勇于不敢则活。此两者，或利或害。天之所恶，孰知其故？是以圣人犹难之。天之道，不争而善胜，不言而善应，不召而自来，繟然而善谋。天网恢恢，疏而不失。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>勇于敢则杀，勇于不敢则活。此两者，或利或害。天之所恶，孰知其故？是以圣人犹难之。天之道，不争而善胜，不言而善应，不召而自来，繟然而善谋。天网恢恢，疏而不失。</strong></p>
@@ -268,7 +268,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-72/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-72/</id>
     <published>2026-12-06T19:27:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 民不畏威，则大威至。无狎其所居，无厌其所生。夫唯不厌，是以不厌。是以圣人自知不自见，自爱不自贵。故去彼取此。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民不畏威，则大威至。无狎其所居，无厌其所生。夫唯不厌，是以不厌。是以圣人自知不自见，自爱不自贵。故去彼取此。</strong></p>
@@ -289,7 +289,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-71/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-71/</id>
     <published>2026-12-06T19:26:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 知不知，上；不知知，病。夫唯病病，是以不病。圣人不病，以其病病，是以不病。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>知不知，上；不知知，病。夫唯病病，是以不病。圣人不病，以其病病，是以不病。</strong></p>
@@ -308,7 +308,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-70/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-70/</id>
     <published>2026-12-06T19:25:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 吾言甚易知，甚易行。天下莫能知，莫能行。言有宗，事有君。夫唯无知，是以不我知。知我者希，则我者贵。是以圣人被褐怀玉。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>吾言甚易知，甚易行。天下莫能知，莫能行。言有宗，事有君。夫唯无知，是以不我知。知我者希，则我者贵。是以圣人被褐怀玉。</strong></p>
@@ -329,7 +329,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-69/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-69/</id>
     <published>2026-12-06T19:24:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 用兵有言：“吾不敢为主，而为客；不敢进寸，而退尺。”是谓行无行，攘无臂，扔无敌，执无兵。祸莫大于轻敌，轻敌几丧吾宝。故抗兵相加，哀者胜矣。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>用兵有言：“吾不敢为主，而为客；不敢进寸，而退尺。”是谓行无行，攘无臂，扔无敌，执无兵。祸莫大于轻敌，轻敌几丧吾宝。故抗兵相加，哀者胜矣。</strong></p>
@@ -349,7 +349,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-68/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-68/</id>
     <published>2026-12-06T19:23:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 善为士者，不武；善战者，不怒；善胜敌者，不与；善用人者，为之下。是谓不争之德，是谓用人之力，是谓配天，古之极。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>善为士者，不武；善战者，不怒；善胜敌者，不与；善用人者，为之下。是谓不争之德，是谓用人之力，是谓配天，古之极。</strong></p>
@@ -369,7 +369,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-67/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-67/</id>
     <published>2026-12-06T19:22:00.000Z</published>
-    <updated>2026-12-09T01:50:14.504Z</updated>
+    <updated>2026-12-09T02:03:23.021Z</updated>
     <summary type="text">原文： 天下皆谓我道大，似不肖。夫唯大，故似不肖。若肖，久矣其细也夫！我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。今舍慈且勇，舍俭且广，舍后且先，死矣！夫慈，以战则胜，以守则固。天将救之，以慈卫之。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天下皆谓我道大，似不肖。夫唯大，故似不肖。若肖，久矣其细也夫！我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。今舍慈且勇，舍俭且广，舍后且先，死矣！夫慈，以战则胜，以守则固。天将救之，以慈卫之。</strong></p>
@@ -391,7 +391,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-03_ GenerativeModels/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-03_ GenerativeModels/</id>
     <published>2023-07-23T23:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives PixelRNN &amp;amp; PixelCNN GANs: Generative Adversarial Networks VAEs: Variational Autoencoders</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>PixelRNN &amp; PixelCNN</li>
@@ -521,7 +521,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-02_ UnsupervisedandSemi-Supervised/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-02_ UnsupervisedandSemi-Supervised/</id>
     <published>2023-07-23T22:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Semi-Supervised Learning Few-Shot Learning Unsupervised and Self-Supervised Learning</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Semi-Supervised Learning</li>
@@ -666,7 +666,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-01_DeepReinforcementLearning/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-01_DeepReinforcementLearning/</id>
     <published>2023-07-23T21:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Reinforcement Learning Markov Decision Processes Algorithms for solving MDPs DQN: Deep Q-Learning Policy Gradients, Actor Critic</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Reinforcement Learning</li>
@@ -937,7 +937,7 @@
     <link href="https://shilei165.github.io/2023/06/30/DL_03-03_Sequence modelsAndAttention mechanism - Copy/"/>
     <id>https://shilei165.github.io/2023/06/30/DL_03-03_Sequence modelsAndAttention mechanism - Copy/</id>
     <published>2023-06-30T21:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Various sequence to sequence architectures Speech recognition - Audio data</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Various sequence to sequence architectures</li>
@@ -1248,7 +1248,7 @@
     <link href="https://shilei165.github.io/2023/06/29/DL_03-02_NLPandWordEmbeddings/"/>
     <id>https://shilei165.github.io/2023/06/29/DL_03-02_NLPandWordEmbeddings/</id>
     <published>2023-06-29T21:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Introduction to Word Embeddings Learning Word Embeddings: Word2vec &amp;amp; GloVe Applications using Word Embeddings</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Introduction to Word Embeddings</li>
@@ -1699,7 +1699,7 @@
     <link href="https://shilei165.github.io/2023/06/29/DL_03-01_RecurrentNeuralNetworks/"/>
     <id>https://shilei165.github.io/2023/06/29/DL_03-01_RecurrentNeuralNetworks/</id>
     <published>2023-06-29T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Why sequence models Notation Recurrent neural network model Language model and sequence generation Vanishing gradients with RNNs Gated Recurrent Unit (GRU) Long Short Term Momory (LSTM) Bidirectional RNN Deep RNNs</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Why sequence models</li>
@@ -1947,7 +1947,7 @@
     <link href="https://shilei165.github.io/2023/06/10/DL_02-03_Visualization/"/>
     <id>https://shilei165.github.io/2023/06/10/DL_02-03_Visualization/</id>
     <published>2023-06-10T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Visualization of Neural Networks Gradient-Based Visualizations Optimizing the Input Images Testing Robustness Style Transfer</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Visualization of Neural Networks</li>
@@ -2179,7 +2179,7 @@
     <link href="https://shilei165.github.io/2023/06/08/DL_02-02_ConvolutionalNeuralNetworkArchitectures/"/>
     <id>https://shilei165.github.io/2023/06/08/DL_02-02_ConvolutionalNeuralNetworkArchitectures/</id>
     <published>2023-06-08T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Backwards Pass Convolution Gradients Simple Convolutional Neural Networks Advanced Convolutional Networks Transfer Learning &amp;amp; Generalization</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Backwards Pass</li>
@@ -2271,7 +2271,7 @@
     <link href="https://shilei165.github.io/2023/06/07/DL_02-01_ConvolutionalNeuralNetworks/"/>
     <id>https://shilei165.github.io/2023/06/07/DL_02-01_ConvolutionalNeuralNetworks/</id>
     <published>2023-06-07T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Convolutional Neural Networks Convolution Layers Input &amp;amp; Output Sizes Pooling Layers</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Convolutional Neural Networks</li>
@@ -2401,7 +2401,7 @@
     <link href="https://shilei165.github.io/2023/06/04/DL_01-03_NeuralNetworkOptimization - Copy/"/>
     <id>https://shilei165.github.io/2023/06/04/DL_01-03_NeuralNetworkOptimization - Copy/</id>
     <published>2023-06-04T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives Optimization Architecture Data Consideration Training to Optimize ML Considerations (Regularization &amp;amp; Overfitting)</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Optimization</li>
@@ -2790,7 +2790,7 @@
     <link href="https://shilei165.github.io/2023/05/23/DL_01-02_NeuralNetworkBasics/"/>
     <id>https://shilei165.github.io/2023/05/23/DL_01-02_NeuralNetworkBasics/</id>
     <published>2023-05-23T18:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.494Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives NN vie as Linear Classifiers Computation Graphs Backpropagation Backprop via AutoDiff DAG Logistic Regression (Sigmoid) Simple Layer Jacobians and Vectorization</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>NN vie as Linear Classifiers</li>
@@ -2933,7 +2933,7 @@
     <link href="https://shilei165.github.io/2023/05/23/DL_01-01_IntroToDeepLearning/"/>
     <id>https://shilei165.github.io/2023/05/23/DL_01-01_IntroToDeepLearning/</id>
     <published>2023-05-23T08:14:22.000Z</published>
-    <updated>2026-12-09T01:50:14.493Z</updated>
+    <updated>2026-12-09T02:03:23.011Z</updated>
     <summary type="text">Learning Objectives What is neural network? Supervised Learning Parametric Learning Performance Measurement Linear Algebra Review DL v ML differences Logistic Regression and Gradient Descent</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>What is neural network?</li>
@@ -3094,7 +3094,7 @@
     <link href="https://shilei165.github.io/2023/03/03/ML4T_03-07_Dyna/"/>
     <id>https://shilei165.github.io/2023/03/03/ML4T_03-07_Dyna/</id>
     <published>2023-03-03T21:54:22.000Z</published>
-    <updated>2026-12-09T01:50:14.496Z</updated>
+    <updated>2026-12-09T02:03:23.014Z</updated>
     <summary type="text">Dyna-Q Big Picture Learning T Learning R Dyna-Q Recap</summary>
     <content type="html"><![CDATA[<ul>
 <li>Dyna-Q Big Picture</li>
@@ -3133,7 +3133,7 @@
     <link href="https://shilei165.github.io/2023/03/02/ML4T_03-06_Q-Learning/"/>
     <id>https://shilei165.github.io/2023/03/02/ML4T_03-06_Q-Learning/</id>
     <published>2023-03-02T21:54:22.000Z</published>
-    <updated>2026-12-09T01:50:14.496Z</updated>
+    <updated>2026-12-09T02:03:23.014Z</updated>
     <summary type="text">What is Q Learning Procedure Update Rule Two Finer Points The Trading Problem: Actions Creating the State Discretizing Q-Learning Recap</summary>
     <content type="html"><![CDATA[<ul>
 <li>What is Q</li>
