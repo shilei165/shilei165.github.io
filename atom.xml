@@ -4,17 +4,42 @@
   <subtitle>Electrical · AI · 慢思考</subtitle>
   <link href="https://shilei165.github.io/atom.xml" rel="self"/>
   <link href="https://shilei165.github.io/"/>
-  <updated>2026-12-08T20:29:00.000Z</updated>
+  <updated>2026-12-09T18:43:00.000Z</updated>
   <id>https://shilei165.github.io/</id>
   <author>
     <name>Dr. Shi</name>
   </author>
   <entry>
+    <title>做自己的自由</title>
+    <link href="https://shilei165.github.io/2026/12/09/做自己的自由/"/>
+    <id>https://shilei165.github.io/2026/12/09/做自己的自由/</id>
+    <published>2026-12-09T18:43:00.000Z</published>
+    <updated>2026-12-09T23:45:40.367Z</updated>
+    <summary type="text">最近有了一个很有意思的感悟：那些在世俗眼光中不那么成功的人，有时候反而更容易做出一些不一样的成就。 这或许是因为他们没有那么重的人设负担。 一个从小被认为是好学生的人，似乎就应该不断地努力学习，取得更好的成绩；一个被别人认为是成功人士的人，似乎就应该更加努力地工作，维持甚至超越自己已经取得的成就。不知不觉中，我们开始为了维持自己在别人心中的形象而生活。原本值得骄傲的东西，也逐渐成为了一种束缚。 而那些在世俗评价体系中不那么成功的人，反而可能拥有更多做自己的自由。因为没有太多需要维持的形象，也没有那么多来自外界的期待</summary>
+    <content type="html"><![CDATA[<p>最近有了一个很有意思的感悟：那些在世俗眼光中不那么成功的人，有时候反而更容易做出一些不一样的成就。</p>
+<p>这或许是因为他们没有那么重的人设负担。</p>
+<p>一个从小被认为是好学生的人，似乎就应该不断地努力学习，取得更好的成绩；一个被别人认为是成功人士的人，似乎就应该更加努力地工作，维持甚至超越自己已经取得的成就。不知不觉中，我们开始为了维持自己在别人心中的形象而生活。原本值得骄傲的东西，也逐渐成为了一种束缚。</p>
+<p>而那些在世俗评价体系中不那么成功的人，反而可能拥有更多做自己的自由。因为没有太多需要维持的形象，也没有那么多来自外界的期待，他们更容易放下心理负担，去探索自己真正感兴趣的事情。</p>
+<p>最近看了一个访谈。访谈中的年轻人因为家庭变故，在高中时期便辍学了。在家人眼中，他曾经是一个问题少年。没有完成学业，也没有掌握什么特别的技能，就这样进入了社会。</p>
+<p>但他喜欢一些复古、怀旧的东西，也发现网上有不少和自己有着同样爱好的人。于是，他开始收集一些老物件，找人维修，再将它们卖给真正喜欢这些东西的人。</p>
+<p>如今，他也过得很好，并不见得比当年那些继续上学的同龄人差。</p>
+<p>这个故事让我感触很深。并不是说读书不重要，也不是说世俗意义上的成功不好，而是人生本来就有很多种可能性，只是我们常常习惯于用同一套标准去衡量所有人。</p>
+<p>在做自己这件事情上，世界上没有任何一个人能够比你做得更好，因为只有你是你自己。</p>
+<p>如果你喜欢哲学，就去思考，去记录自己的感悟，或许有一天会找到与你产生共鸣的人；如果你喜欢科技，就去探索那些真正让你好奇的问题；如果你喜欢创业，就不断地尝试，认识并突破自己的边界；如果你热爱科研，就去研究那些真正让你兴奋的课题。</p>
+<p>这些事情未必能够立即带来财富、名声或者社会地位，但它们至少是出于自己内心的选择。</p>
+<p>我越来越觉得，倾听自己的声音是一件非常重要的事情。我们需要时不时地问问自己：现在所追求的东西，究竟是自己真正想要的，还是别人认为自己应该拥有的？</p>
+<p>当然，做自己并不意味着逃避责任，也不意味着拒绝一切外界的建议，而是始终保留独立判断和选择的能力。</p>
+<p>不必为世俗所累，不必被别人的观点所定义，也不必为了维持某种形象而放弃人生的其他可能性。</p>
+<p>毕竟，别人只是我们人生的观察者，而我们才是那个最终需要为自己的人生买单的人。</p>
+<p>愿我们都有勇气成为自己真正想成为的人。</p>
+]]></content>
+  </entry>
+  <entry>
     <title>从“动嘴军师”到“全栈数字 RA”：我用  Antigravity 跑通全自动工作流水线</title>
     <link href="https://shilei165.github.io/2026/12/08/蹭着黑五白嫖升级-google-ai-pro-后，我顺藤摸瓜挖出了真正的效率大杀器：antigravity/"/>
     <id>https://shilei165.github.io/2026/12/08/蹭着黑五白嫖升级-google-ai-pro-后，我顺藤摸瓜挖出了真正的效率大杀器：antigravity/</id>
     <published>2026-12-08T20:29:00.000Z</published>
-    <updated>2026-12-09T02:13:49.092Z</updated>
+    <updated>2026-12-09T23:45:40.368Z</updated>
     <summary type="text">前阵子赶上 Google 黑五活动，老用户几乎没多花一分钱，直接无缝升级到了 Google AI Pro。本着“既然升了级，不薅满算力就是亏”的朴素原则，我第一时间把主力工作流切到了 Gemini 上深度体验了一番。 刚开始确实顺手：平时生活里遇到冷知识、工作上卡了某个概念，随时打开 Gemini 聊两句，响应快、思路广，像个随叫随到的全能答疑搭子。但用了一周我就发现了一个绕不开的瓶颈—— 对话式 AI 再聪明，本质上依然是个“隔着屏幕动嘴皮子的军师” 。它能把方案拆解得头头是道，可真要落到我电脑里去整理上百份 P</summary>
     <content type="html"><![CDATA[<p>前阵子赶上 Google 黑五活动，老用户几乎没多花一分钱，直接无缝升级到了 Google AI Pro。本着“既然升了级，不薅满算力就是亏”的朴素原则，我第一时间把主力工作流切到了 Gemini 上深度体验了一番。</p>
 <p>刚开始确实顺手：平时生活里遇到冷知识、工作上卡了某个概念，随时打开 Gemini 聊两句，响应快、思路广，像个随叫随到的全能答疑搭子。但用了一周我就发现了一个绕不开的瓶颈——<strong>对话式 AI 再聪明，本质上依然是个“隔着屏幕动嘴皮子的军师”</strong>。它能把方案拆解得头头是道，可真要落到我电脑里去整理上百份 PDF、写脚本批量脱敏、往结构复杂的 Excel 评估表里填数，最后还是得我这个“肉身牛马”自己动手点鼠标、改路径、查报错。</p>
@@ -83,7 +108,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-81/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-81/</id>
     <published>2026-12-06T19:36:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 信言不美，美言不信。善者不辩，辩者不善。知者不博，博者不知。圣人不积，既以为人己愈有，既以与人己愈多。天之道，利而不害；圣人之道，为而不争。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>信言不美，美言不信。善者不辩，辩者不善。知者不博，博者不知。圣人不积，既以为人己愈有，既以与人己愈多。天之道，利而不害；圣人之道，为而不争。</strong></p>
@@ -102,7 +127,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-80/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-80/</id>
     <published>2026-12-06T19:35:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 小国寡民。使有什伯之器而不用；使民重死而不远徙。虽有舟舆，无所乘之；虽有甲兵，无所陈之。使民复结绳而用之。甘其食，美其服，安其居，乐其俗。邻国相望，鸡犬之声相闻，民至老死，不相往来。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>小国寡民。使有什伯之器而不用；使民重死而不远徙。虽有舟舆，无所乘之；虽有甲兵，无所陈之。使民复结绳而用之。甘其食，美其服，安其居，乐其俗。邻国相望，鸡犬之声相闻，民至老死，不相往来。</strong></p>
@@ -121,7 +146,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-79/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-79/</id>
     <published>2026-12-06T19:34:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 和大怨，必有余怨，安可以为善？是以圣人执左契，而不责于人。有德司契，无德司彻。天道无亲，常与善人。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>和大怨，必有余怨，安可以为善？是以圣人执左契，而不责于人。有德司契，无德司彻。天道无亲，常与善人。</strong></p>
@@ -142,7 +167,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-78/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-78/</id>
     <published>2026-12-06T19:33:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 天下莫柔弱于水，而攻坚强者莫之能胜，以其无以易之。弱之胜强，柔之胜刚，天下莫不知，莫能行。是以圣人云：“受国之垢，是谓社稷主；受国不祥，是为天下王。”正言若反。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天下莫柔弱于水，而攻坚强者莫之能胜，以其无以易之。弱之胜强，柔之胜刚，天下莫不知，莫能行。是以圣人云：“受国之垢，是谓社稷主；受国不祥，是为天下王。”正言若反。</strong></p>
@@ -163,7 +188,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-77/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-77/</id>
     <published>2026-12-06T19:32:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 天之道，其犹张弓与？高者抑之，下者举之；有余者损之，不足者补之。天之道，损有余而补不足。人之道则不然，损不足以奉有余。孰能有余以奉天下？唯有道者。是以圣人为而不恃，功成而不处，其不欲见贤。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天之道，其犹张弓与？高者抑之，下者举之；有余者损之，不足者补之。天之道，损有余而补不足。人之道则不然，损不足以奉有余。孰能有余以奉天下？唯有道者。是以圣人为而不恃，功成而不处，其不欲见贤。</strong></p>
@@ -184,7 +209,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-76/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-76/</id>
     <published>2026-12-06T19:31:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.365Z</updated>
     <summary type="text">原文： 人之生也柔弱，其死也坚强。草木之生也柔脆，其死也枯槁。故坚强者死之徒，柔弱者生之徒。是以兵强则灭，木强则折。强大处下，柔弱处上。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>人之生也柔弱，其死也坚强。草木之生也柔脆，其死也枯槁。故坚强者死之徒，柔弱者生之徒。是以兵强则灭，木强则折。强大处下，柔弱处上。</strong></p>
@@ -205,7 +230,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-75/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-75/</id>
     <published>2026-12-06T19:30:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 民之饥，以其上食税之多，是以饥。民之难治，以其上之有为，是以难治。民之轻死，以其上求生之厚，是以轻死。夫唯无以生为者，是贤于贵生。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民之饥，以其上食税之多，是以饥。民之难治，以其上之有为，是以难治。民之轻死，以其上求生之厚，是以轻死。夫唯无以生为者，是贤于贵生。</strong></p>
@@ -226,7 +251,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-74/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-74/</id>
     <published>2026-12-06T19:29:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 民不畏死，奈何以死惧之？若使民常畏死，而为奇者，吾得执而杀之，孰敢？常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手矣。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民不畏死，奈何以死惧之？若使民常畏死，而为奇者，吾得执而杀之，孰敢？常有司杀者杀。夫代司杀者杀，是谓代大匠斫。夫代大匠斫者，希有不伤其手矣。</strong></p>
@@ -247,7 +272,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-73/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-73/</id>
     <published>2026-12-06T19:28:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 勇于敢则杀，勇于不敢则活。此两者，或利或害。天之所恶，孰知其故？是以圣人犹难之。天之道，不争而善胜，不言而善应，不召而自来，繟然而善谋。天网恢恢，疏而不失。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>勇于敢则杀，勇于不敢则活。此两者，或利或害。天之所恶，孰知其故？是以圣人犹难之。天之道，不争而善胜，不言而善应，不召而自来，繟然而善谋。天网恢恢，疏而不失。</strong></p>
@@ -268,7 +293,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-72/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-72/</id>
     <published>2026-12-06T19:27:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 民不畏威，则大威至。无狎其所居，无厌其所生。夫唯不厌，是以不厌。是以圣人自知不自见，自爱不自贵。故去彼取此。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>民不畏威，则大威至。无狎其所居，无厌其所生。夫唯不厌，是以不厌。是以圣人自知不自见，自爱不自贵。故去彼取此。</strong></p>
@@ -289,7 +314,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-71/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-71/</id>
     <published>2026-12-06T19:26:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 知不知，上；不知知，病。夫唯病病，是以不病。圣人不病，以其病病，是以不病。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>知不知，上；不知知，病。夫唯病病，是以不病。圣人不病，以其病病，是以不病。</strong></p>
@@ -308,7 +333,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-70/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-70/</id>
     <published>2026-12-06T19:25:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 吾言甚易知，甚易行。天下莫能知，莫能行。言有宗，事有君。夫唯无知，是以不我知。知我者希，则我者贵。是以圣人被褐怀玉。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>吾言甚易知，甚易行。天下莫能知，莫能行。言有宗，事有君。夫唯无知，是以不我知。知我者希，则我者贵。是以圣人被褐怀玉。</strong></p>
@@ -329,7 +354,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-69/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-69/</id>
     <published>2026-12-06T19:24:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 用兵有言：“吾不敢为主，而为客；不敢进寸，而退尺。”是谓行无行，攘无臂，扔无敌，执无兵。祸莫大于轻敌，轻敌几丧吾宝。故抗兵相加，哀者胜矣。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>用兵有言：“吾不敢为主，而为客；不敢进寸，而退尺。”是谓行无行，攘无臂，扔无敌，执无兵。祸莫大于轻敌，轻敌几丧吾宝。故抗兵相加，哀者胜矣。</strong></p>
@@ -349,7 +374,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-68/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-68/</id>
     <published>2026-12-06T19:23:00.000Z</published>
-    <updated>2026-12-09T02:13:49.089Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 善为士者，不武；善战者，不怒；善胜敌者，不与；善用人者，为之下。是谓不争之德，是谓用人之力，是谓配天，古之极。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>善为士者，不武；善战者，不怒；善胜敌者，不与；善用人者，为之下。是谓不争之德，是谓用人之力，是谓配天，古之极。</strong></p>
@@ -369,7 +394,7 @@
     <link href="https://shilei165.github.io/2026/12/06/《道德经》-67/"/>
     <id>https://shilei165.github.io/2026/12/06/《道德经》-67/</id>
     <published>2026-12-06T19:22:00.000Z</published>
-    <updated>2026-12-09T02:13:49.088Z</updated>
+    <updated>2026-12-09T23:45:40.364Z</updated>
     <summary type="text">原文： 天下皆谓我道大，似不肖。夫唯大，故似不肖。若肖，久矣其细也夫！我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。今舍慈且勇，舍俭且广，舍后且先，死矣！夫慈，以战则胜，以守则固。天将救之，以慈卫之。</summary>
     <content type="html"><![CDATA[<p><strong>原文：</strong></p>
 <p><strong>天下皆谓我道大，似不肖。夫唯大，故似不肖。若肖，久矣其细也夫！我有三宝，持而保之：一曰慈，二曰俭，三曰不敢为天下先。慈故能勇；俭故能广；不敢为天下先，故能成器长。今舍慈且勇，舍俭且广，舍后且先，死矣！夫慈，以战则胜，以守则固。天将救之，以慈卫之。</strong></p>
@@ -391,7 +416,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-03_ GenerativeModels/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-03_ GenerativeModels/</id>
     <published>2023-07-23T23:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives PixelRNN &amp;amp; PixelCNN GANs: Generative Adversarial Networks VAEs: Variational Autoencoders</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>PixelRNN &amp; PixelCNN</li>
@@ -521,7 +546,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-02_ UnsupervisedandSemi-Supervised/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-02_ UnsupervisedandSemi-Supervised/</id>
     <published>2023-07-23T22:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Semi-Supervised Learning Few-Shot Learning Unsupervised and Self-Supervised Learning</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Semi-Supervised Learning</li>
@@ -666,7 +691,7 @@
     <link href="https://shilei165.github.io/2023/07/23/DL_04-01_DeepReinforcementLearning/"/>
     <id>https://shilei165.github.io/2023/07/23/DL_04-01_DeepReinforcementLearning/</id>
     <published>2023-07-23T21:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Reinforcement Learning Markov Decision Processes Algorithms for solving MDPs DQN: Deep Q-Learning Policy Gradients, Actor Critic</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Reinforcement Learning</li>
@@ -937,7 +962,7 @@
     <link href="https://shilei165.github.io/2023/06/30/DL_03-03_Sequence modelsAndAttention mechanism - Copy/"/>
     <id>https://shilei165.github.io/2023/06/30/DL_03-03_Sequence modelsAndAttention mechanism - Copy/</id>
     <published>2023-06-30T21:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Various sequence to sequence architectures Speech recognition - Audio data</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Various sequence to sequence architectures</li>
@@ -1248,7 +1273,7 @@
     <link href="https://shilei165.github.io/2023/06/29/DL_03-02_NLPandWordEmbeddings/"/>
     <id>https://shilei165.github.io/2023/06/29/DL_03-02_NLPandWordEmbeddings/</id>
     <published>2023-06-29T21:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Introduction to Word Embeddings Learning Word Embeddings: Word2vec &amp;amp; GloVe Applications using Word Embeddings</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Introduction to Word Embeddings</li>
@@ -1699,7 +1724,7 @@
     <link href="https://shilei165.github.io/2023/06/29/DL_03-01_RecurrentNeuralNetworks/"/>
     <id>https://shilei165.github.io/2023/06/29/DL_03-01_RecurrentNeuralNetworks/</id>
     <published>2023-06-29T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Why sequence models Notation Recurrent neural network model Language model and sequence generation Vanishing gradients with RNNs Gated Recurrent Unit (GRU) Long Short Term Momory (LSTM) Bidirectional RNN Deep RNNs</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Why sequence models</li>
@@ -1947,7 +1972,7 @@
     <link href="https://shilei165.github.io/2023/06/10/DL_02-03_Visualization/"/>
     <id>https://shilei165.github.io/2023/06/10/DL_02-03_Visualization/</id>
     <published>2023-06-10T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Visualization of Neural Networks Gradient-Based Visualizations Optimizing the Input Images Testing Robustness Style Transfer</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Visualization of Neural Networks</li>
@@ -2179,7 +2204,7 @@
     <link href="https://shilei165.github.io/2023/06/08/DL_02-02_ConvolutionalNeuralNetworkArchitectures/"/>
     <id>https://shilei165.github.io/2023/06/08/DL_02-02_ConvolutionalNeuralNetworkArchitectures/</id>
     <published>2023-06-08T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Backwards Pass Convolution Gradients Simple Convolutional Neural Networks Advanced Convolutional Networks Transfer Learning &amp;amp; Generalization</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Backwards Pass</li>
@@ -2271,7 +2296,7 @@
     <link href="https://shilei165.github.io/2023/06/07/DL_02-01_ConvolutionalNeuralNetworks/"/>
     <id>https://shilei165.github.io/2023/06/07/DL_02-01_ConvolutionalNeuralNetworks/</id>
     <published>2023-06-07T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Convolutional Neural Networks Convolution Layers Input &amp;amp; Output Sizes Pooling Layers</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Convolutional Neural Networks</li>
@@ -2401,7 +2426,7 @@
     <link href="https://shilei165.github.io/2023/06/04/DL_01-03_NeuralNetworkOptimization - Copy/"/>
     <id>https://shilei165.github.io/2023/06/04/DL_01-03_NeuralNetworkOptimization - Copy/</id>
     <published>2023-06-04T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives Optimization Architecture Data Consideration Training to Optimize ML Considerations (Regularization &amp;amp; Overfitting)</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>Optimization</li>
@@ -2790,7 +2815,7 @@
     <link href="https://shilei165.github.io/2023/05/23/DL_01-02_NeuralNetworkBasics/"/>
     <id>https://shilei165.github.io/2023/05/23/DL_01-02_NeuralNetworkBasics/</id>
     <published>2023-05-23T18:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives NN vie as Linear Classifiers Computation Graphs Backpropagation Backprop via AutoDiff DAG Logistic Regression (Sigmoid) Simple Layer Jacobians and Vectorization</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>NN vie as Linear Classifiers</li>
@@ -2933,7 +2958,7 @@
     <link href="https://shilei165.github.io/2023/05/23/DL_01-01_IntroToDeepLearning/"/>
     <id>https://shilei165.github.io/2023/05/23/DL_01-01_IntroToDeepLearning/</id>
     <published>2023-05-23T08:14:22.000Z</published>
-    <updated>2026-12-09T02:13:49.077Z</updated>
+    <updated>2026-12-09T23:45:40.352Z</updated>
     <summary type="text">Learning Objectives What is neural network? Supervised Learning Parametric Learning Performance Measurement Linear Algebra Review DL v ML differences Logistic Regression and Gradient Descent</summary>
     <content type="html"><![CDATA[<h1 id="Learning-Objectives"><a href="#Learning-Objectives" class="headerlink" title="Learning Objectives"></a>Learning Objectives</h1><ul>
 <li>What is neural network?</li>
@@ -3094,7 +3119,7 @@
     <link href="https://shilei165.github.io/2023/03/03/ML4T_03-07_Dyna/"/>
     <id>https://shilei165.github.io/2023/03/03/ML4T_03-07_Dyna/</id>
     <published>2023-03-03T21:54:22.000Z</published>
-    <updated>2026-12-09T02:13:49.080Z</updated>
+    <updated>2026-12-09T23:45:40.355Z</updated>
     <summary type="text">Dyna-Q Big Picture Learning T Learning R Dyna-Q Recap</summary>
     <content type="html"><![CDATA[<ul>
 <li>Dyna-Q Big Picture</li>
@@ -3126,76 +3151,6 @@
 <p>$$R’[s,a] &#x3D; (1-\alpha) * R[s,a] + \alpha * r$$</p>
 <p><img src="/../images/ML4T-0307_06.png" alt="Learning R"></p>
 <h1 id="Dyna-Q-Recap"><a href="#Dyna-Q-Recap" class="headerlink" title="Dyna-Q Recap"></a>Dyna-Q Recap</h1><p><img src="/../images/ML4T-0307_07.png" alt="Dyna-Q Recap"></p>
-]]></content>
-  </entry>
-  <entry>
-    <title>Machine Learning for Trading--3-6 Q-Learning</title>
-    <link href="https://shilei165.github.io/2023/03/02/ML4T_03-06_Q-Learning/"/>
-    <id>https://shilei165.github.io/2023/03/02/ML4T_03-06_Q-Learning/</id>
-    <published>2023-03-02T21:54:22.000Z</published>
-    <updated>2026-12-09T02:13:49.079Z</updated>
-    <summary type="text">What is Q Learning Procedure Update Rule Two Finer Points The Trading Problem: Actions Creating the State Discretizing Q-Learning Recap</summary>
-    <content type="html"><![CDATA[<ul>
-<li>What is Q</li>
-<li>Learning Procedure</li>
-<li>Update Rule</li>
-<li>Two Finer Points</li>
-<li>The Trading Problem: Actions</li>
-<li>Creating the State</li>
-<li>Discretizing</li>
-<li>Q-Learning Recap</li>
-</ul>
-<span id="more"></span>
-<hr>
-<h1 id="What-is-Q"><a href="#What-is-Q" class="headerlink" title="What is Q"></a>What is Q</h1><p>We know at a high level what Q-learning is, but what is Q? Q can either be written as a function,Q(s,a), or a table, Q[s,a]. In this class, we think of Q as a table. Regardless of the implementation, Q provides a measure of the value of taking an action, a, in a state, s.</p>
-<p>The value that Q returns is actually the sum of two rewards: the immediate reward of taking a in s plus the discounted reward, the reward received for future actions. As a result, Q is not greedy; that is, it does not only consider the reward of acting now but also considers the value of actions down the road.</p>
-<h2 id="How-to-use-Q"><a href="#How-to-use-Q" class="headerlink" title="How to use Q"></a>How to use Q</h2><p>Remember that what we do in any particular state depends on the policy, π. Formally, π is a function that receives a state, s, as input and produces an action, a, as output.</p>
-<p>We can leverage a Q-table to determine π. For a particular state, s, we can consult the Q-table and, across all possible actions, A, return the particular action, a, such that Q[s,a] is as large possible. Formally,</p>
-<p>$$\pi(s)&#x3D;argmax_a(Q[s,a]),a∈A$$</p>
-<p>If we run Q-learning for long enough, we find that π(s) eventually converges to the optimal policy, which we denote as $π^{*}(s)$. Similarly, the optimal Q-table is $Q^{*}[s,a]$.</p>
-<p><img src="/../images/ML4T-0306_01.png" alt="RL Problem"></p>
-<h1 id="Learning-Prodecure"><a href="#Learning-Prodecure" class="headerlink" title="Learning Prodecure"></a>Learning Prodecure</h1><p>Recall how we partition our data for a machine learning problem: we need a larger training set and a somewhat smaller testing set. Since we are looking at stock features over time - our data set is a time series - we have to ensure that the dates in the training set precede those in the test set.</p>
-<p>We then iterate through each time step in our training set. We evaluate a row of data to get our state, s. We then consult our policy, π, for that s to get an action, a. We execute that action and observe the resulting state, s′, and our reward, r.</p>
-<p>For each training example, we produce an experience tuple, containing s, a, s′, and r. We use this tuple to update our Q-table, which effectively updates our policy.</p>
-<p>Updating our Q-table requires us to have some semblance of a Q-table in place when we begin training. Usually, we initialize a Q-table with small random numbers, although various other initialization setups exist.</p>
-<p>After we have finished iterating through our training data, we take the policy that we learned and apply it to the testing data. We mark down the performance and then repeat the entire process until the policy converges.</p>
-<p><img src="/../images/ML4T-0306_02.png" alt="Learning Prodecure"></p>
-<h1 id="Update-Rule"><a href="#Update-Rule" class="headerlink" title="Update Rule"></a>Update Rule</h1><p>There are two components to the update rule. The first part concerns the current Q-value for the seen state and taken action:Q[s,a]. The second part concerns an improved estimate, E, of the Q-value. To combine the two, we introduce a new variable: α.</p>
-<p>$$Q′[s,a]&#x3D;(1-\alpha)*Q[s,a]+\alpha*E$$</p>
-<p>We refer to α as the learning rate. It can take on any value between 0 and 1; typically, we use 0.2. Smaller values of α place more weight on the current Q-value, whereas larger values of α put more emphasis on E. We can think about this in another way: larger values of α make our robot learn more quickly than smaller values.</p>
-<p>When we talk about the improved estimate, E, for the Q-value, we are talking about the sum of the current reward, r, and the future rewards, f. Remember that we have to discount future rewards, which we do with γ.</p>
-<p>$$Q′[s,a]&#x3D;(1-\alpha)*Q[s,a]+\alpha*(r+\gamma * f)$$</p>
-<p>If we think about the future rewards, f, what we are looking for is the Q-value for the new state, s′. That is, the future reward for taking action a in state s is that action, a′, that maximizes the Q-value with regard to state s′.</p>
-<p>$$Q′[s,a]&#x3D;(1-\alpha)*Q[s,a]+\alpha*(r+\gamma * Q[s, argmax_{a′}(Q[s′,a′]))$$</p>
-<p><img src="/../images/ML4T-0306_03.png" alt="Update Rule"></p>
-<h1 id="Two-Finner-Points"><a href="#Two-Finner-Points" class="headerlink" title="Two Finner Points"></a>Two Finner Points</h1><p>The success of Q-learning depends to a large extent on exploration. Exploration helps us learn about the possible states we can encounter as well as the potential actions we can take. We can use randomness to introduce exploration into our learning.</p>
-<p>Instead of always selecting the action with the highest Q-value for a given state, we can, with some probability, decide to choose a random action. In this way, we can explore actions that our policy does not advise us to take to see if, potentially, they result in a higher reward.</p>
-<p>A typical way to implement random exploration is to set the probability of choosing a random action to about 0.3 initially; then, over each iteration, we decay that probability steadily until we effectively don’t choose random actions at all.</p>
-<p><img src="/../images/ML4T-0306_04.png" alt="Two Finner Points"></p>
-<h1 id="The-Trading-Problem-Actions"><a href="#The-Trading-Problem-Actions" class="headerlink" title="The Trading Problem: Actions"></a>The Trading Problem: Actions</h1><p>Now that we have a basic understanding of Q-learning, let’s see how we can turn the stock trading problem into a problem that Q-learning can solve. To do that, we need to define our actions, states, and rewards.</p>
-<p>The model that we build is going to advise us to take one of three actions: buy, sell, or do nothing. Presumably, it is going to tell us to do nothing most of the time, with a few buys and sells scattered here and there.</p>
-<p><img src="/../images/ML4T-0306_05.png" alt="The Trading Problem: Actions"></p>
-<h2 id="The-Trading-Problem-Rewards-Quiz"><a href="#The-Trading-Problem-Rewards-Quiz" class="headerlink" title="The Trading Problem: Rewards Quiz"></a>The Trading Problem: Rewards Quiz</h2><p>The rewards that our learner reaps should relate in some way to the returns of our strategy. There are at least two different ways that we can think about rewards.</p>
-<p>On the one hand, we can think about the reward for a position as the daily return of a stock held in our portfolio. On the other hand, we can think about the reward for a position being zero until we exit the position, at which point the reward is the cumulative return of that position.</p>
-<p>Which of these approaches results in a faster convergence to the optimal policy?</p>
-<p><img src="/../images/ML4T-0306_06.png" alt="Quiz"></p>
-<p><img src="/../images/ML4T-0306_07.png" alt="Quiz"></p>
-<p> If we reward a little bit each day, the learner can learn much more quickly because it receives much more frequent rewards.</p>
-<h2 id="The-Trading-Problem-State-Quiz"><a href="#The-Trading-Problem-State-Quiz" class="headerlink" title="The Trading Problem: State Quiz"></a>The Trading Problem: State Quiz</h2><p>Consider the following factors and select which should be part of the state that we examine when selecting an appropriate action.</p>
-<p><img src="/../images/ML4T-0306_08.png" alt="Quiz"></p>
-<p><img src="/../images/ML4T-0306_09.png" alt="Quiz"></p>
-<p>Neither adjusted close nor SMA alone are useful components of the state because they don’t particularly mean much as absolute values.</p>
-<p>However, the ratio of adjusted close to SMA can be a valuable piece of state. For example, a positive ratio indicates that the close is larger than the SMA, which may be a sell signal. Additionally, other technical and fundamental indicators such as Bollinger Bands and P&#x2F;E ratio can be essential parts of our state.</p>
-<h1 id="Creating-the-State"><a href="#Creating-the-State" class="headerlink" title="Creating the State"></a>Creating the State</h1><p>In Q-learning, we need to be able to represent our state as an integer; that way, we can use it to index into our Q-table, which is of finite dimension. Converting our state to an integer requires two steps.</p>
-<p>First, we must discretize each factor, which essentially involves mapping a continuous value to an integer. Second, we must combine all of our discretized factors into a single integer that represents the overall state. </p>
-<p><img src="/../images/ML4T-0306_10.png" alt="Creating the State"></p>
-<h1 id="Discretizing"><a href="#Discretizing" class="headerlink" title="Discretizing"></a>Discretizing</h1><p>Discretization is a process by which we convert a real number into an integer across a limited scale. For example, for a particular factor, we might observe hundreds of different real values from 0 to 25. Discretization allows us to map those values onto a standardized scale of integers from, say, 0 to 9.</p>
-<p>Let’s look at how we might discretize a set of data. The first thing we need to do is determine how many buckets we need. For example, if we want to map all values onto a number between 0 and 9, we need 10 buckets.</p>
-<p>Next, we determine the size of our buckets, which is simply the total number of data elements divided by the number of buckets. For example, with 10 buckets and 100 data elements, our bucket size is 10.</p>
-<p>Finally, we sort the data and determine the threshold for each bucket based on the step size. For example, with 10 buckets and 100 sorted data elements, our threshold for the discretized value, 1, is the tenth element, our threshold for the discretized value, 2, is the twentieth element, and so on.</p>
-<p>A consequence of this approach is that when the data are sparse, the thresholds are set far apart. When the data is very dense, the thresholds end up being very close together.</p>
-<p><img src="/../images/ML4T-0306_11.png" alt="Discretizing"></p>
-<h1 id="Q-Learning-Recap"><a href="#Q-Learning-Recap" class="headerlink" title="Q-Learning Recap"></a>Q-Learning Recap</h1><p><img src="/../images/ML4T-0306_12.png" alt="Q-Learning Recap"></p>
 ]]></content>
   </entry>
 </feed>
