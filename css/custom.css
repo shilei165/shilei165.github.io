@@ -314,13 +314,21 @@
   transition: transform 0.15s ease, opacity 0.15s ease;
 }
 
-.ddj-btn-primary {
-  background: #8b3328;
-  color: #fff !important;
+.ddj-btn-primary,
+.markdown-body a.ddj-btn-primary {
+  background: #8b3328 !important;
+  background-color: #8b3328 !important;
+  border: 1px solid #8b3328 !important;
+  color: #ffffff !important;
 }
 
-.ddj-btn-primary:hover {
-  opacity: 0.92;
+.ddj-btn-primary:hover,
+.markdown-body a.ddj-btn-primary:hover {
+  background: #73271e !important;
+  background-color: #73271e !important;
+  border-color: #73271e !important;
+  color: #ffffff !important;
+  opacity: 1;
   transform: translateY(-1px);
 }
 
