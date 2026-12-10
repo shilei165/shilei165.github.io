@@ -64,6 +64,7 @@
   ].join('');
 
   var DDJ_AMAZON_URL = 'https://www.amazon.com/dp/B0HVFPJX7X';
+  var DDJ_GUMROAD_ZH_URL = 'https://luckyshilei.gumroad.com/l/daodejing-zh';
   var DDJ_BOOK_PAGE = '/books/daodejing/';
   var DDJ_SUBTITLES = {"1": "The Nameless Source", "2": "The Harmony of Opposites", "3": "Keeping Hearts at Peace", "4": "Fathomless and Inexhaustible", "5": "The Bellows of Heaven and Earth", "6": "The Valley Spirit", "7": "Selflessness Endures", "8": "The Highest Good Is Like Water", "9": "Knowing When to Stop", "10": "Embracing the One", "11": "The Usefulness of Emptiness", "12": "Guarding Against Excess", "13": "Favor, Disgrace, and the Self", "14": "The Formless Thread", "15": "Subtle Mastery", "16": "Returning to Stillness", "17": "The Quiet Leader", "18": "When the Great Dao Fades", "19": "Embracing Simplicity", "20": "Nourished by the Mother", "21": "The Essence of the Dao", "22": "Yielding to Remain Whole", "23": "Few Words, Natural Rhythm", "24": "Standing on Tiptoe", "25": "The Four Greatnesses", "26": "Heaviness as the Root of Lightness", "27": "Leaving No Trace", "28": "Returning to the Uncarved Block", "29": "The Sacred Vessel", "30": "Restraint in Conflict", "31": "Weapons as Instruments of Sorrow", "32": "Rivers Flowing to the Sea", "33": "Knowing Oneself", "34": "Greatness Through Humility", "35": "Holding Fast to the Great Image", "36": "Subtle Clarity", "37": "Effortless Transformation", "38": "Highest Virtue", "39": "Attaining Oneness", "40": "Reversal and Yielding", "41": "The Hidden Path", "42": "Harmony of Yin and Yang", "43": "The Softest Overcomes the Hardest", "44": "Fame, Wealth, and Contentment", "45": "Great Perfection Seems Flawed", "46": "Knowing Enough", "47": "Seeing Without Stepping Outside", "48": "Learning vs. Cultivating the Dao", "49": "Taking the People's Heart as One's Own", "50": "Walking Safely Through Life", "51": "Profound Virtue", "52": "Returning to the Mother", "53": "The Broad Level Path", "54": "Well Planted, Never Uprooted", "55": "The Suppleness of an Infant", "56": "Softening the Sharpness", "57": "Governing with Ease", "58": "Quiet, Unhurried Order", "59": "Restraint and Deep Roots", "60": "Cooking a Small Fish", "61": "The Lowland of the World", "62": "The Sanctuary of All Things", "63": "Acting Before Trouble Arises", "64": "A Journey of a Thousand Miles", "65": "Simplicity Over Cunning", "66": "King of the Hundred Valleys", "67": "The Three Treasures", "68": "The Virtue of Non-Contention", "69": "Retreating a Foot", "70": "Coarse Clothes, Hidden Jade", "71": "Knowing What You Do Not Know", "72": "Reverence and Self-Respect", "73": "The Net of Heaven", "74": "The Master Carpenter's Axe", "75": "Lightening the Burden", "76": "Companions of Life", "77": "Drawing a Bow", "78": "Nothing Softer Than Water", "79": "Holding the Left Tally", "80": "A Small State with Few People", "81": "True Words and Non-Contention"};
   var DDJ_SAMPLE_PATHS = {
@@ -159,8 +160,60 @@
     return '';
   }
 
-  function buildDdjGateHtml(origHtml) {
+  function extractZhPreviewHtml(origHtml) {
+    if (!origHtml) return '';
+    var tmp = document.createElement('div');
+    tmp.innerHTML = origHtml;
+    var paras = tmp.querySelectorAll('p, blockquote');
+    var kept = [];
+    var pastOrig = false;
+    for (var i = 0; i < paras.length; i++) {
+      var p = paras[i];
+      var t = (p.textContent || '').trim();
+      if (!t) continue;
+      if (!pastOrig) {
+        if (t.indexOf('原文') !== -1 || (p.querySelector('strong') && t.length >= 8 && kept.length === 0)) {
+          if (t.indexOf('原文') === -1) pastOrig = true;
+          continue;
+        }
+        pastOrig = true;
+      }
+      kept.push(p.outerHTML);
+      if (kept.length >= 2) break;
+    }
+    return kept.join('');
+  }
+
+  function buildDdjGateHtml(origHtml, lang) {
     var classical = extractClassicalChinese(origHtml);
+    if (lang === 'zh') {
+      var classicalZhBlock = classical
+        ? '<div class="ddj-kdp-classical"><p style="margin:0 0 0.35rem;font-size:0.8rem;letter-spacing:0.1em;color:#8b3328;font-weight:700;">经典原文</p><p style="margin:0;font-size:1.05rem;"><strong>' + classical + '</strong></p></div>'
+        : '';
+      var previewZh = extractZhPreviewHtml(origHtml);
+      return [
+        classicalZhBlock,
+        previewZh ? '<div class="ddj-zh-preview">' + previewZh + '</div>' : '',
+        '<div class="ddj-kdp-gate">',
+        '  <h3 style="margin-top:0;">完整修订版白话译注与随笔已收录于《道德经·慢思考（简体中文版）》</h3>',
+        '  <p>为配合电子书正式出版，本站仅开放 <strong>6 篇精选章节</strong> 完整试读。全本 81 章经全面勘误校订（含王弼本原文、分段白话译注、11 万余字随笔与 8 幅水墨插画，提供 <strong>EPUB 3 + 高清 PDF</strong> 双格式、无 DRM 限制），欢迎前往 Gumroad 获取。</p>',
+        '  <div class="ddj-btn-row">',
+        '    <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener">前往 Gumroad 获取简体中文版</a>',
+        '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">电子书专页与免费试读</a>',
+        '  </div>',
+        '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">或免费阅读以下 6 篇精选试读章节：</p>',
+        '  <div class="ddj-sample-pills" style="margin-bottom:0;">',
+        '    <a href="/2020/05/29/《道德经》-1/">第 1 章 · 道可道</a>',
+        '    <a href="/2020/06/09/《道德经》-8/">第 8 章 · 上善若水</a>',
+        '    <a href="/2020/06/17/《道德经》-12/">第 12 章 · 去彼取此</a>',
+        '    <a href="/2020/06/25/《道德经》-17-1/">第 17 章 · 下知有之</a>',
+        '    <a href="/2020/08/11/《道德经》-41-1/">第 41 章 · 大器晚成</a>',
+        '    <a href="/2020/08/17/《道德经》-42/">第 42 章 · 负阴抱阳</a>',
+        '  </div>',
+        '</div>'
+      ].join('');
+    }
+
     var classicalBlock = classical
       ? '<div class="ddj-kdp-classical"><p style="margin:0 0 0.35rem;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#8b3328;font-weight:700;">Classical Chinese Text</p><p style="margin:0;font-size:1.05rem;"><strong>' + classical + '</strong></p></div>'
       : '';
@@ -206,10 +259,11 @@
       '<div class="ddj-kdp-banner">',
       '  <img src="/images/ddj-ebook-cover.jpg" alt="《道德经·慢思考》封面" />',
       '  <div class="ddj-kdp-banner-body">',
-      '    <p><strong>中英双语电子书《Quiet Reflections on the Dao De Jing》已上架 Amazon</strong></p>',
-      '    <p>收录王弼本系统古文、统一润色现代英译、全 81 章修订随笔与 8 幅水墨插画，支持 Kindle 与 Kindle Unlimited。</p>',
+      '    <p><strong>《道德经·慢思考》简体中文版已上架 Gumroad（EPUB + PDF）</strong></p>',
+      '    <p>全 81 章王弼本原文、分段白话译注、11 万余字勘误精修随笔与 8 幅水墨插画，无 DRM 限制；亦提供 Amazon 中英双语版。</p>',
       '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
-      '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">前往 Amazon 查看</a>',
+      '      <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener">获取简体中文版 (Gumroad)</a>',
+      '      <a class="ddj-btn-secondary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">中英双语版 (Amazon)</a>',
       '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">新书介绍与试读</a>',
       '    </div>',
       '  </div>',
@@ -583,14 +637,14 @@
   function applyAiTranslation(lang) {
     captureOriginals(false);
     var isLocked = !!document.querySelector('.hexo-encrypt-box');
-    var isGatedDdj = !isLocked && isDdjPostPath() && !isDdjSamplePath() && lang === 'en';
+    var isGatedDdj = !isLocked && isDdjPostPath() && !isDdjSamplePath();
     var ai = (isLocked || isGatedDdj) ? null : getAiEntry(lang);
     var body = document.querySelector('.markdown-body') || document.querySelector('.about-content');
 
     if (isLocked && body) {
       body.classList.add('ignore', 'notranslate');
     } else if (isGatedDdj && body) {
-      body.innerHTML = buildDdjGateHtml(originalCache ? originalCache.bodyHtml : body.innerHTML);
+      body.innerHTML = buildDdjGateHtml(originalCache ? originalCache.bodyHtml : body.innerHTML, lang);
       body.classList.add('ignore', 'notranslate');
       if (window.tocbot && typeof window.tocbot.refresh === 'function') {
         window.tocbot.refresh();
