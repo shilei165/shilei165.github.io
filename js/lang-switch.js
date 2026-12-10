@@ -64,18 +64,11 @@
   var DDJ_SUBTITLES = {"1": "The Nameless Source", "2": "The Harmony of Opposites", "3": "Keeping Hearts at Peace", "4": "Fathomless and Inexhaustible", "5": "The Bellows of Heaven and Earth", "6": "The Valley Spirit", "7": "Selflessness Endures", "8": "The Highest Good Is Like Water", "9": "Knowing When to Stop", "10": "Embracing the One", "11": "The Usefulness of Emptiness", "12": "Guarding Against Excess", "13": "Favor, Disgrace, and the Self", "14": "The Formless Thread", "15": "Subtle Mastery", "16": "Returning to Stillness", "17": "The Quiet Leader", "18": "When the Great Dao Fades", "19": "Embracing Simplicity", "20": "Nourished by the Mother", "21": "The Essence of the Dao", "22": "Yielding to Remain Whole", "23": "Few Words, Natural Rhythm", "24": "Standing on Tiptoe", "25": "The Four Greatnesses", "26": "Heaviness as the Root of Lightness", "27": "Leaving No Trace", "28": "Returning to the Uncarved Block", "29": "The Sacred Vessel", "30": "Restraint in Conflict", "31": "Weapons as Instruments of Sorrow", "32": "Rivers Flowing to the Sea", "33": "Knowing Oneself", "34": "Greatness Through Humility", "35": "Holding Fast to the Great Image", "36": "Subtle Clarity", "37": "Effortless Transformation", "38": "Highest Virtue", "39": "Attaining Oneness", "40": "Reversal and Yielding", "41": "The Hidden Path", "42": "Harmony of Yin and Yang", "43": "The Softest Overcomes the Hardest", "44": "Fame, Wealth, and Contentment", "45": "Great Perfection Seems Flawed", "46": "Knowing Enough", "47": "Seeing Without Stepping Outside", "48": "Learning vs. Cultivating the Dao", "49": "Taking the People's Heart as One's Own", "50": "Walking Safely Through Life", "51": "Profound Virtue", "52": "Returning to the Mother", "53": "The Broad Level Path", "54": "Well Planted, Never Uprooted", "55": "The Suppleness of an Infant", "56": "Softening the Sharpness", "57": "Governing with Ease", "58": "Quiet, Unhurried Order", "59": "Restraint and Deep Roots", "60": "Cooking a Small Fish", "61": "The Lowland of the World", "62": "The Sanctuary of All Things", "63": "Acting Before Trouble Arises", "64": "A Journey of a Thousand Miles", "65": "Simplicity Over Cunning", "66": "King of the Hundred Valleys", "67": "The Three Treasures", "68": "The Virtue of Non-Contention", "69": "Retreating a Foot", "70": "Coarse Clothes, Hidden Jade", "71": "Knowing What You Do Not Know", "72": "Reverence and Self-Respect", "73": "The Net of Heaven", "74": "The Master Carpenter's Axe", "75": "Lightening the Burden", "76": "Companions of Life", "77": "Drawing a Bow", "78": "Nothing Softer Than Water", "79": "Holding the Left Tally", "80": "A Small State with Few People", "81": "True Words and Non-Contention"};
   var DDJ_SAMPLE_PATHS = {
     '/2020/05/29/《道德经》-1/': true,
-    '/2020/06/02/《道德经》-3-1/': true,
     '/2020/06/09/《道德经》-8/': true,
-    '/2020/06/16/《道德经》-11/': true,
     '/2020/06/17/《道德经》-12/': true,
-    '/2020/06/18/《道德经》-13/': true,
     '/2020/06/25/《道德经》-17-1/': true,
-    '/2020/07/08/《道德经》-25/': true,
     '/2020/08/11/《道德经》-41-1/': true,
-    '/2020/08/17/《道德经》-42/': true,
-    '/2026/12/06/《道德经》-67/': true,
-    '/2026/12/06/《道德经》-80/': true,
-    '/2026/12/06/《道德经》-81/': true
+    '/2020/08/17/《道德经》-42/': true
   };
 
   var BOOK_EN_HTML = [
@@ -98,22 +91,15 @@
     '  </div>',
     '</div>',
     '<hr>',
-    '<h3>Free Bilingual Sample Chapters (13 Selected Chapters)</h3>',
-    '<p>In accordance with Amazon KDP Select exclusivity, thirteen representative chapters remain open in full bilingual format here. The complete 81-chapter revised edition is available on Amazon Kindle.</p>',
+    '<h3>Free Bilingual Sample Chapters (6 Selected Chapters · ~10% Preview)</h3>',
+    '<p>In accordance with Amazon KDP Select exclusivity, six representative chapters remain open in full bilingual format here. The complete 81-chapter revised edition is available on Amazon Kindle.</p>',
     '<div class="ddj-sample-pills">',
     '  <a href="/2020/05/29/《道德经》-1/">Ch. 1 · The Nameless Source</a>',
-    '  <a href="/2020/06/02/《道德经》-3-1/">Ch. 3 · Keeping Hearts at Peace</a>',
     '  <a href="/2020/06/09/《道德经》-8/">Ch. 8 · Like Water</a>',
-    '  <a href="/2020/06/16/《道德经》-11/">Ch. 11 · Emptiness</a>',
     '  <a href="/2020/06/17/《道德经》-12/">Ch. 12 · Guarding Against Excess</a>',
-    '  <a href="/2020/06/18/《道德经》-13/">Ch. 13 · Favor &amp; Disgrace</a>',
     '  <a href="/2020/06/25/《道德经》-17-1/">Ch. 17 · The Quiet Leader</a>',
-    '  <a href="/2020/07/08/《道德经》-25/">Ch. 25 · Four Greatnesses</a>',
     '  <a href="/2020/08/11/《道德经》-41-1/">Ch. 41 · The Hidden Path</a>',
     '  <a href="/2020/08/17/《道德经》-42/">Ch. 42 · Harmony</a>',
-    '  <a href="/2026/12/06/《道德经》-67/">Ch. 67 · Three Treasures</a>',
-    '  <a href="/2026/12/06/《道德经》-80/">Ch. 80 · Small Village</a>',
-    '  <a href="/2026/12/06/《道德经》-81/">Ch. 81 · True Words</a>',
     '</div>'
   ].join('');
 
@@ -175,21 +161,14 @@
       '    <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Read on Amazon Kindle / KU</a>',
       '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">About the Book &amp; Free Samples</a>',
       '  </div>',
-      '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">Or read one of our 13 free full-text bilingual sample chapters:</p>',
+      '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">Or read one of our 6 free full-text bilingual sample chapters:</p>',
       '  <div class="ddj-sample-pills" style="margin-bottom:0;">',
-      '    <a href="/2020/05/29/《道德经》-1/">Ch. 1</a>',
-      '    <a href="/2020/06/02/《道德经》-3-1/">Ch. 3 · Peace</a>',
+      '    <a href="/2020/05/29/《道德经》-1/">Ch. 1 · Opening</a>',
       '    <a href="/2020/06/09/《道德经》-8/">Ch. 8 · Water</a>',
-      '    <a href="/2020/06/16/《道德经》-11/">Ch. 11 · Vessel</a>',
       '    <a href="/2020/06/17/《道德经》-12/">Ch. 12 · Excess</a>',
-      '    <a href="/2020/06/18/《道德经》-13/">Ch. 13 · Disgrace</a>',
       '    <a href="/2020/06/25/《道德经》-17-1/">Ch. 17 · Leader</a>',
-      '    <a href="/2020/07/08/《道德经》-25/">Ch. 25 · Cosmos</a>',
       '    <a href="/2020/08/11/《道德经》-41-1/">Ch. 41 · Path</a>',
       '    <a href="/2020/08/17/《道德经》-42/">Ch. 42 · Harmony</a>',
-      '    <a href="/2026/12/06/《道德经》-67/">Ch. 67 · Treasures</a>',
-      '    <a href="/2026/12/06/《道德经》-80/">Ch. 80 · Village</a>',
-      '    <a href="/2026/12/06/《道德经》-81/">Ch. 81 · Closing</a>',
       '  </div>',
       '</div>'
     ].join('');
