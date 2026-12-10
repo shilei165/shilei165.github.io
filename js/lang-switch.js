@@ -105,6 +105,14 @@
   ].join('');
 
   function getTargetLang() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get('lang');
+      if (qLang === 'en' || qLang === 'zh') {
+        localStorage.setItem(STORAGE_KEY, qLang);
+        return qLang;
+      }
+    } catch (e) {}
     return localStorage.getItem(STORAGE_KEY) || 'zh';
   }
 
