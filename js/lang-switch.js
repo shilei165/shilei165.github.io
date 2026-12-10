@@ -56,6 +56,7 @@
     '<li><strong>Bilingual Ebook</strong>: My revised 81-chapter bilingual edition, <a href="/books/daodejing/"><em>Quiet Reflections on the Dao De Jing</em></a>, is now published on Amazon Kindle.</li>',
     '<li><strong>Categories &amp; Search</strong>: You can also explore topics through <a href="/categories/">Categories</a> or use the search icon in the top-right corner to search across the entire site.</li>',
     '<li><strong>Weekly Newsletter &amp; RSS</strong>: Subscribe to my Substack newsletter <a href="https://shismusings.substack.com" target="_blank" rel="noopener">Shi’s Musings</a> or follow updates via <a href="/atom.xml">RSS (/atom.xml)</a>.</li>',
+    '<li><strong>Follow on X</strong>: Connect with me on X at <a href="https://x.com/shilei165" target="_blank" rel="noopener">@shilei165</a> for quick thoughts on philosophy, AI, and life.</li>',
     '</ul>'
   ].join('');
 
@@ -631,6 +632,7 @@
         '</div>' +
         '<div class="subscribe-card-actions">' +
           '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">Subscribe on Substack</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">Follow on X</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS Feed</a>' +
         '</div>';
     } else {
@@ -641,6 +643,7 @@
         '</div>' +
         '<div class="subscribe-card-actions">' +
           '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">\u5173\u6ce8 X (@shilei165)</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS \u8ba2\u9605</a>' +
         '</div>';
     }
