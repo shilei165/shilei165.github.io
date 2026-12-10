@@ -13,6 +13,7 @@
     'Cloud & Web': '云计算与网页开发',
     'Raspberry Pi & Arduino': '树莓派与 Arduino',
     'Database': '数据库',
+    'Dr. Shi': 'Dr. Shi',
     'Machine Learning-Linear Regression with Multiple Variables': '机器学习学习笔记：04-多变量线性回归',
     'Machine Learning for Trading--1-1 Reading and Plotting Data': '机器学习交易——1-1 数据读取与绘图',
     'Machine Learning for Trading--1-2 Working with Multiple Stocks': '机器学习交易——1-2 处理多只股票数据',
@@ -45,7 +46,9 @@
     '石说新语 · Electrical · AI · 慢思考': SITE_EN + ' · Electrical · AI · Slow Thinking',
     '上一篇': 'Prev',
     '下一篇': 'Next',
-    '搜索': 'Search'
+    '搜索': 'Search',
+    'Dr. Shi': 'Dr. Shi',
+    '石博士': 'Dr. Shi'
   };
 
   var ABOUT_EN_HTML = [
@@ -499,6 +502,7 @@
       '.category-row a',
       '.post-meta .category-chains a',
       '.page-header .page-title',
+      '.about-name',
       '.about-intro'
     ];
     selectors.forEach(function (sel) {
