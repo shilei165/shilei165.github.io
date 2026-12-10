@@ -287,6 +287,19 @@
   function captureOriginals(forceBody) {
     if (originalCache && !forceBody) return;
     var body = document.querySelector('.markdown-body') || document.querySelector('.about-content');
+    // Update X icon on About page based on language
+    document.querySelectorAll('.about-icons a[href*="x.com"]').forEach(function (xLink) {
+      if (lang === 'en') {
+        xLink.setAttribute('href', 'https://x.com/shilei165');
+        xLink.setAttribute('title', 'X (@shilei165)');
+        xLink.setAttribute('aria-label', 'X (@shilei165)');
+      } else {
+        xLink.setAttribute('href', 'https://x.com/shilei1651');
+        xLink.setAttribute('title', 'X (@shilei1651)');
+        xLink.setAttribute('aria-label', 'X (@shilei1651)');
+      }
+    });
+
     var subtitle = document.getElementById('subtitle');
     if (!originalCache) {
       originalCache = {
@@ -520,6 +533,19 @@
       });
     });
 
+    // Update X icon on About page based on language
+    document.querySelectorAll('.about-icons a[href*="x.com"]').forEach(function (xLink) {
+      if (lang === 'en') {
+        xLink.setAttribute('href', 'https://x.com/shilei165');
+        xLink.setAttribute('title', 'X (@shilei165)');
+        xLink.setAttribute('aria-label', 'X (@shilei165)');
+      } else {
+        xLink.setAttribute('href', 'https://x.com/shilei1651');
+        xLink.setAttribute('title', 'X (@shilei1651)');
+        xLink.setAttribute('aria-label', 'X (@shilei1651)');
+      }
+    });
+
     var subtitle = document.getElementById('subtitle');
     if (subtitle) {
       var origSub = originalCache && originalCache.subtitleText ? originalCache.subtitleText : (subtitle.getAttribute('data-typed-text') || subtitle.textContent).trim();
@@ -640,7 +666,7 @@
         '</div>' +
         '<div class="subscribe-card-actions">' +
           '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">Subscribe on Substack</a>' +
-          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">Follow on X</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">Follow on X (@shilei165)</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS Feed</a>' +
         '</div>';
     } else {
@@ -651,7 +677,7 @@
         '</div>' +
         '<div class="subscribe-card-actions">' +
           '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
-          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">\u5173\u6ce8 X (@shilei165)</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei1651" target="_blank" rel="noopener">\u5173\u6ce8 X (@shilei1651)</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS \u8ba2\u9605</a>' +
         '</div>';
     }
