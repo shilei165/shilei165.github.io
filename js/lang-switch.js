@@ -287,19 +287,6 @@
   function captureOriginals(forceBody) {
     if (originalCache && !forceBody) return;
     var body = document.querySelector('.markdown-body') || document.querySelector('.about-content');
-    // Update X icon on About page based on language
-    document.querySelectorAll('.about-icons a[href*="x.com"]').forEach(function (xLink) {
-      if (lang === 'en') {
-        xLink.setAttribute('href', 'https://x.com/shilei165');
-        xLink.setAttribute('title', 'X (@shilei165)');
-        xLink.setAttribute('aria-label', 'X (@shilei165)');
-      } else {
-        xLink.setAttribute('href', 'https://x.com/shilei1651');
-        xLink.setAttribute('title', 'X (@shilei1651)');
-        xLink.setAttribute('aria-label', 'X (@shilei1651)');
-      }
-    });
-
     var subtitle = document.getElementById('subtitle');
     if (!originalCache) {
       originalCache = {
