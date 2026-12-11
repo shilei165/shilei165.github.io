@@ -90,7 +90,7 @@
     '      <li><strong>8 Minimalist Ink-Wash Illustrations:</strong> Custom artwork echoing key chapters.</li>',
     '    </ul>',
     '    <div class="ddj-btn-row">',
-    '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Read on Amazon Kindle / KU</a>',
+    '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Read on Amazon Kindle / KU</a>',
     '      <a class="ddj-btn-secondary" href="/chapters/">Browse Chapter Index</a>',
     '    </div>',
     '  </div>',
@@ -223,7 +223,7 @@
       '  <h3 style="margin-top:0;">Full English Translation &amp; Commentary Available in the Kindle Edition</h3>',
       '  <p>This chapter’s revised English translation and commentary are published exclusively in <strong><em>Quiet Reflections on the Dao De Jing: Everyday Wisdom from Laozi’s Classic</em></strong> (Bilingual Chinese–English Edition by Leilei Shi) in accordance with Amazon KDP Select.</p>',
       '  <div class="ddj-btn-row">',
-      '    <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Read on Amazon Kindle / KU</a>',
+      '    <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Read on Amazon Kindle / KU</a>',
       '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">About the Book &amp; Free Samples</a>',
       '  </div>',
       '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">Or read one of our 6 free full-text bilingual sample chapters:</p>',
@@ -248,7 +248,7 @@
         '    <p><strong>Quiet Reflections on the Dao De Jing (Bilingual Edition)</strong></p>',
         '    <p>Enjoying this chapter? Read all 81 revised chapters with Classical Chinese, modern English, and 8 ink-wash illustrations on Amazon Kindle.</p>',
         '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
-        '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">Get on Amazon Kindle</a>',
+        '      <a class="ddj-btn-primary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Get on Amazon Kindle</a>',
         '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">Book Details</a>',
         '    </div>',
         '  </div>',
@@ -263,7 +263,7 @@
       '    <p>全 81 章王弼本原文、分段白话译注、11 万余字勘误精修随笔与 8 幅水墨插画，无 DRM 限制；亦提供 Amazon 中英双语版。</p>',
       '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
       '      <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener">获取简体中文版 (Gumroad)</a>',
-      '      <a class="ddj-btn-secondary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener">中英双语版 (Amazon)</a>',
+      '      <a class="ddj-btn-secondary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">中英双语版 (Amazon)</a>',
       '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">新书介绍与试读</a>',
       '    </div>',
       '  </div>',
@@ -583,6 +583,7 @@
       xLink.setAttribute('href', 'https://x.com/shilei165');
       xLink.setAttribute('title', 'X (@shilei165)');
       xLink.setAttribute('aria-label', 'X (@shilei165)');
+      xLink.setAttribute('data-umami-event', 'click-x-profile');
     });
 
     var subtitle = document.getElementById('subtitle');
@@ -704,9 +705,9 @@
           '<p class="subscribe-card-desc">A weekly note on Chinese classics, AI &amp; engineering observations, and quiet reflections beyond the classroom.</p>' +
         '</div>' +
         '<div class="subscribe-card-actions">' +
-          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">Subscribe on Substack</a>' +
-          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">Follow on X (@shilei165)</a>' +
-          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS Feed</a>' +
+          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">Subscribe on Substack</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener" data-umami-event="click-x-profile">Follow on X (@shilei165)</a>' +
+          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener" data-umami-event="click-rss-feed">RSS Feed</a>' +
         '</div>';
     } else {
       existing.innerHTML =
@@ -715,9 +716,9 @@
           '<p class="subscribe-card-desc">\u6bcf\u5468\u5206\u4eab\u4e00\u53e5\u7ecf\u5178\u611f\u609f\u3001\u4e00\u4e2a AI \u6216\u5de5\u7a0b\u89c2\u5bdf\uff0c\u4ee5\u53ca\u8bb2\u53f0\u4e4b\u5916\u7684\u6162\u601d\u8003\u3002</p>' +
         '</div>' +
         '<div class="subscribe-card-actions">' +
-          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
-          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener">\u5173\u6ce8 X (@shilei165)</a>' +
-          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener">RSS \u8ba2\u9605</a>' +
+          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
+          '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener" data-umami-event="click-x-profile">\u5173\u6ce8 X (@shilei165)</a>' +
+          '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener" data-umami-event="click-rss-feed">RSS \u8ba2\u9605</a>' +
         '</div>';
     }
   }
@@ -796,6 +797,9 @@
   function handleLangToggle() {
     var nextLang = getTargetLang() === 'en' ? 'zh' : 'en';
     localStorage.setItem(STORAGE_KEY, nextLang);
+    if (window.umami && typeof window.umami.track === 'function') {
+      window.umami.track('toggle-language', { target: nextLang });
+    }
     syncAllToggleButtons(nextLang);
     applyAiTranslation(nextLang);
     loadTranslateScript(function () {
