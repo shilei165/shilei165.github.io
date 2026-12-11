@@ -704,8 +704,9 @@
           '<p class="subscribe-card-title">Subscribe to Shi\u2019s Musings Weekly</p>' +
           '<p class="subscribe-card-desc">A weekly note on Chinese classics, AI &amp; engineering observations, and quiet reflections beyond the classroom.</p>' +
         '</div>' +
+        '<div class="subscribe-embed"><iframe src="https://shismusings.substack.com/embed" width="100%" height="150" style="border:1px solid #EEE;border-radius:8px;background:white;" frameborder="0" scrolling="no" loading="lazy" title="Subscribe by email"></iframe></div>' +
         '<div class="subscribe-card-actions">' +
-          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">Subscribe on Substack</a>' +
+          '<a class="subscribe-btn-secondary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">Open on Substack</a>' +
           '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener" data-umami-event="click-x-profile">Follow on X (@shilei165)</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener" data-umami-event="click-rss-feed">RSS Feed</a>' +
         '</div>';
@@ -715,8 +716,9 @@
           '<p class="subscribe-card-title">\u8ba2\u9605\u300a\u77f3\u8bf4\u65b0\u8bed\u300b\u5468\u62a5</p>' +
           '<p class="subscribe-card-desc">\u6bcf\u5468\u5206\u4eab\u4e00\u53e5\u7ecf\u5178\u611f\u609f\u3001\u4e00\u4e2a AI \u6216\u5de5\u7a0b\u89c2\u5bdf\uff0c\u4ee5\u53ca\u8bb2\u53f0\u4e4b\u5916\u7684\u6162\u601d\u8003\u3002</p>' +
         '</div>' +
+        '<div class="subscribe-embed"><iframe src="https://shismusings.substack.com/embed" width="100%" height="150" style="border:1px solid #EEE;border-radius:8px;background:white;" frameborder="0" scrolling="no" loading="lazy" title="\u90ae\u7bb1\u8ba2\u9605"></iframe></div>' +
         '<div class="subscribe-card-actions">' +
-          '<a class="subscribe-btn-primary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">\u8ba2\u9605 Substack \u5468\u62a5</a>' +
+          '<a class="subscribe-btn-secondary" href="https://shismusings.substack.com" target="_blank" rel="noopener" data-umami-event="click-substack-subscribe">\u5728 Substack \u6253\u5f00</a>' +
           '<a class="subscribe-btn-secondary" href="https://x.com/shilei165" target="_blank" rel="noopener" data-umami-event="click-x-profile">\u5173\u6ce8 X (@shilei165)</a>' +
           '<a class="subscribe-btn-secondary" href="/atom.xml" target="_blank" rel="noopener" data-umami-event="click-rss-feed">RSS \u8ba2\u9605</a>' +
         '</div>';

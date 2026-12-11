@@ -229,6 +229,21 @@
   gap: 0.6rem;
 }
 
+.subscribe-embed {
+  flex: 1 1 100%;
+  order: 2;
+}
+
+.subscribe-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+.subscribe-card-actions {
+  order: 3;
+}
+
 .subscribe-btn-primary {
   display: inline-block;
   padding: 0.5rem 1.05rem;
