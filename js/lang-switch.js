@@ -198,7 +198,7 @@
         '  <h3 style="margin-top:0;">完整修订版白话译注与随笔已收录于《道德经·慢思考（简体中文版）》</h3>',
         '  <p>为配合电子书正式出版，本站仅开放 <strong>6 篇精选章节</strong> 完整试读。全本 81 章经全面勘误校订（含王弼本原文、分段白话译注、11 万余字随笔与 8 幅水墨插画，提供 <strong>EPUB 3 + 高清 PDF</strong> 双格式、无 DRM 限制），欢迎前往 Gumroad 获取。</p>',
         '  <div class="ddj-btn-row">',
-        '    <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener">前往 Gumroad 获取简体中文版</a>',
+        '    <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener" data-umami-event="click-gumroad-book">前往 Gumroad 获取简体中文版</a>',
         '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">电子书专页与免费试读</a>',
         '  </div>',
         '  <p style="margin:1rem 0 0.4rem;font-size:0.88rem;opacity:0.85;">或免费阅读以下 6 篇精选试读章节：</p>',
@@ -262,7 +262,7 @@
       '    <p><strong>《道德经·慢思考》简体中文版已上架 Gumroad（EPUB + PDF）</strong></p>',
       '    <p>全 81 章王弼本原文、分段白话译注、11 万余字勘误精修随笔与 8 幅水墨插画，无 DRM 限制；亦提供 Amazon 中英双语版。</p>',
       '    <div class="ddj-btn-row" style="margin-top:0.5rem;">',
-      '      <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener">获取简体中文版 (Gumroad)</a>',
+      '      <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener" data-umami-event="click-gumroad-book">获取简体中文版 (Gumroad)</a>',
       '      <a class="ddj-btn-secondary" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">中英双语版 (Amazon)</a>',
       '      <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">新书介绍与试读</a>',
       '    </div>',
@@ -723,11 +723,11 @@
           '<img src="/images/ddj-ebook-cover.jpg" alt="\u300a\u9053\u5fb7\u7ecf\u00b7\u6162\u601d\u8003\u300b\u5c01\u9762" />' +
           '<div class="ddj-floating-info">' +
             '<span class="ddj-floating-badge">\u65b0\u4e66\u4e0a\u67b6</span>' +
-            '<p class="ddj-floating-title">\u300a\u9053\u5fb7\u7ecf\u00b7\u6162\u601d\u8003\u300b\u53cc\u8bed\u7535\u5b50\u4e66</p>' +
+            '<p class="ddj-floating-title">\u300a\u9053\u5fb7\u7ecf\u00b7\u6162\u601d\u8003\u300b\u7b80\u4f53\u4e2d\u6587\u7248</p>' +
           '</div>' +
         '</a>' +
         '<div class="ddj-floating-actions">' +
-          '<a class="ddj-floating-buy" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Amazon</a>' +
+          '<a class="ddj-floating-buy" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener" data-umami-event="click-gumroad-book">Gumroad</a>' +
           '<a class="ddj-floating-preview" href="' + DDJ_BOOK_PAGE + '" data-umami-event="click-book-details">\u8bd5\u8bfb\u4e0e\u8be6\u60c5</a>' +
         '</div>';
     }
