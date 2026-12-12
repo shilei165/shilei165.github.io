@@ -685,7 +685,60 @@
     applyPostLinks(lang);
     applyUiChrome(lang);
     renderSubscribeCard(lang);
+    renderFloatingBookWidget(lang);
     return !!(ai && body);
+  }
+
+  function renderFloatingBookWidget(lang) {
+    var path = decodePathname();
+    if (path === DDJ_BOOK_PAGE || path.indexOf('/admin/') === 0) return;
+    if (sessionStorage.getItem('ddj_floating_closed') === '1') return;
+
+    var widget = document.getElementById('ddj-floating-widget');
+    if (!widget) {
+      widget = document.createElement('aside');
+      widget.id = 'ddj-floating-widget';
+      widget.className = 'ddj-floating-widget ignore notranslate';
+      document.body.appendChild(widget);
+    }
+
+    if (lang === 'en') {
+      widget.innerHTML =
+        '<button type="button" class="ddj-floating-close" aria-label="Close book promotion">&times;</button>' +
+        '<a class="ddj-floating-main" href="' + DDJ_BOOK_PAGE + '?lang=en" data-umami-event="click-book-details">' +
+          '<img src="/images/ddj-ebook-cover.jpg" alt="Quiet Reflections on the Dao De Jing" />' +
+          '<div class="ddj-floating-info">' +
+            '<span class="ddj-floating-badge">New Book</span>' +
+            '<p class="ddj-floating-title">Quiet Reflections on the Dao De Jing</p>' +
+          '</div>' +
+        '</a>' +
+        '<div class="ddj-floating-actions">' +
+          '<a class="ddj-floating-buy" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Kindle / KU</a>' +
+          '<a class="ddj-floating-preview" href="' + DDJ_BOOK_PAGE + '?lang=en" data-umami-event="click-book-details">Preview</a>' +
+        '</div>';
+    } else {
+      widget.innerHTML =
+        '<button type="button" class="ddj-floating-close" aria-label="\u5173\u95ed\u65b0\u4e66\u63a8\u8350">&times;</button>' +
+        '<a class="ddj-floating-main" href="' + DDJ_BOOK_PAGE + '" data-umami-event="click-book-details">' +
+          '<img src="/images/ddj-ebook-cover.jpg" alt="\u300a\u9053\u5fb7\u7ecf\u00b7\u6162\u601d\u8003\u300b\u5c01\u9762" />' +
+          '<div class="ddj-floating-info">' +
+            '<span class="ddj-floating-badge">\u65b0\u4e66\u4e0a\u67b6</span>' +
+            '<p class="ddj-floating-title">\u300a\u9053\u5fb7\u7ecf\u00b7\u6162\u601d\u8003\u300b\u53cc\u8bed\u7535\u5b50\u4e66</p>' +
+          '</div>' +
+        '</a>' +
+        '<div class="ddj-floating-actions">' +
+          '<a class="ddj-floating-buy" href="' + DDJ_AMAZON_URL + '" target="_blank" rel="noopener" data-umami-event="click-amazon-book">Amazon</a>' +
+          '<a class="ddj-floating-preview" href="' + DDJ_BOOK_PAGE + '" data-umami-event="click-book-details">\u8bd5\u8bfb\u4e0e\u8be6\u60c5</a>' +
+        '</div>';
+    }
+
+    var closeBtn = widget.querySelector('.ddj-floating-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        sessionStorage.setItem('ddj_floating_closed', '1');
+        widget.remove();
+      });
+    }
   }
 
   function renderSubscribeCard(lang) {
@@ -861,6 +914,7 @@
     var currentLang = getTargetLang();
     syncAllToggleButtons(currentLang);
     renderSubscribeCard(currentLang);
+    renderFloatingBookWidget(currentLang);
 
     var hasIndexCards = document.querySelectorAll('.index-card, .chapter-card, .list-group-item[href], .category-post-list a[href], .category-list a').length > 0;
     if (currentLang === 'en' || isDdjPostPath() || (currentLang === 'zh' && (detectContentIsEnglish() || hasIndexCards))) {
