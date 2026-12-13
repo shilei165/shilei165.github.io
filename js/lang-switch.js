@@ -197,6 +197,7 @@
         '<div class="ddj-kdp-gate">',
         '  <h3 style="margin-top:0;">完整修订版白话译注与随笔已收录于《道德经·慢思考（简体中文版）》</h3>',
         '  <p>为配合电子书正式出版，本站仅开放 <strong>6 篇精选章节</strong> 完整试读。全本 81 章经全面勘误校订（含王弼本原文、分段白话译注、11 万余字随笔与 8 幅水墨插画，提供 <strong>EPUB 3 + 高清 PDF</strong> 双格式、无 DRM 限制），欢迎前往 Gumroad 获取。</p>',
+        '  <p style="font-size:0.9rem;opacity:0.9;"><strong>国内读者说明</strong>：如因网络或外币支付限制无法在 Gumroad 结账，欢迎发送邮件至 <strong>books@713728.xyz</strong>（标题注明“道德经电子书”），我会尽快回复具体获取方式。</p>',
         '  <div class="ddj-btn-row">',
         '    <a class="ddj-btn-primary" href="' + DDJ_GUMROAD_ZH_URL + '" target="_blank" rel="noopener" data-umami-event="click-gumroad-book">前往 Gumroad 获取简体中文版</a>',
         '    <a class="ddj-btn-secondary" href="' + DDJ_BOOK_PAGE + '">电子书专页与免费试读</a>',
