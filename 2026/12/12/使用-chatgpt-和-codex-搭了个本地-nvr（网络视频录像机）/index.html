@@ -26,12 +26,9 @@
 <meta property="og:site_name" content="石说新语">
 <meta property="og:description" content="起因其实挺朴素。家里有台监控，不想花钱订阅云储存，又不想来回折腾TF卡来存储视频。我就想可不可以把录像存到常开的 Mac Mini上。另外，我想对录的视频有所筛选，因为如果一天 24 小时全录，硬盘里很快就会堆满一大堆我大概永远不会点开的视频。我真正想要的是，有动静就留下一小段，回头打开网页就能看。最近在研究怎么高效的使用AI工具，就把这个项目当作练手了。下面我就聊聊怎么使用 ChatGPT 和">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://pic1.zhimg.com/80/v2-1a03ee6d35ce237c7786ed62d41a27ae_720w.png?source=ccfced1a">
-<meta property="og:image" content="https://picx.zhimg.com/80/v2-ab7cefad6350cac97d32f72b6f6d0ed1_720w.png?source=ccfced1a">
 <meta property="og:image" content="https://picx.zhimg.com/80/v2-d3c2974c25318b81630b9b1d1ad4cb8d_720w.png?source=ccfced1a">
-<meta property="og:image" content="https://picx.zhimg.com/80/v2-03fa434a0ca08378aa1686f4911f5453_720w.png?source=ccfced1a">
 <meta property="article:published_time" content="2026-12-12T19:36:00.000Z">
-<meta property="article:modified_time" content="2026-12-13T00:37:29.976Z">
+<meta property="article:modified_time" content="2026-12-13T01:08:45.985Z">
 <meta property="article:author" content="Dr. Shi">
 <meta property="article:tag" content="AI">
 <meta property="article:tag" content="NVR">
@@ -39,7 +36,7 @@
 <meta property="article:tag" content="Codex">
 <meta property="article:tag" content="网络视频录像机">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://pic1.zhimg.com/80/v2-1a03ee6d35ce237c7786ed62d41a27ae_720w.png?source=ccfced1a">
+<meta name="twitter:image" content="https://picx.zhimg.com/80/v2-d3c2974c25318b81630b9b1d1ad4cb8d_720w.png?source=ccfced1a">
   
   
     <meta name="referrer" content="no-referrer-when-downgrade">
@@ -420,7 +417,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          1.7k 字
+          2k 字
         
       </span>
     
@@ -431,7 +428,7 @@
         
         
         
-          7 分钟
+          9 分钟
         
       </span>
     
@@ -1879,18 +1876,20 @@
 <p> 可以用 Codex 搭一套把视频存到本地硬盘的系统吗？我希望只保留有事件发生的视频。</p>
 </blockquote>
 <p>这句话才把任务的重点定下来。ChatGPT 顺手帮我补齐了几个我没细想的条件。事件前留 10 秒，事件后留 15 秒，连续触发尽量合成一段。先看看摄像头能不能自己报运动，报不了就让 Mac 来检测。最后，它把这些要求整理成了一段可以直接发给 Codex 的指令。</p>
-<p><img src="https://pic1.zhimg.com/80/v2-1a03ee6d35ce237c7786ed62d41a27ae_720w.png?source=ccfced1a" srcset="/img/loading.gif" lazyload></p>
-<p>添加图片注释，不超过 140 字（可选）</p>
+<p><code>我：可以用 Codex 搭建一套把视频存到本地硬盘的系统吗？我希望只保留有事件发生的视频。</code></p>
+<p><code>GPT：把这几个条件写进给 Codex 的指令：先验证 RTSP 和 ONVIF，优先使用摄像头的移动报警，必要时改用本地检测……</code></p>
 <h3 id="二、交给-Codex，最后一句我留了「请直接实施」"><a href="#二、交给-Codex，最后一句我留了「请直接实施」" class="headerlink" title="二、交给 Codex，最后一句我留了「请直接实施」"></a>二、交给 Codex，最后一句我留了「请直接实施」</h3><p>我基本原样把 GPT 整理的指令发了过去。</p>
 <blockquote>
 <p> 在我的 Mac 上开发并部署 LocalCameraNVR。先验证真机的 RTSP 和 ONVIF，尽量保留原始视频码流。只永久保存事件录像，保留前 10 秒和后 15 秒，合并连续事件。做一个本地网页，可以实时看、回放和下载。视频和识别都留在本机，保留 SD 卡里的原有录像。先跑通单摄像头，实际测试录像、事件检测和回放。请直接实施。</p>
 </blockquote>
 <p>这一段里，我最在意的&#26159;<strong>「实际测试」</strong>。第一次扫局域网没找到设备，Codex 回头问我摄像头的地址。我从现有设备信息里确认后给了它。真机 RTSP 很快就通了，ONVIF 也能查询设备，偏偏摄像头拒绝了这次测试用的运动报警订阅。好在指令里已经写了这种情况怎么办，Codex 就切到 OpenCV，在 Mac 上看画面变化。</p>
-<p><img src="https://picx.zhimg.com/80/v2-ab7cefad6350cac97d32f72b6f6d0ed1_720w.png?source=ccfced1a" srcset="/img/loading.gif" lazyload></p>
-<p>添加图片注释，不超过 140 字（可选）</p>
+<p><code>Codex · 用观察到的现象继续排查</code></p>
+<p><code>我：可以在摄像头掉线、空间已满或 IP 出错时发出警报吗？</code></p>
+<p><code>Codex：已加入网页告警和 Mac 本机通知，恢复时也会提醒。</code></p>
+<p><code>我：我已开启桌面通知，设成了持续，也关了专注模式。点测试通知后还是没有弹出。</code></p>
+<p><code>Codex：测试消息已进入通知中心。系统日志显示，macOS 在屏幕镜像状态下静音了这条通知的横幅和声音。</code></p>
 <h3 id="三、最后到底做出来了什么？"><a href="#三、最后到底做出来了什么？" class="headerlink" title="三、最后到底做出来了什么？"></a>三、最后到底做出来了什么？</h3><p>先上成品。下面是正式监控页，运行状态和事件列表来自实际部署。画面、缩略图和摄像头 IP 已做模糊处理。</p>
 <p><img src="https://picx.zhimg.com/80/v2-d3c2974c25318b81630b9b1d1ad4cb8d_720w.png?source=ccfced1a" srcset="/img/loading.gif" lazyload></p>
-<p>添加图片注释，不超过 140 字（可选）</p>
 <p>左边是实时画面，右边能看到摄像头连接情况、检测方式、CPU 和磁盘余量。下面每张卡片就是一个事件，可以按日期和类型筛选，想看直接点「播放」，要留一份就点「下载」。</p>
 <p>我走到摄像头前晃了几步，系统自动生成了一段运动录像。Codex 在网页里把它播出来了，视频还是摄像头的原始 H.265 码流。另一段测试录像保留了约 12 秒前录和 16 秒后录，关键帧边界让文件比设定时间多了几秒。最后还实测了异常退出，macOS 把服务重新拉了起来。人物、车辆和动物的 AI 识别也用公开样本跑通了保存流程，家里这台当时继续用运动检测。</p>
 <h3 id="四、上线后继续追问，通知发了怎么还没弹？"><a href="#四、上线后继续追问，通知发了怎么还没弹？" class="headerlink" title="四、上线后继续追问，通知发了怎么还没弹？"></a>四、上线后继续追问，通知发了怎么还没弹？</h3><p>能看到视频之后，我又给 Codex 加了个活。</p>
@@ -1902,8 +1901,11 @@
 <p> 我已经开启了桌面通知，设成了持续，也关了专注模式。点测试通知后还是没有弹出，能再帮我检查一下吗？</p>
 </blockquote>
 <p>有了这几条已确认的信息，Codex 从同一条测试消息的投递记录往下查。消息进了通知中心，系统日志里也找到了横幅被压住的原因。当时的屏幕镜像状态让 macOS 静音了横幅和声音。剩下要验证的是调整镜像通知设置后，桌面能不能弹出来。</p>
-<p><img src="https://picx.zhimg.com/80/v2-03fa434a0ca08378aa1686f4911f5453_720w.png?source=ccfced1a" srcset="/img/loading.gif" lazyload></p>
-<p>添加图片注释，不超过 140 字（可选）</p>
+<p>Codex · 用观察到的现象继续排查</p>
+<p>我：可以在摄像头掉线、空间已满或 IP 出错时发出警报吗？</p>
+<p>Codex：已加入网页告警和 Mac 本机通知，恢复时也会提醒。</p>
+<p>我：我已开启桌面通知，设成了持续，也关了专注模式。点测试通知后还是没有弹出。</p>
+<p>Codex：测试消息已进入通知中心。系统日志显示，macOS 在屏幕镜像状态下静音了这条通知的横幅和声音。</p>
 <h3 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h3><p>折腾完这一趟，最大的感受是 ChatGPT 和 Codex 的分工很顺手：前者适合把「我想把有用的视频存下来」这种模糊念头，聊成有边界、有兜底方案的具体要求；后者则适合写明权限、划清哪些原有数据不能动，然后让它自己进终端、开浏览器把真机测试跑通。</p>
 <p>如果以后再做类似的小工具，我还是会在最后加上那句「先拿一台真机跑，实际录一段，再在网页里播出来」。自己走到镜头前晃一圈，回电脑看到事件列表里多出一条可播放的录像，比写十页功能清单都踏实。</p>
 
