@@ -26,17 +26,17 @@
 <meta property="og:site_name" content="石说新语">
 <meta property="og:description" content="前阵子，我已经让家用监控摄像在 Mac 上按事件录制。后来我想，门口的门铃也会发按键和移动推送，能不能把门铃录像也接进同一个网页？这样平时在 iPad 上看门口，或者回看另一台摄像头的录像，只要打开一个页面就行，还能顺便省下门铃的云订阅费。 一、先打通“事件 → 拉流 → 存 MP4”这条链路我这台门铃没有云盘订阅：平时能收到事件通知，触发后短时间内也能打开 Live View，但云端不会生成可供">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://pic1.zhimg.com/v2-26e3a94e1aaaa2fb6529537d71be6856_1440w.jpg">
-<meta property="og:image" content="https://pica.zhimg.com/v2-c469bd762551d0ea74154167a001ebda_1440w.jpg">
-<meta property="og:image" content="https://pic3.zhimg.com/v2-3f68deda84e4b507d18901c719aea914_1440w.jpg">
-<meta property="og:image" content="https://pica.zhimg.com/v2-ee4e73aece8ecaf54bd7a70391cdcf18_1440w.jpg">
-<meta property="og:image" content="https://pic3.zhimg.com/v2-26a06fca79b137b8900087dc0fd59b2e_1440w.jpg">
+<meta property="og:image" content="https://shilei165.github.io/images/overview.png">
+<meta property="og:image" content="https://shilei165.github.io/images/settings.png">
+<meta property="og:image" content="https://shilei165.github.io/images/progress-family-access.png">
+<meta property="og:image" content="https://shilei165.github.io/images/login.png">
+<meta property="og:image" content="https://shilei165.github.io/images/progress-recovery-package.png">
 <meta property="article:published_time" content="2026-12-15T19:20:00.000Z">
-<meta property="article:modified_time" content="2026-12-16T00:21:50.489Z">
+<meta property="article:modified_time" content="2026-12-16T00:53:10.248Z">
 <meta property="article:author" content="Dr. Shi">
 <meta property="article:tag" content="AI">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://pic1.zhimg.com/v2-26e3a94e1aaaa2fb6529537d71be6856_1440w.jpg">
+<meta name="twitter:image" content="https://shilei165.github.io/images/overview.png">
   
   
     <meta name="referrer" content="no-referrer-when-downgrade">
@@ -1904,16 +1904,19 @@
 </ul>
 <p>迁移时先复制旧片段并逐个核对 SHA-256，再切换后台配置；新录像按“摄像头名称 &#x2F; 年 &#x2F; 月 &#x2F; 日”归档，每次写入前都用<a target="_blank" rel="noopener" href="https://zhida.zhihu.com/search?content_id=289405447&content_type=Article&match_order=1&q=%E5%8D%B7+UUID&zhida_source=entity">卷 UUID</a> 核对挂载盘。实测拔掉外置盘后，后台正确报告录像盘不可用，缺盘期间重启录制服务也没有在内置盘建出同名目录；重新接回外置盘后，下一次推送顺利录出一段约 29 秒的视频。</p>
 <p>紧接着我又把验收推进到整机重启：重启后由 macOS 的 launchd 拉起推送和录制服务，健康检查生成新报告；真按键到来时，此前移动事件开启的录制与后续按键合并进同一片段，最终落下一段约 29 秒的 MP4，归档路径正确，FFmpeg 也能完整解码。</p>
-<p><img src="https://pic1.zhimg.com/v2-26e3a94e1aaaa2fb6529537d71be6856_1440w.jpg" srcset="/img/loading.gif" lazyload></p>
-<p><img src="https://pica.zhimg.com/v2-c469bd762551d0ea74154167a001ebda_1440w.jpg" srcset="/img/loading.gif" lazyload></p>
-<h3 id="四、局域网观看与-iPad-排障"><a href="#四、局域网观看与-iPad-排障" class="headerlink" title="四、局域网观看与 iPad 排障"></a>四、局域网观看与 iPad 排障</h3><p>准备给网页加上登录时，我把家庭访问范围定为：只开放家庭局域网访问，家里其他设备用独立账号登录，仅看实时预览和录像回放，系统设置仍在 Mac 本机修改。</p>
+<p><img src="/images/overview.png" srcset="/img/loading.gif" lazyload></p>
+<p><img src="/images/settings.png" srcset="/img/loading.gif" lazyload></p>
+<p>四、局域网观看与 iPad 排障</p>
+<p>准备给网页加上登录时，我把家庭访问范围定为：只开放家庭局域网访问，家里其他设备用独立账号登录，仅看实时预览和录像回放，系统设置仍在 Mac 本机修改。</p>
 <p>Codex 为此增加了单独的 HTTPS 观看入口，保留本机管理入口，并在后台逐项校验权限，只放行观看所需请求。验收时，先用观看账号回放两台摄像头的录像，再直接请求设置和日志接口，确认即使绕过界面菜单也读不到管理信息。</p>
-<p><img src="https://pic3.zhimg.com/v2-3f68deda84e4b507d18901c719aea914_1440w.jpg" srcset="/img/loading.gif" lazyload></p>
-<p><img src="https://pica.zhimg.com/v2-ee4e73aece8ecaf54bd7a70391cdcf18_1440w.jpg" srcset="/img/loading.gif" lazyload></p>
-<h3 id="五、最后留一份换机恢复包"><a href="#五、最后留一份换机恢复包" class="headerlink" title="五、最后留一份换机恢复包"></a>五、最后留一份换机恢复包</h3><p>整套功能跑顺后，我又补了一步：把LocalCameraNVR的源码、安装脚本及恢复说明打包成 ZIP，方便以后换 Mac 重新部署，同时明确把录像文件、账号凭据、私钥和运行日志排除在包外。</p>
+<p><img src="/images/progress-family-access.png" srcset="/img/loading.gif" lazyload></p>
+<p><img src="/images/login.png" srcset="/img/loading.gif" lazyload></p>
+<p>五、最后</p>
+<p>留一份换机恢复包</p>
+<p>整套功能跑顺后，我又补了一步：把LocalCameraNVR的源码、安装脚本及恢复说明打包成 ZIP，方便以后换 Mac 重新部署，同时明确把录像文件、账号凭据、私钥和运行日志排除在包外。</p>
+<p><img src="/images/progress-recovery-package.png" srcset="/img/loading.gif" lazyload></p>
 <p>容易遗忘的换机步骤也一并写进说明：换到新 Mac 时，连上原录像盘并重新验证卷 UUID，重新登录，再为新 Mac 生成证书和家庭观看账号。打包完成后，我从 ZIP 解压了一份做检查，验证配置、证书和后台启动任务能否正常生成。</p>
 <p>写完这份恢复包，整套折腾算是有了一个完整的闭环。几个小时就能用 Codex 把这样一个小项目跑通，确实很有成就感——毕竟如果是纯靠自己手搓代码，光是排查某一个接流细节、路径挂载或权限边界，就不知道要在哪个小问题上卡壳多久。</p>
-<p><img src="https://pic3.zhimg.com/v2-26a06fca79b137b8900087dc0fd59b2e_1440w.jpg" srcset="/img/loading.gif" lazyload></p>
 
                 
               </div>
